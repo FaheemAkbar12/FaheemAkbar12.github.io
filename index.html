@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
     
     <!-- SEO Meta Tags -->
     <title>Faheem Akbar | Frontend & Data Science Portfolio</title>
@@ -66,7 +66,7 @@
     
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="assets/images/profile/logo.png">
-    <link rel="shortcut icon" type="image/jpeg" href="assets/images/profile/logo.jpg">
+    <link rel="shortcut icon" type="image/png" href="assets/images/profile/logo.png">
     <link rel="apple-touch-icon" href="assets/images/profile/logo.png">
     
     <!-- Google Fonts -->
@@ -81,12 +81,12 @@
     <link rel="stylesheet" href="assets/styles/components/profile-section.css">
     <link rel="stylesheet" href="assets/styles/components/education-section.css">
     <link rel="stylesheet" href="assets/styles/components/education-achievements.css">
-    <link rel="stylesheet" href="assets/styles/components/form-success-animation.css">
     <link rel="stylesheet" href="assets/styles/components/hacker-features.css">
     <link rel="stylesheet" href="assets/styles/components/boot-loader.css">
     <link rel="stylesheet" href="assets/styles/components/qa-optimizations.css">
     <link rel="stylesheet" href="assets/styles/components/audit-fixes.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
     <!-- C-Matrix Loading Screen -->
@@ -167,12 +167,12 @@
                         <span class="tagline-separator" aria-hidden="true">|</span>
                         <span class="tagline-highlight">Flutter & Web Specialist</span>
                         <span class="tagline-separator" aria-hidden="true">|</span>
-                        <span class="tagline-highlight">Data Scientist Enthusiast</span>
+                        <span class="tagline-highlight">Data Science Enthusiast</span>
                         <span class="tagline-separator" aria-hidden="true">|</span>
                         <span class="tagline-highlight">Problem Solver</span>
                     </div>
                     <p class="hero-description">
-                        Building secure, scalable systems with focus on cybersecurity and cross-platform development.
+                        I build web and mobile apps that help people navigate public services, study and research legal questions.
                     </p>
                     
                     <div class="hero-buttons">
@@ -564,7 +564,7 @@ I am continuously learning and exploring new technologies, with the goal of grow
                     <a href="https://www.linkedin.com/in/iamfaheemakbar/" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn profile">
                         <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/FaheemAkbar336/" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">
+                    <a href="https://github.com/FaheemAkbar12/" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">
                         <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
                 </div>
@@ -627,8 +627,6 @@ I am continuously learning and exploring new technologies, with the goal of grow
     <script src="assets/scripts/min/navigation-fix.js" defer></script>
     <script src="js/input-sanitizer.js"></script>
     <script src="js/mobile-nav.js" defer></script>
-    <script src="js/form-validation.js" defer></script>
-    <script src="js/form-success-handler.js" defer></script>
     <script src="js/glitch-text.js" defer></script>
     <script src="js/fab-message.js" defer></script>
     <script src="js/coming-soon-modal.js" defer></script>
@@ -643,9 +641,9 @@ I am continuously learning and exploring new technologies, with the goal of grow
         // Update footer year automatically
         document.getElementById('current-year').textContent = new Date().getFullYear();
         
-        // Note: Form submission handlers are managed by form-success-handler.js
-        // The handler provides visual feedback with success animations and validation
     </script>
+<script defer src="js/portfolio.js"></script>
+
 </body>
 </html>
 

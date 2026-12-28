@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta http-equiv="X-Frame-Options" content="DENY">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://challenges.cloudflare.com; script-src https://challenges.cloudflare.com 'self' cdnjs.cloudflare.com cdn.jsdelivr.net 'unsafe-eval'; style-src 'self' fonts.googleapis.com cdnjs.cloudflare.com 'unsafe-inline'; font-src 'self' fonts.gstatic.com fonts.googleapis.com cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com https://vitals.vercel-insights.com">
     
     <!-- SEO Meta Tags -->
     <title>Contact | Faheem Akbar</title>
@@ -69,10 +69,10 @@
     
     <link rel="stylesheet" href="assets/styles/min/main.min.css">
     <link rel="stylesheet" href="assets/styles/components/mobile-responsive.css">
-    <link rel="stylesheet" href="assets/styles/components/form-success-animation.css">
     <link rel="stylesheet" href="assets/styles/components/hacker-features.css">
     <link rel="stylesheet" href="assets/styles/components/audit-fixes.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
     <!-- Skip to main content link for accessibility -->
@@ -154,18 +154,18 @@
                         </div>
                         <h3>GitHub</h3>
                         <p>Code Repository</p>
-                        <a href="https://github.com/FaheemAkbar336/" class="contact-btn" target="_blank">
+                        <a href="https://github.com/FaheemAkbar12/" class="contact-btn" target="_blank">
                             <i class="fa-brands fa-github"></i> Follow
                         </a>
                     </div>
                 </div>
                 
                 <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm" action="javascript:void(0);" novalidate>
-                        <h3>Send Me a Message</h3>
+                    <form class="contact-form" id="contactForm" method="post" action="mailto:faheemakbar.cs@gmail.com" enctype="text/plain">
+                        <h3>Draft an email</h3>
                         
                         <!-- Form Success/Error Messages -->
-                        <div id="formMessage" class="form-message" role="alert" aria-live="polite" style="display: none;"></div>
+                        <div id="formMessage" class="delivery-status" role="alert" aria-live="polite" style="display: none;"></div>
                         
                         <div class="form-row">
                             <div class="form-group">
@@ -175,7 +175,7 @@
                             </div>
                             <div class="form-group">
                                 <label for="contactEmail" class="visually-hidden">Your Email</label>
-                                <input type="email" id="contactEmail" name="email" placeholder="Your Email" required aria-required="true" aria-label="Your email address" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                                <input type="email" id="contactEmail" name="email" placeholder="Your Email" required aria-required="true" aria-label="Your email address" maxlength="254">
                                 <span class="form-error" id="emailError" role="alert"></span>
                             </div>
                         </div>
@@ -192,8 +192,9 @@
                             <span class="form-error" id="messageError" role="alert"></span>
                         </div>
                         
-                        <button type="submit" class="btn btn-primary" id="submitBtn">
-                            <span>Send Message</span>
+                        <p>Opens your email app. Review and send the message there.</p><noscript>Please use the email link above.</noscript>
+                        <button disabled type="submit" class="btn btn-primary" id="submitBtn">
+                            <span>Open email app</span>
                             <i class="fa-solid fa-paper-plane"></i>
                         </button>
                     </form>
@@ -221,7 +222,7 @@
                     <a href="https://www.linkedin.com/in/iamfaheemakbar/" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn profile">
                         <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/FaheemAkbar336/" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">
+                    <a href="https://github.com/FaheemAkbar12/" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">
                         <i class="fa-brands fa-github" aria-hidden="true"></i>
                     </a>
                 </div>
@@ -276,12 +277,10 @@
     <script src="assets/scripts/min/navigation-fix.js" defer></script>
     <script src="js/input-sanitizer.js"></script>
     <script src="js/mobile-nav.js" defer></script>
-    <script src="js/form-validation.js" defer></script>
-    <script src="js/form-success-handler.js" defer></script>
+    <script src="js/email-draft.js" defer></script>
     <script src="js/glitch-text.js" defer></script>
     <script src="js/fab-message.js" defer></script>
     <script src="js/coming-soon-modal.js" defer></script>
-    <script src="js/message-encryption.js" defer></script>
     <script src="js/system-state-mode.js" defer></script>
     <script src="js/self-explaining-system.js" defer></script>
     <script src="js/explain-mode.js" defer></script>
@@ -290,8 +289,8 @@
         // Update footer year automatically
         document.getElementById('current-year').textContent = new Date().getFullYear();
         
-        // Note: Form submission handlers are managed by form-success-handler.js
-        // The handler provides visual feedback with success animations and validation
     </script>
+<script defer src="js/portfolio.js"></script>
+
 </body>
 </html>
