@@ -30,7 +30,7 @@
     const grid=section('Project notes')
     const base='https://github.com/FaheemAkbar12/'
     card(grid,'SahulatAI','Public services in Pakistan can be hard to navigate across languages. This voice-first assistant supports Sindhi, Urdu and English.',base+'SahulatAI')
-    card(grid,'Ustaad AI','National runner-up at Alibaba’s hackathon. Built with Next.js, TypeScript and MongoDB, the platform combines Urdu voice activities with live classes and AI lecture notes.',base+'UstadAI')
+    card(grid,'Ustaad AI','Alibaba hackathon national finalist · 100 projects selected from 16,000 ideas. Chulbuli guides children through letters and math. The platform supports learning in Urdu, Sindhi and English, live classes and AI lecture notes.',base+'UstadAI')
     card(grid,'Smart SQL Query Compiler','Follow a query through seven compiler stages to see how analysis and optimization change it.',base+'Smart-SQL-Query-Compiler')
     fetch('https://api.github.com/users/FaheemAkbar12/repos?sort=pushed&per_page=6').then(r=>r.json()).then(repos=>{
       if(!Array.isArray(repos)||!repos.length) return
@@ -49,7 +49,7 @@
   form.append(input,button,answer)
   guide.append(form)
   const facts=[
-    'AI projects include SahulatAI for multilingual civic help, Ustaad AI for Urdu-first learning and a legal research assistant. See Projects for source code.',
+    'AI projects include SahulatAI for multilingual civic help, Ustaad AI for learning in Urdu, Sindhi and English and a legal research assistant. See Projects for source code.',
     'Faheem works on full-stack web applications, Flutter, Python, security and data science. See Skills for more.',
     'Contact Faheem at faheemakbar.cs@gmail.com. His resume is available from the navigation bar.'
   ]
