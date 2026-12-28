@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" width="200" height="210" role="img" aria-labelledby="title">
+<title id="title">Chulbuli, a green parrot waving a turquoise wing</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#head{transform-origin:105px 100px;animation:tilt 5s ease-in-out infinite}
+#eyes{transform-origin:100px 73px;animation:blink 4.6s infinite}
+#wave{transform-origin:149px 113px;animation:hello 5s ease-in-out infinite}
+#spark{transform-origin:32px 53px;animation:shine 2s ease-in-out infinite alternate}}
+@keyframes tilt{0%,18%,63%,100%{transform:rotate(0)}30%,48%{transform:rotate(-8deg)}78%{transform:rotate(5deg)}}
+@keyframes blink{0%,34%,38%,81%,85%,100%{transform:scaleY(1)}36%,83%{transform:scaleY(.06)}}
+@keyframes hello{0%,14%,65%,100%{transform:rotate(0)}25%,45%{transform:rotate(-65deg)}35%,55%{transform:rotate(-39deg)}}
+@keyframes shine{to{opacity:.35;transform:scale(.65)}}
+</style>
+<defs>
+<linearGradient id="lime" x2=".3" y2="1"><stop stop-color="#c5fa56"/><stop offset="1" stop-color="#25c681"/></linearGradient>
+<linearGradient id="sea" x2=".4" y2="1"><stop stop-color="#20deb4"/><stop offset="1" stop-color="#007a93"/></linearGradient>
+<linearGradient id="bill" x2="0" y2="1"><stop stop-color="#ffcc47"/><stop offset="1" stop-color="#ff743b"/></linearGradient>
+</defs>
+<circle cx="99" cy="106" r="85" fill="#15394b"/><circle cx="99" cy="106" r="81" fill="none" stroke="#346273"/>
+<path id="spark" fill="#ffdb75" d="M32 39Q33 52 45 53Q33 54 32 67Q31 54 19 53Q31 52 32 39"/>
+<path fill="#6cf1dd" d="M168 27l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z"/>
+<path fill="url(#sea)" d="M81 139Q42 159 26 202Q52 197 70 176L58 202Q100 185 107 150Z"/>
+<path d="M26 161Q88 181 174 163" stroke="#885337" stroke-width="11" stroke-linecap="round" fill="none"/>
+<path d="M26 158Q88 178 174 160" stroke="#e39d58" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path fill="#65dca0" d="M33 161Q9 164 7 141Q29 141 33 161"/>
+<g id="wave"><path fill="url(#sea)" d="M129 108Q149 91 187 119Q185 126 174 126Q189 144 167 138Q172 154 150 142Q127 130 129 108Z"/></g>
+<ellipse cx="102" cy="125" rx="50" ry="44" fill="url(#lime)"/>
+<ellipse cx="109" cy="133" rx="33" ry="32" fill="#e7fb86"/>
+<path fill="url(#sea)" d="M73 102Q39 91 36 149L47 145Q43 163 61 150Q65 160 79 134Q89 114 73 102"/>
+<path d="M50 137l11-16m0 21 10-16" fill="none" stroke="#56edc0" stroke-width="4" stroke-linecap="round"/>
+<path d="M81 170q0-15 8-4v6m24-1q0-15 8-5v4" stroke="#ffb341" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g id="head">
+<path fill="url(#lime)" d="M82 32Q56 9 72 9Q91 9 105 27Q93 0 110 9Q124 13 127 35C173 47 169 117 105 117C30 117 31 46 82 32"/>
+<path fill="#f5ffe0" d="M106 62C73 23 42 85 78 99Q105 112 136 97C164 80 136 27 106 62"/>
+<g id="eyes" fill="#092838"><ellipse cx="83" cy="73" rx="10" ry="13"/><ellipse cx="131" cy="73" rx="10" ry="13"/><g fill="white"><circle cx="86" cy="68" r="4"/><circle cx="134" cy="68" r="4"/></g></g>
+<path fill="#b43933" d="M95 89Q105 118 119 89Z"/><path fill="url(#bill)" d="M91 88Q107 66 123 88L107 98Z"/>
+<path d="M70 90h8m58 0h7" stroke="#ffac88" stroke-width="5" stroke-linecap="round"/>
+</g></svg>
