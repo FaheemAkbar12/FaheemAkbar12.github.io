@@ -9,3 +9,15 @@
 .editor{background:#080e17}.editor main{max-width:720px}
 #challenge{overflow:auto;margin-block:1rem}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Keep the square portrait proportional beside the footer name. */
+.footer__logo img.footer-logo {
+  --portrait-size: clamp(64px, 6vw, 80px);
+  width: var(--portrait-size);
+  height: var(--portrait-size);
+  flex: none;
+  object-fit: contain;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #18e6f2;
+  margin-right: 14px;
+}
