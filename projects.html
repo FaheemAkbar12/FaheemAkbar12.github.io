@@ -107,6 +107,13 @@
     .projects-grid .project-card .project-image { height:80px; font-size:2rem }
 }
 </style>
+<style>
+.projects-grid.live-projects { grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:2rem }
+.live-projects .project-content a:first-child { color:var(--accent) !important; font-size:.9rem }
+.live-projects .demo-link { display:inline-flex; align-items:center; gap:.45rem; padding:.6rem .85rem; background:var(--accent); color:#101626 !important; font-weight:700; font-size:.88rem; border-radius:.55rem; text-decoration:none }
+.live-projects .demo-link:is(:hover,:focus-visible) { background:white; outline:2px solid var(--accent); outline-offset:3px }
+@media(max-width:760px) { .projects-grid.live-projects { grid-template-columns:1fr } }
+</style>
 </head>
 <body>
     <!-- Skip to main content link for accessibility -->
@@ -144,7 +151,73 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Featured Projects</h2>
-                <p class="section-subtitle">Selected Engineering Work</p>
+                <p class="section-subtitle">Live demos</p>
+            </div>
+
+            <div class="projects-grid live-projects">
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-microphone"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SahulatAI</h3>
+                        <p class="project-description">Ask about civic services by voice in Sindhi, Urdu or English. The prototype checks documents and routes requests to local offices in Khairpur and Sukkur.</p>
+                        <div class="project-tech"><span class="tech-tag">Voice AI</span> <span class="tech-tag">Civic tech</span></div>
+                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.65rem;align-items:center">
+                            <a href="https://github.com/FaheemAkbar12/SahulatAI" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View SahulatAI on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
+                            <a class="demo-link" href="https://faheemakbar.me/SahulatAI/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo for SahulatAI (opens in new tab)">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://github.com/FaheemAkbar12/sahulat_ai" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View sahulat_ai on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> sahulat_ai</a>
+                            <a href="https://github.com/FaheemAkbar12/sahulat_ai1" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View sahulat_ai1 on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> sahulat_ai1</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart SQL Query Compiler</h3>
+                        <p class="project-description">Trace a SQL query through seven compiler stages. Inspect tokens, syntax trees and query plans, then compare the plans before and after optimization.</p>
+                        <div class="project-tech"><span class="tech-tag">SQL</span> <span class="tech-tag">Compiler design</span></div>
+                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.65rem;align-items:center">
+                            <a href="https://github.com/FaheemAkbar12/Smart-SQL-Query-Compiler" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View Smart-SQL-Query-Compiler on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
+                            <a class="demo-link" href="https://smart-sql-query-compiler-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo for Smart SQL Query Compiler (opens in new tab)">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://github.com/FaheemAkbar12/smart-sql-query-compiler-web" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View smart-sql-query-compiler-web on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Web version</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">RentItOut &amp; TravelBuddy</h3>
+                        <p class="project-description">List a rental or offer a ride in Pakistan. Users can reserve dates or seats, message each other and track cash handovers in PKR.</p>
+                        <div class="project-tech"><span class="tech-tag">Node.js</span> <span class="tech-tag">MongoDB</span> <span class="tech-tag">Socket.IO</span></div>
+                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.65rem;align-items:center">
+                            <a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View RentItOut-Web-Engineering-Project on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
+                            <a class="demo-link" href="https://rent-it-out-web-engineering-project.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo for RentItOut &amp; TravelBuddy (opens in new tab)">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Personal Portfolio</h3>
+                        <p class="project-description">Explore my projects, technical skills and experience on this site. The source includes responsive layouts, keyboard navigation and offline support.</p>
+                        <div class="project-tech"><span class="tech-tag">HTML</span> <span class="tech-tag">CSS</span> <span class="tech-tag">JavaScript</span></div>
+                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.65rem;align-items:center">
+                            <a href="https://github.com/FaheemAkbar12/FaheemAkbar12.github.io" style="color:#55efca;overflow-wrap:anywhere" aria-label="View FaheemAkbar12.github.io on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
+                            <a class="demo-link" href="https://faheemakbar.me/" target="_blank" rel="noopener noreferrer" aria-label="Live Demo for Personal Portfolio (opens in new tab)">Live Demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://github.com/FaheemAkbar12/Portfolio" style="color:#55efca;overflow-wrap:anywhere" aria-label="View Portfolio on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Earlier version</a>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <article class="deck" id="ustaad-ai">
@@ -189,37 +262,6 @@
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-image" aria-hidden="true">
-                        <i class="fa-solid fa-microphone"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">SahulatAI</h3>
-                        <p class="project-description">Ask about civic services by voice in Sindhi, Urdu or English. The prototype checks documents and routes requests to local offices in Khairpur and Sukkur.</p>
-                        <div class="project-tech"><span class="tech-tag">Voice AI</span> <span class="tech-tag">Civic tech</span></div>
-                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
-                            <a href="https://github.com/FaheemAkbar12/SahulatAI" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View SahulatAI on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
-                            <a href="https://github.com/FaheemAkbar12/sahulat_ai" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View sahulat_ai on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> sahulat_ai</a>
-                            <a href="https://github.com/FaheemAkbar12/sahulat_ai1" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View sahulat_ai1 on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> sahulat_ai1</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">
-                        <i class="fa-solid fa-database"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Smart SQL Query Compiler</h3>
-                        <p class="project-description">Trace a SQL query through seven compiler stages. Inspect tokens, syntax trees and query plans, then compare the plans before and after optimization.</p>
-                        <div class="project-tech"><span class="tech-tag">SQL</span> <span class="tech-tag">Compiler design</span></div>
-                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
-                            <a href="https://github.com/FaheemAkbar12/Smart-SQL-Query-Compiler" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View Smart-SQL-Query-Compiler on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
-                            <a href="https://github.com/FaheemAkbar12/smart-sql-query-compiler-web" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View smart-sql-query-compiler-web on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Web version</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">
                         <i class="fa-solid fa-diagram-project"></i>
                     </div>
                     <div class="project-content">
@@ -243,20 +285,6 @@
                         <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
                             <a href="https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View AI-Powered-Legal-Intelligence-Platform on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
                             <a href="https://github.com/FaheemAkbar12/Data-Science" style="color:#52e6ff;overflow-wrap:anywhere" aria-label="View Data-Science on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Data-Science</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">
-                        <i class="fa-solid fa-car"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">RentItOut &amp; TravelBuddy</h3>
-                        <p class="project-description">List a rental or offer a ride in Pakistan. Users can reserve dates or seats, message each other and track cash handovers in PKR.</p>
-                        <div class="project-tech"><span class="tech-tag">Node.js</span> <span class="tech-tag">MongoDB</span> <span class="tech-tag">Socket.IO</span></div>
-                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
-                            <a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View RentItOut-Web-Engineering-Project on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
                         </div>
                     </div>
                 </div>
@@ -299,21 +327,6 @@
                         <div class="project-tech"><span class="tech-tag">C++</span> <span class="tech-tag">Console</span></div>
                         <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
                             <a href="https://github.com/FaheemAkbar12/Student-Report-Card-C-Project" style="color:#a7abff;overflow-wrap:anywhere" aria-label="View Student-Report-Card-C-Project on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image" aria-hidden="true">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Personal Portfolio</h3>
-                        <p class="project-description">Explore my projects, technical skills and experience on this site. The source includes responsive layouts, keyboard navigation and offline support.</p>
-                        <div class="project-tech"><span class="tech-tag">HTML</span> <span class="tech-tag">CSS</span> <span class="tech-tag">JavaScript</span></div>
-                        <div style="margin-top:auto;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem">
-                            <a href="https://github.com/FaheemAkbar12/FaheemAkbar12.github.io" style="color:#55efca;overflow-wrap:anywhere" aria-label="View FaheemAkbar12.github.io on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a>
-                            <a href="https://github.com/FaheemAkbar12/Portfolio" style="color:#55efca;overflow-wrap:anywhere" aria-label="View Portfolio on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Earlier version</a>
                         </div>
                     </div>
                 </div>
