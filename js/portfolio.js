@@ -32,11 +32,105 @@
     card(grid,'SahulatAI','Public services in Pakistan can be hard to navigate across languages. This voice-first assistant supports Sindhi, Urdu and English.',base+'SahulatAI')
     card(grid,'Ustaad AI','Alibaba hackathon national finalist · 100 projects selected from 16,000 ideas. Chulbuli guides children through letters and math. The platform supports learning in Urdu, Sindhi and English, live classes and AI lecture notes.',base+'UstadAI')
     card(grid,'Smart SQL Query Compiler','Follow a query through seven compiler stages to see how analysis and optimization change it.',base+'Smart-SQL-Query-Compiler')
-    fetch('https://api.github.com/users/FaheemAkbar12/repos?sort=pushed&per_page=6').then(r=>r.json()).then(repos=>{
-      if(!Array.isArray(repos)||!repos.length) return
-      const feed=section('Recently updated on GitHub')
-      repos.forEach(r=>card(feed,r.name,[r.language,r.stargazers_count+' stars',r.pushed_at.slice(0,10)].filter(Boolean).join(' · '),r.html_url))
-    }).catch(()=>{})
+    const terminal=node('section')
+    terminal.id='developer-terminal'
+    terminal.setAttribute('aria-label','Developer Terminal')
+    main.append(terminal)
+    const root=terminal.attachShadow({mode:'open'})
+    root.innerHTML=`
+    <style>
+      :host{display:block;position:relative;max-width:1080px;margin:60px auto 90px;padding:0 16px;scroll-margin-top:105px;color:#edf4ff;font:16px/1.5 Inter,system-ui,sans-serif}
+      *{box-sizing:border-box}
+      h2{text-align:center;text-transform:uppercase;color:#19f2ff;font:700 clamp(22px,4vw,42px)/1.25 Orbitron,system-ui;letter-spacing:.04em;margin:0}
+      p{text-align:center;color:#c0cde1;margin:6px 0 24px}
+      .frame{border:1px solid #13eafa;border-radius:20px;background:linear-gradient(125deg,#091426,#040d20);padding:clamp(12px,3vw,32px);box-shadow:0 0 28px #00eaff12;font:clamp(14px,1.5vw,18px)/1.55 Consolas,monospace}
+      .window{overflow:hidden;background:#040914;border:1px solid #394659;border-radius:12px;box-shadow:0 8px 24px #0006}
+      .bar{background:linear-gradient(#29313f,#1c2532);text-align:center;padding:8px;position:relative;font-size:.86em}
+      .bar:before{content:'';position:absolute;left:14px;top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:#ff6259;box-shadow:17px 0 #ffbd2e,34px 0 #27ce40}
+      .screen{padding:clamp(12px,2vw,22px);height:18em;overflow:auto;scrollbar-color:#355471 transparent;overflow-wrap:anywhere}
+      .prompt{color:#6bff4d;white-space:nowrap}
+      .prompt:after{content:':~$ ';color:#fff;white-space:pre}
+      .entry{margin-bottom:1em;white-space:pre-wrap}
+      .line{display:grid;grid-template-columns:3ch minmax(15ch,23ch) 1fr;gap:8px}
+      a{color:#40f7ff;text-decoration:none;font-weight:bold}
+      a:hover{text-decoration:underline}
+      form,.field{display:flex;align-items:center;min-width:0;flex:1}
+      input,button{font:inherit;color:inherit;background:transparent}
+      input{width:100%;min-width:0;border:0;padding:0;caret-color:#13efff;font-size:max(16px,1em)}
+      input:focus{outline:0}
+      form:focus-within{box-shadow:0 1px #33e8ff55}
+      .field{position:relative}
+      .field:has(input:placeholder-shown:not(:focus)):after{content:'';position:absolute;left:0;width:.65em;height:1.18em;background:#00efff;pointer-events:none}
+      .keys{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(8px,2vw,26px);margin-top:24px}
+      button{border:1px solid #0ff;border-radius:8px;padding:8px 16px;min-height:44px;min-width:13%;cursor:pointer;font-size:.91em}
+      button:before{content:'> ';color:#88faff}
+      button:hover,button:focus-visible{background:#0e4055}
+      :is(a,button):focus-visible{outline:2px solid white;outline-offset:3px}
+      @media(max-width:600px){
+        .line{grid-template-columns:3ch 1fr;margin-top:6px;gap:0}
+        .line span:last-child{grid-column:2;color:#aabed6;font-size:.9em}
+        .screen{height:26em}.prompt{font-size:.9em}.keys{margin-top:14px}
+        button{padding:7px 10px;flex:auto}.bar{padding-left:54px}
+        form{flex-wrap:wrap}.field{min-width:9ch}
+      }
+    </style>
+    <h2>Developer Terminal</h2><p>Type a command to explore my work.</p>
+    <div class="frame"><div class="window"><div class="bar">faheem@portfolio:~</div>
+    <div class="screen"><div role="log" aria-label="Terminal output"></div>
+    <form><label class="prompt" for="command">faheem@portfolio</label><div class="field"><input id="command" placeholder=" " aria-label="Portfolio command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="100" enterkeyhint="go"></div></form>
+    </div></div><div class="keys"></div></div>`
+    const screen=root.querySelector('.screen'),log=root.querySelector('[role=log]'),input=root.querySelector('input')
+    const history=[]
+    let cursor=0
+    const featured=[['Ustaad AI','Multilingual learning','UstadAI'],['SahulatAI','Civic services','SahulatAI'],['RentItOut','Rentals & rides','RentItOut-Web-Engineering-Project']]
+    function link(text,url){
+      const a=node('a',text)
+      a.href=url
+      return a
+    }
+    function run(raw,initial=false){
+      const cmd=raw.trim().toLowerCase()
+      input.value=''
+      if(!cmd)return
+      if(!initial){history.push(cmd);cursor=history.length}
+      const entry=node('div'),prompt=node('span','faheem@portfolio')
+      entry.className='entry';prompt.className='prompt'
+      entry.append(prompt,cmd,'\n')
+      switch(cmd){
+        case 'clear':log.replaceChildren();return
+        case 'help':entry.append('about · skills · projects · contact · whoami · github · clear\nUse ↑ and ↓ for previous commands.');break
+        case 'whoami':entry.append('Faheem Akbar · Computer Science Student\nSukkur IBA University');break
+        case 'about':entry.append('I’m Faheem Akbar, a computer science student at Sukkur IBA University. I build full-stack applications and multilingual AI tools.');break
+        case 'skills':entry.append('Frontend   React, Next.js, JavaScript, TypeScript\nBackend    Node.js, Express, Python, FastAPI\nData       MongoDB, SQL\nLanguages  Java, C++');break
+        case 'contact':entry.append(link('Contact Faheem ↗','contact.html'),'  ·  ',link('LinkedIn ↗','https://www.linkedin.com/in/iamfaheemakbar/'));break
+        case 'github':entry.append(link('github.com/FaheemAkbar12 ↗',base));break
+        case 'projects':
+          featured.forEach(([title,desc,slug],i)=>{
+            const row=node('div');row.className='line'
+            row.append(node('span','0'+(i+1)),link(title,base+slug),node('span',desc));entry.append(row)
+          })
+          if(!initial)entry.append(link('Explore all projects ↑','#project-galaxy'))
+          break
+        default:entry.append('Unknown command. Type help for available commands.')
+      }
+      log.append(entry)
+      while(log.childElementCount>40)log.firstChild.remove()
+      screen.scrollTop=screen.scrollHeight
+    }
+    root.querySelector('form').onsubmit=e=>{e.preventDefault();run(input.value)}
+    input.onkeydown=e=>{
+      if(e.key!=='ArrowUp'&&e.key!=='ArrowDown')return
+      e.preventDefault()
+      cursor=Math.min(history.length,Math.max(0,cursor+(e.key==='ArrowUp'?-1:1)))
+      input.value=history[cursor]||''
+    }
+    screen.onclick=e=>{if(!e.target.closest('a')&&!window.getSelection().toString())input.focus({preventScroll:true})}
+    for(const cmd of ['help','about','skills','projects','contact']){
+      const btn=node('button',cmd)
+      btn.onclick=()=>run(cmd)
+      root.querySelector('.keys').append(btn)
+    }
+    run('whoami',true);run('projects',true)
   }
   if(page!=='index') return
   const guide=section('Ask about my work')
