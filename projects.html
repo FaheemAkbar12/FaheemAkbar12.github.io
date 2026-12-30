@@ -90,7 +90,24 @@
 #ustaad-ai p{color:#d3e1ef;line-height:1.65;margin:1em 0}
 #ustaad-ai h3{font-size:clamp(22px,3vw,34px);color:white;line-height:1.25}
 #ustaad-ai small{color:#73e6d6;font-weight:700;letter-spacing:.08em}
-</style></head>
+</style><style>
+.projects-grid .project-card { --accent:#52e6ff }
+.projects-grid .project-card:nth-child(3n+2) { --accent:#a7abff }
+.projects-grid .project-card:nth-child(3n) { --accent:#55efca }
+.projects-grid .project-card .project-image {
+    display:grid; place-items:center; height:100px; min-height:0; flex:none;
+    color:var(--accent); font-size:2.25rem;
+    background:radial-gradient(ellipse at center,color-mix(in srgb,var(--accent) 15%,transparent),transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px);
+}
+.projects-grid .project-card .project-content { padding:1rem }
+.projects-grid .project-card .project-title { font-size:1.15rem; margin-bottom:.5rem }
+.projects-grid .project-card .project-description { font-size:.93rem; line-height:1.5; margin-bottom:.75rem }
+.projects-grid .project-card .project-tech { margin:0; gap:.4rem }
+@media(max-width:600px) {
+    .projects-grid .project-card .project-image { height:80px; font-size:2rem }
+}
+</style>
+</head>
 <body>
     <!-- Skip to main content link for accessibility -->
     <a href="#main-content" class="skip-to-main" tabindex="0">Skip to main content</a>
@@ -171,8 +188,8 @@
             
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#52e6ff;background:radial-gradient(ellipse at center,#52e6ff24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-microphone fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-microphone"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">SahulatAI</h3>
@@ -187,8 +204,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#a7abff;background:radial-gradient(ellipse at center,#a7abff24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-database fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-database"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Smart SQL Query Compiler</h3>
@@ -202,8 +219,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#55efca;background:radial-gradient(ellipse at center,#55efca24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-diagram-project fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-diagram-project"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Antigravity Action Agent</h3>
@@ -216,8 +233,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#52e6ff;background:radial-gradient(ellipse at center,#52e6ff24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-scale-balanced fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-scale-balanced"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Pakistan Laws Legal Assistant</h3>
@@ -231,8 +248,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/projects/RentItOut.png" alt="RentItOut interface" loading="lazy" width="400" height="220">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-car"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">RentItOut &amp; TravelBuddy</h3>
@@ -245,8 +262,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/projects/E-Commerse.png" alt="Java E-Commerce App interface" loading="lazy" width="400" height="220">
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-cart-shopping"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Java E-Commerce App</h3>
@@ -259,8 +276,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#52e6ff;background:radial-gradient(ellipse at center,#52e6ff24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-building-columns fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-building-columns"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Bank Management System</h3>
@@ -273,8 +290,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#a7abff;background:radial-gradient(ellipse at center,#a7abff24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-graduation-cap fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-graduation-cap"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Student Report Card</h3>
@@ -287,8 +304,8 @@
                 </div>
 
                 <div class="project-card">
-                    <div class="project-image" aria-hidden="true" style="display:grid;place-items:center;color:#55efca;background:radial-gradient(ellipse at center,#55efca24,transparent 75%),repeating-linear-gradient(135deg,#101626 0 14px,#172137 14px 15px)">
-                        <i class="fa-solid fa-code fa-4x"></i>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-code"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Personal Portfolio</h3>
@@ -303,23 +320,14 @@
 
                 <!-- Interactive Highlight: Frontend and Data Scientist Internships -->
               <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/projects/Internships.png" alt="Virtual Internships" loading="lazy" width="400" height="220" class="lazy-image" sizes="(max-width: 768px) 100vw, 400px">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/FaheemAkbar12?tab=repositories" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View Virtual Internships on GitHub" title="View source code on GitHub">
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
+                    <div class="project-image" aria-hidden="true">
+                        <i class="fa-solid fa-briefcase"></i>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Virtual Internships</h3>
                         <p class="project-description">
-                            <strong>Scope:</strong> Complete structured virtual internship tasks by building project-based solutions that simulate real-world industry problems.
-                            <br><br>
-                            <strong>Focus:</strong> Apply technical skills to solve practical tasks, improve problem-solving ability, and gain hands-on experience in a simulated professional environment.
-                        </p> <br>
+                            Frontend development projects at Kohaq and data science tasks at CodeAlpha.
+                        </p>
                         <div class="project-tech">
                             <a href="https://github.com/FaheemAkbar336/Frontend-development-Kohaq-Internship" target="_blank" rel="noopener noreferrer"><span class="tech-tag">Frontend Development (Kohaq)</span></a>
                             <a href="https://github.com/FaheemAkbar336/Data-Science-Codealpha-Internship-Task" target="_blank" rel="noopener noreferrer"><span class="tech-tag">Data Science (Codealpha)</span></a>
