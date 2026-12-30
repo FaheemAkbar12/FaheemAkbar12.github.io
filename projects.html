@@ -70,11 +70,10 @@
     <link rel="stylesheet" href="assets/styles/min/main.min.css">
     <link rel="stylesheet" href="assets/styles/components/mobile-responsive.css">
     <link rel="stylesheet" href="assets/styles/components/audit-fixes.css">
-    <link rel="stylesheet" href="assets/styles/components/attack-surface.css">
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     
-    <!-- Chart.js for data visualization -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
 <link rel="stylesheet" href="css/portfolio.css">
 <style>
 .fa-journey{display:block;max-width:1060px;width:100%;margin:1.5rem auto;position:relative;z-index:1}
@@ -349,35 +348,7 @@
         </div>
     </section>
 
-    <!-- ===================================================
-         RELOCATED: Attack Surface Overview Section
-         Originally from skills.html - Now displayed as a
-         security visualization mini-project/demo
-         =================================================== -->
-    <section class="attack-surface-section">
-        <div class="container">
-            <div class="section-header">
-                <i class="fa-solid fa-radar"></i>
-                <h2 class="glitch-text" data-text="Attack Surface Overview">Attack Surface Overview</h2>
-                <p class="section-description">Security analysis of application layers and potential vulnerability exposure areas</p>
-            </div>
-            
-            <div class="chart-container">
-                <canvas id="attackSurfaceChart"></canvas>
-            </div>
-            
-            <div class="chart-legend">
-                <div class="legend-item">
-                    <div class="legend-color" style="background-color: rgba(0, 255, 255, 0.2); border: 2px solid #0ff;"></div>
-                    <span>Current attack surface mapping across different application layers</span>
-                </div>
-                <p class="chart-note">
-                    <i class="fas fa-info-circle"></i>
-                    Higher values indicate larger attack surfaces requiring enhanced security measures. This visualization helps identify critical areas for security hardening and penetration testing focus.
-                </p>
-            </div>
-        </div>
-    </section>
+    <section id="project-galaxy" aria-label="Project Galaxy"></section>
     </main>
 
     <footer class="footer" role="contentinfo">
@@ -508,109 +479,7 @@
         })();
     </script>
     
-    <!-- Attack Surface Radar Chart - Relocated from skills.html -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const ctx = document.getElementById('attackSurfaceChart');
-            if (!ctx) return;
-            
-            new Chart(ctx, {
-                type: 'radar',
-                data: {
-                    labels: [
-                        'UI Surface',
-                        'Client Logic',
-                        'Backend APIs',
-                        'Security Layer',
-                        'Performance'
-                    ],
-                    datasets: [{
-                        label: 'Attack Surface Exposure',
-                        data: [85, 80, 70, 65, 75],
-                        backgroundColor: 'rgba(0, 255, 255, 0.15)',
-                        borderColor: '#0ff',
-                        borderWidth: 2,
-                        pointBackgroundColor: '#0ff',
-                        pointBorderColor: '#0a0f1f',
-                        pointBorderWidth: 2,
-                        pointRadius: 5,
-                        pointHoverRadius: 7,
-                        pointHoverBackgroundColor: '#00ff41',
-                        pointHoverBorderColor: '#0ff'
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: true,
-                    plugins: {
-                        legend: {
-                            display: true,
-                            position: 'top',
-                            labels: {
-                                color: '#0ff',
-                                font: {
-                                    family: "'Courier New', 'Consolas', monospace",
-                                    size: 14,
-                                    weight: '600'
-                                },
-                                padding: 15
-                            }
-                        },
-                        tooltip: {
-                            backgroundColor: 'rgba(10, 15, 31, 0.95)',
-                            titleColor: '#0ff',
-                            bodyColor: '#fff',
-                            borderColor: '#0ff',
-                            borderWidth: 1,
-                            padding: 12,
-                            displayColors: true,
-                            callbacks: {
-                                label: function(context) {
-                                    return context.dataset.label + ': ' + context.parsed.r + '% exposure';
-                                }
-                            }
-                        }
-                    },
-                    scales: {
-                        r: {
-                            beginAtZero: true,
-                            max: 100,
-                            min: 0,
-                            ticks: {
-                                stepSize: 20,
-                                color: '#0ff',
-                                backdropColor: 'transparent',
-                                font: {
-                                    family: "'Courier New', 'Consolas', monospace",
-                                    size: 12
-                                }
-                            },
-                            grid: {
-                                color: 'rgba(0, 255, 255, 0.2)',
-                                circular: true
-                            },
-                            pointLabels: {
-                                color: '#0ff',
-                                font: {
-                                    family: "'Courier New', 'Consolas', monospace",
-                                    size: 13,
-                                    weight: '700'
-                                },
-                                padding: 10
-                            },
-                            angleLines: {
-                                color: 'rgba(0, 255, 255, 0.3)'
-                            }
-                        }
-                    },
-                    animation: {
-                        duration: 1500,
-                        easing: 'easeInOutQuart'
-                    }
-                }
-            });
-        });
-    </script>
+    <script defer src="js/project-galaxy.js"></script>
 <script defer src="js/portfolio.js?v=chulbuli01"></script>
 
 </body>
