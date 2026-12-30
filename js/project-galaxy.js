@@ -82,116 +82,117 @@
   strong{display:block;font-size:14px;color:#ffda84;margin-top:14px}
   .links{margin:20px 0 12px}
   .links a{flex:auto;padding:9px}
-  .toggle{width:100%;background:#54efff;color:#041423;border:0}
-  .toggle:hover{background:#adfaff}
-  ol{list-style:none;padding:0;margin:14px 0;counter-reset:step}
-  li{position:relative;padding:0 0 15px 30px;font-size:13px;color:#cadaed}
-  li:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:21px;text-align:center;border:1px solid #49cde9;border-radius:50%;color:#65eeff}
-  li:not(:last-child):after{content:'';position:absolute;left:11px;top:24px;bottom:1px;border-left:1px solid #40758a}
-  b{display:block;color:white;font-size:14px}
   @media(max-width:880px){.body{display:block}.sky{height:420px}aside{margin:12px}.planet span{font-size:12px}header{padding:12px}}
   @media(max-width:540px){header{justify-content:center}.sky{height:360px}.planet span{font-size:11px}aside{padding:16px}.intro{font-size:14px}nav{width:100%;flex-wrap:nowrap}select{flex:1;min-width:0}}
   
-  .modes,.quick,form{display:flex;gap:6px}
-  .modes button[aria-pressed=true]{background:#54efff;color:#041423;border-color:#54efff}
-  .term,ol{margin:20px;min-width:0}
-  .term{background:#040912;border:1px solid #365577;border-radius:14px;overflow:hidden;font:15px/1.6 Consolas,monospace}
-  .bar{padding:14px;color:#dfebff;background:#17223a}
-  .bar:first-letter{color:#ff7575}.bar span{color:#ffd670}.bar em{color:#54e999}
-  .log{height:260px;overflow:auto;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}
-  .log div{margin-bottom:10px}
-  form{align-items:center;padding:10px 14px;color:#65ffcd;border-top:1px solid #263651}
-  input{min-width:0;flex:1;background:transparent;border:0;color:white;font:inherit;padding:6px}
-  .quick{padding:8px 14px 16px;flex-wrap:wrap}
-  .quick button{color:#8becff;padding:6px 10px}
-  ol{padding:20px;background:radial-gradient(#264165 1px,transparent 1px) 0 0/18px 18px;border-radius:14px}
-  li{padding:16px 16px 16px 54px;background:#0d2037;border:1px solid #337d92;border-radius:12px;font-size:15px}
-  li b{color:#7af6ff;font-size:17px;margin-bottom:4px}
-  li:before{left:15px;top:17px;width:25px}
-  li:not(:last-child){margin-bottom:32px}
-  li:not(:last-child):after{content:'↓';color:#54efff;font-size:24px;line-height:30px;left:48%;top:100%;bottom:auto;border:0}
-  @media(max-width:850px){header{justify-content:center}nav,.modes{width:100%;flex-wrap:nowrap}select{flex:1;min-width:0}.modes button{flex:auto;padding:8px 4px;font-size:clamp(11px,3vw,14px)}.term,ol{margin:12px}ol{padding:4px}.term{font-size:13px}.log{height:220px}form{padding:8px}.bar{font-size:12px}}
+  header{flex-wrap:nowrap;gap:22px}
+  nav{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;flex:1;min-width:0}
+  nav>button{padding:0;color:#80f6ff}
+  .tabs{display:flex;overflow:auto;gap:7px;padding:5px;scrollbar-width:thin;scrollbar-color:#306078 transparent}
+  .tabs button{white-space:nowrap}
+  .modes{display:flex;gap:6px;padding:4px;border-radius:12px;background:#040c1c;border:1px solid #284763}
+  .modes button{border:0;background:transparent;color:#aac5dd}
+  header button[aria-pressed=true]{background:#49efff;color:#061625;border-color:#49efff}
+  .graph{position:relative;margin:16px;height:440px;border-radius:12px;border:1px solid #234359;background:radial-gradient(#235474 1px,transparent 1px) center/17px 17px,linear-gradient(130deg,#061121,#081528)}
+  .graph svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+  .node{position:absolute;transform:translate(-50%,-50%);width:25%;padding:12px 5px;background:linear-gradient(#132744,#091223);min-height:98px;overflow-wrap:anywhere}
+  .node svg{position:static;display:block;width:32px;height:32px;margin:0 auto 6px;color:#a4baff}
+  .node:nth-of-type(2) svg{color:#84ee9a}
+  .node[aria-pressed=true]{border-color:#43faff;box-shadow:0 0 18px #00eaff50,inset 0 0 14px #00eaff20}
+  .node[aria-pressed=true] svg{color:#43faff}
+  .graph .hint{left:0;right:0;text-align:center}
+  @media(max-width:880px){header{flex-direction:column;gap:8px}nav{width:100%}.modes{width:100%}.modes button{flex:1;padding:9px 3px}}
+  @media(max-width:620px){.tabs{gap:6px;padding:4px 0;scroll-snap-type:x mandatory}.tabs button{flex:0 0 calc(50% - 3px);padding:6px 2px;white-space:normal;scroll-snap-align:start;font-size:12px;min-width:0;overflow-wrap:anywhere}.links{padding-bottom:38px}.graph{margin:10px;height:446px}.node{width:43%;font-size:12px;min-height:78px;padding:7px 4px}.node svg{width:24px;height:24px}}
   </style>
   <h2>Project Galaxy</h2><p class="intro">Select a planet to explore a project and see how it works.</p>
-  <div class="frame"><header><nav aria-label="Explore projects">
-  <button aria-label="Previous project">←</button><select aria-label="Choose project"></select><button aria-label="Next project">→</button>
-  </nav><div class="modes" role="group" aria-label="Project view"><button>Project Galaxy</button><button>Architecture</button><button>Terminal</button></div></header><div class="body">
+  <div class="frame"><header><nav aria-label="Projects"><button aria-label="Previous project">‹</button><div class="tabs"></div><button aria-label="Next project">›</button></nav><div class="modes" role="group" aria-label="Project view"><button>Project Galaxy</button><button>Architecture</button></div></header><div class="body">
   <div class="sky"><canvas aria-hidden="true"></canvas><div class="hint">↔ Drag to rotate</div></div>
-  <ol id="flow" hidden></ol>
-  <section class="term" hidden aria-label="Project terminal">
-  <div class="bar">● <span>●</span> <em>●</em>　 faheem@portfolio:~</div>
-  <div class="log" role="log" aria-label="Command output" tabindex="0"></div>
-  <form><label for="cmd">faheem:~$</label><input id="cmd" aria-label="Terminal command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="Type help"><button>Run</button></form>
-  <div class="quick"></div></section><aside><div aria-live="polite"><small></small><h3></h3><p></p><strong>★ National Finalist · Alibaba Hackathon</strong></div>
+  <div class="graph" hidden></div><aside><div aria-live="polite"><small></small><h3></h3><p></p><strong>★ National Finalist · Alibaba Hackathon</strong></div>
   
   <div class="links"><a target="_blank" rel="noopener noreferrer">View on GitHub ↗</a><a class="demo" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
-  <button class="toggle" aria-controls="flow" aria-expanded="false">View Architecture</button></aside></div></div>`;
+  </aside></div></div>`;
   const $ = selector => root.querySelector(selector);
-  const sky=$('.sky'), canvas=$('canvas'), ctx=canvas.getContext('2d'), picker=$('select');
-  projects.forEach(([name],i)=>picker.add(new Option(name,i)));
+  const sky=$('.sky'), canvas=$('canvas'), ctx=canvas.getContext('2d');
+  const tabs=projects.map(([name],i)=>{
+    const btn=document.createElement('button');
+    btn.textContent=name;btn.onclick=()=>choose(i);$('.tabs').append(btn);return btn;
+  });
   let current=0, angle=0, group=-1, planets=[], w,h,background,drag;
   let mode=0;
-  const modes=[...root.querySelectorAll('.modes button')],log=$('.log');
+  const modes=[...root.querySelectorAll('.modes button')],graph=$('.graph');
+  const systems={
+    0:[['Next.js classroom','Students choose a lesson, enter a live class or review notes in the React interface.'],['Next.js API','The application routes manage learning requests, sessions and transcript processing.'],['MongoDB','Mongoose models store account and course data.'],['AI notes','The notes route sends lecture text to a language model and returns a summary.'],['Daily video','Daily provides the live video classroom for teachers and students.']],
+    3:[['Browser','Users browse offers, sign in with Clerk and reserve dates or seats.'],['Node.js API','Express routes verify users, process bookings and coordinate listing updates.'],['MongoDB','Mongoose models and transactions keep listings and reservations consistent.'],['Cloudinary','The backend processes listing media through Cloudinary.'],['Socket.IO','Real-time messages travel between the server and connected clients.']]
+  };
+  const icons=['M3 4h18v13H3z M1 20h22','M8 6l-6 6 6 6 M16 6l6 6-6 6 M14 3l-4 18','M3 6a9 4 0 1 0 18 0a9 4 0 1 0-18 0M3 6v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0','M6 19a5 5 0 0 1-1-10a7 7 0 0 1 14 1a4.5 4.5 0 0 1 0 9z','M14 2L4 14h7l-1 8 10-13h-7z'];
+  let selected=1;
+  function diagram(){
+    const data=systems[current]||projects[current].slice(3);
+    const nodes=data.map(([name,text],i)=>{
+      const btn=document.createElement('button');btn.className='node';
+      btn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"><path d="'+icons[!systems[current]&&i===2?3:i]+'"/></svg>';
+      btn.append(name);
+      btn.onclick=()=>{
+        selected=i;
+        nodes.forEach((node,j)=>node.setAttribute('aria-pressed',String(i===j)));
+        $('small').textContent=projects[current][0]+' / '+(i+1)+' of '+data.length;
+        $('h3').textContent=name;$('aside p').textContent=text;
+      };
+      return btn;
+    });
+    graph.innerHTML='<svg aria-hidden="true"></svg><div class="hint">Select a component for details</div>';
+    graph.append(...nodes);nodes[selected].click();layout();
+  }
+  function layout(){
+    if(!mode)return;
+    const nodes=[...graph.querySelectorAll('button')],many=nodes.length===5;
+    const mobile=matchMedia('(max-width:620px)').matches;
+    const points=many?(mobile?[[25,15],[75,15],[75,77],[25,77],[25,46]]:[[16,39],[49,39],[84,17],[84,61],[49,78]]):
+      (mobile?[[50,15],[50,46],[50,77]]:[[16,46],[50,46],[84,46]]);
+    const w=graph.clientWidth,h=graph.clientHeight;
+    nodes.forEach((node,i)=>{node.style.left=points[i][0]+'%';node.style.top=points[i][1]+'%'});
+    const svg=graph.querySelector('svg');
+    let paths='';
+    function line(a,b,vertical=false){
+      const [x,y]=points[a].map((n,i)=>n*(i?h:w)/100),[u,v]=points[b].map((n,i)=>n*(i?h:w)/100);
+      const dx=Math.sign(u-x),dy=Math.sign(v-y);
+      const d=vertical?'M'+x+' '+(y+dy*nodes[a].offsetHeight/2)+' V'+((y+v)/2)+' H'+u+' V'+(v-dy*(nodes[b].offsetHeight/2+3)):
+        'M'+(x+dx*nodes[a].offsetWidth/2)+' '+y+' H'+((x+u)/2)+' V'+v+' H'+(u-dx*(nodes[b].offsetWidth/2+3));
+      paths+='<path d="'+d+'" fill="none" stroke="#50ebff" stroke-width="2" marker-end="url(#tip)"/>';
+    }
+    line(0,1,mobile&&!many);line(1,2,mobile);
+    if(many){
+      if(mobile){
+        paths+='<path d="M'+w*.75+' '+(h*.15+nodes[1].offsetHeight/2)+' V'+h*.61+' H'+w*.25+' V'+(h*.77-nodes[3].offsetHeight/2-3)+'" stroke="#50ebff" fill="none" stroke-width="2" marker-end="url(#tip)"/>';
+        line(0,4,true);line(1,4);
+      }else{line(1,3);line(1,4,true);line(0,4,true)}
+    }
+    svg.innerHTML='<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#50ebff"/></marker></defs>'+paths;
+  }
+  new ResizeObserver(layout).observe(graph);
   function view(n){
     mode=n;
-    modes.forEach((button,index)=>button.setAttribute('aria-pressed',String(n===index)));
-    sky.hidden=n!==0;
-    $('ol').hidden=n!==1;
-    $('.term').hidden=n!==2;
-    $('.toggle').setAttribute('aria-expanded',String(n===1));
-    $('.toggle').textContent=n===1?'Back to Galaxy':'View Architecture';
-    $('strong').hidden=current!==0;
-    $('h2').textContent=['Project Galaxy','Architecture','Developer Terminal'][n];
-    $('.intro').textContent=['Select a planet to explore a project and see how it works.','Follow the steps behind the selected project.','Type a command or choose a shortcut to explore my work.'][n];
-    if(n===2){
-      log.replaceChildren();
-      print('Selected · '+projects[current][0]+'\n'+projects[current][2]+'\n\nType help for commands or use open 2 to switch projects.');
+    modes.forEach((btn,i)=>btn.setAttribute('aria-pressed',String(n===i)));
+    sky.hidden=!!n;graph.hidden=!n;
+    $('strong').hidden=!!n||current!==0;
+    $('h2').textContent=n?'System Architecture Explorer':'Project Galaxy';
+    $('.intro').textContent=n?'Explore how my projects work behind the scenes.':'Select a planet to explore a project.';
+    if(n)diagram();
+    else{
+      $('h3').textContent=projects[current][0];$('aside p').textContent=projects[current][2];
+      $('small').textContent='PROJECT '+String(current+1).padStart(2,'0')+' / '+projects.length;
+      resize();
     }
-    if(n===0)resize();
   }
   modes.forEach((btn,i)=>btn.onclick=()=>view(i));
-  $('.toggle').onclick=()=>{view(mode===1?0:1);if(matchMedia('(max-width:880px)').matches)host.scrollIntoView({block:'start'})};
-  function print(text,prompt=false){
-    const line=document.createElement('div');
-    line.textContent=text;
-    if(prompt)line.style.color='#66ffce';
-    log.append(line);
-    while(log.childElementCount>60)log.firstChild.remove();
-    log.scrollTop=log.scrollHeight;
-  }
-  function run(raw){
-    const cmd=raw.trim().toLowerCase();
-    if(!cmd)return;
-    print('faheem:~$ '+cmd,true);
-    const [name,,desc,...flow]=projects[current];
-    const answers=new Map([
-      ['help','projects · open 1–11 · about · architecture · links · whoami · skills · clear'],
-      ['projects',projects.map(([title],i)=>String(i+1).padStart(2,'0')+'  '+title).join('\n')],
-      ['about',name+'\n'+desc],
-      ['architecture',flow.map(([label,text],i)=>(i+1)+'. '+label+' — '+text).join('\n')],
-      ['links',[...root.querySelectorAll('.links a[href]')].map(a=>a.href).join('\n')],
-      ['whoami','Faheem Akbar · Computer Science Student\nSukkur IBA University'],
-      ['skills','JavaScript · TypeScript · React · Node.js · Python · Java · C++']
-    ]);
-    if(cmd==='clear')log.replaceChildren();
-    else if(/^open (0?[1-9]|1[01])$/.test(cmd))choose(Number(cmd.slice(5))-1);
-    else print(answers.get(cmd)||'Unknown command. Type help to see available commands.');
-  }
-  $('form').onsubmit=e=>{e.preventDefault();run($('#cmd').value);$('#cmd').value='';$('#cmd').focus()};
-  for(const word of ['help','projects','about','architecture','clear']){
-    const button=document.createElement('button');button.textContent=word;button.onclick=()=>run(word);$('.quick').append(button);
-  }
   function choose(i){
     current=(i+projects.length)%projects.length;
-    picker.value=String(current);
-    const [name,,description,...flow]=projects[current], source=sources[order[current]];
-    $('h3').textContent=name;
-    $('aside p').textContent=description;
-    $('small').textContent='PROJECT '+String(current+1).padStart(2,'0')+' / '+projects.length;
-    $('ol').replaceChildren(...flow.map(([label,text])=>{
-      const item=document.createElement('li'), title=document.createElement('b');
-      title.textContent=label; item.append(title,text);return item;
-    }));
+    selected=1;
+    tabs.forEach((tab,j)=>tab.setAttribute('aria-pressed',String(j===current)));
+    const rail=$('.tabs'),active=tabs[current];
+    const anchor=matchMedia('(max-width:620px)').matches?tabs[current-current%2]:active;
+    rail.scrollLeft+=anchor.getBoundingClientRect().left-rail.getBoundingClientRect().left-(matchMedia('(max-width:620px)').matches?0:(rail.clientWidth-active.offsetWidth)/2);
+    const source=sources[order[current]];
     $('.links a').href=source.querySelector('a[href^="https://github.com/"]').href;
     const demo=source.querySelector('.demo-link');
     $('.demo').hidden=!demo;
@@ -212,9 +213,8 @@
     planets.forEach(p=>p.el.setAttribute('aria-pressed',String(p.id===current)));
     draw();
   }
-  picker.onchange=()=>choose(+picker.value);
   $('nav button').onclick=()=>choose(current-1);
-  $('nav button:last-child').onclick=()=>choose(current+1);
+  $('nav>button:last-child').onclick=()=>choose(current+1);
   function surface(size){
     const c=document.createElement('canvas');c.width=c.height=size;return c;
   }
