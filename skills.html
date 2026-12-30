@@ -9,7 +9,7 @@
     
     <!-- SEO Meta Tags -->
     <title>Skills | Faheem Akbar</title>
-    <meta name="description" content="Skills including Python, Java, C++, JavaScript, MERN stack, Socket.io, cybersecurity tools, and expertise in full-stack development.">
+    <meta name="description" content="Explore Faheem Akbar’s skills in AI, frontend and backend development, databases, mobile apps and security through his GitHub projects.">
     <meta name="keywords" content="Faheem Akbar, Skills, Python, Java, C++, JavaScript, MERN Stack, Cybersecurity, Full-Stack Development">
     <meta name="author" content="Faheem Akbar">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -20,7 +20,7 @@
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Skills | Faheem Akbar - Cybersecurity Specialist & Full-Stack Developer">
-    <meta property="og:description" content="My skills include Python, Java, C++, JavaScript, MERN stack, and cybersecurity tools.">
+    <meta property="og:description" content="Explore Faheem Akbar’s skills in AI, frontend and backend development, databases, mobile apps and security through his GitHub projects.">
     <meta property="og:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
     <meta property="og:image:secure_url" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -37,7 +37,7 @@
     <meta name="twitter:site" content="@FaheemAkbar">
     <meta name="twitter:creator" content="@FaheemAkbar">
     <meta name="twitter:title" content="Skills | Faheem Akbar - Cybersecurity Specialist & Full-Stack Developer">
-    <meta name="twitter:description" content="My skills include Python, Java, C++, JavaScript, MERN stack, and cybersecurity tools.">
+    <meta name="twitter:description" content="Explore Faheem Akbar’s skills in AI, frontend and backend development, databases, mobile apps and security through his GitHub projects.">
     <meta name="twitter:image" content="https://www.YOUR-DOMAIN.com/assets/images/profile/profile_img.jpg">
     <meta name="twitter:image:alt" content="Faheem Akbar - Skills">
     
@@ -70,15 +70,48 @@
     <link rel="stylesheet" href="assets/styles/min/main.min.css">
     <link rel="stylesheet" href="assets/styles/components/mobile-responsive.css">
     <link rel="stylesheet" href="assets/styles/components/hacker-features.css">
-    <link rel="stylesheet" href="assets/styles/components/attack-surface.css">
+
     <link rel="stylesheet" href="assets/styles/components/audit-fixes.css">
-    <link rel="stylesheet" href="assets/styles/components/skills-refactor.css">
+
     <link rel="stylesheet" href="assets/styles/components/floating-balls.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     
-    <!-- Chart.js for data visualization -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
 <link rel="stylesheet" href="css/portfolio.css">
+<style>
+.skill-index{position:relative;max-width:1250px;padding:clamp(110px,10vw,150px) 5% 48px;margin:auto;color:#eaf6ff;font:16px/1.5 Inter,system-ui,sans-serif}
+.skill-index [hidden]{display:none!important}
+.skill-index .sk-heading{text-align:center;margin-bottom:34px}
+.skill-index h1{color:#44f3ff;font:750 clamp(26px,4vw,46px)/1.25 Orbitron,sans-serif;text-transform:uppercase;letter-spacing:.035em;margin:0 0 10px}
+.skill-index p{color:#b9cce2;line-height:1.6;margin:0}
+.skill-index .sk-controls,.skill-index [role=group],.skill-index .sk-icons,.skill-index ul,.skill-index .sk-status{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.skill-index .sk-controls{justify-content:space-between;gap:16px}
+.skill-index button,.skill-index input{color:#dbedff;background:#0e1b32;border:1px solid #2f4966;border-radius:10px;min-height:44px;padding:9px 15px;font:600 14px Inter,system-ui;cursor:pointer}
+.skill-index input{cursor:text;min-width:0;flex:1;max-width:310px;font-size:16px;font-weight:400;color-scheme:dark}
+.skill-index input::placeholder{color:#98afcb}
+.skill-index button[aria-pressed=true]{background:#45efff;color:#051427}
+.skill-index :is(button,input,a):focus-visible{outline:2px solid #95fbff;outline-offset:3px}
+.skill-index button:hover{border-color:#42faff}
+.skill-index .sk-status{min-height:52px;color:#9db8d7;font-size:14px}
+.skill-index .reset-sk{border:0;background:none;color:#5ffaff;text-decoration:underline}
+.skill-index .sk-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.skill-index article{display:flex;flex-direction:column;padding:23px;border:1px solid #284762;border-radius:18px;background:linear-gradient(145deg,#10223a,#0a1224 75%);box-shadow:0 10px 28px #0002}
+.skill-index article:hover{border-color:#3d9bb1}
+.skill-index .sk-icons{gap:13px}
+.skill-index .sk-icons img{height:32px;width:32px;object-fit:contain}
+.skill-index .sk-next{background:white;border-radius:50%}
+.skill-index .sk-github{filter:brightness(0) invert(1)}
+.skill-index h2{font:700 20px/1.35 Inter,system-ui;color:#f3f9ff;letter-spacing:0;margin:18px 0 14px;text-transform:none}
+.skill-index ul{list-style:none;padding:0;margin:0 0 22px;gap:6px}
+.skill-index li{font-size:13px;color:#bceafa;background:#132e44;border:1px solid #224761;border-radius:7px;padding:4px 9px}
+.skill-index .sk-example{margin-top:auto;border-top:1px solid #253954;padding-top:15px;font-size:14px}
+.skill-index .sk-example :is(a,strong){font-weight:650;color:#55f1ff}
+.skill-index .sk-example a:hover{text-decoration:underline}
+.skill-index .sk-example p{font-size:14px;margin-top:7px}
+@media(max-width:1000px){.skill-index .sk-list{grid-template-columns:repeat(2,minmax(0,1fr))}.skill-index input{flex-basis:100%;max-width:none}}
+@media(max-width:640px){.skill-index .sk-list{grid-template-columns:1fr}.skill-index article{padding:19px}.skill-index [role=group]{width:100%}.skill-index button{flex:1 0 21%;padding:8px 6px}.skill-index .reset-sk{flex:none}.skill-index .sk-heading{margin-bottom:22px}}
+</style>
 </head>
 <body>
     <div id="vanta-bg"></div>
@@ -109,111 +142,102 @@
     </nav>
 
     <main id="main-content">
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</h2>
-                <p class="section-subtitle">Core competencies demonstrated in projects above</p>
-            </div>
-            
-            <div class="skills-container skills-refactored">
-                <!-- Programming Languages -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Programming Languages</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Systems programming and low-level optimization; practical experience in competitive programming.">C</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Systems programming practice; not primary in portfolio projects.">C++</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Chess Game: OOP design + DSA; implemented logical move selection (minimax with pruning).">Java</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Used for scripting and small utilities; complementary, not primary in these projects.">Python</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Job Portal & Messaging: backend routes, real‑time updates, and UX enhancements.">JavaScript</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Modern mobile development; cross-platform Android app development.">Kotlin</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Cross-platform mobile framework; used for building responsive mobile UIs.">Dart</span>
-                    </div>
-                </div>
-                
-                <!-- Mobile App Development -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Mobile App Development</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Native Android development; Java and Kotlin for app logic, UI design, and mobile optimization.">Android Development (Java/Kotlin)</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Cross-platform mobile apps; Flutter provides high-performance, visually native mobile experiences.">Flutter</span>
-                    </div>
-                </div>
-                
-                <!-- Backend & Databases -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Backend & Databases</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Lightweight Python web framework; used for building RESTful APIs and backend services.">Flask</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Messaging: API endpoints for delivery/status; Job Portal: clean routes and flow.">Express.js</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Messaging & Job Portal: clean endpoints, input validation, and secure responses.">REST APIs</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Backend automation and scripting for deployment, data processing, and routine tasks.">Automation Programming</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Job Portal: structured data models, query performance, and real‑time updates.">MongoDB</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Messaging App: real‑time delivery, message ordering, and connection handling.">Socket.io</span>
-                        <span class="skill-chip" data-skill-level="Beginner" data-skill-context="Basic CRUD and schema design; secondary to MongoDB in showcased projects.">MySQL</span>
-                    </div>
-                </div>
-                
-                <!-- Data Structures & Core CS -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Data Structures & Core CS</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Deep understanding of arrays, linked lists, trees, graphs, hash tables; applied in Chess AI and DSA projects.">Data Structures</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Chess Game: applied DSA for efficient move evaluation and pruning algorithms.">Algorithms</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Chess Game: OOP design principles including encapsulation, inheritance, and polymorphism.">Object-Oriented Programming (OOP)</span>
-                    </div>
-                </div>
-                
-                <!-- CS Core Subjects -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">CS Core Subjects</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="OSI model, TCP/IP protocol, DNS, HTTP/HTTPS; understanding of socket programming and network communication.">Computer Networks</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Boolean algebra, logic gates, combinational circuits; foundation for digital systems design.">Digital Logic Design (DLD)</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Database design, normalization, query optimization; practical experience with relational and NoSQL databases.">Database Systems</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Process management, memory management, scheduling, synchronization; understanding of OS fundamentals.">Operating Systems</span>
-                    </div>
-                </div>
-                
-                <!-- Networking & Cybersecurity -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Networking & Cybersecurity</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="TCP/IP stack, routing, switching, network protocols; design and troubleshooting of secure networks.">Networking Fundamentals</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Secure coding, threat modeling, vulnerability assessment, OWASP principles; applied to all portfolio projects.">Cybersecurity</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Ethical hacking mindset; authorized security testing, vulnerability discovery, and responsible disclosure.">Ethical Hacking</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Network defense, intrusion detection, firewall configuration, DDoS mitigation, and secure network architecture.">Network Security</span>
-                    </div>
-                </div>
-                
-                <!-- Cybersecurity Tools & Techniques -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Cybersecurity Tools & Techniques</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Network reconnaissance tool; used for port scanning, service enumeration, and network mapping.">Nmap</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Python-based network packet analysis; custom protocol implementation and packet manipulation.">Scapy</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Security assessment methodology; identifying vulnerabilities in applications and infrastructure.">Vulnerability Assessment</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Systematic testing to discover and validate security weaknesses; responsible and authorized penetration testing.">Penetration Testing</span>
-                        <span class="skill-chip skill-chip--featured" data-skill-level="Proficient" data-skill-context="Outcome: reduced common web risks (XSS/CSRF) via input validation and safe flows.">OWASP Top 10</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Messaging: end‑to‑end encrypted messages for privacy; understood encryption algorithms and implementations.">Encryption</span>
-                        <span class="skill-chip" data-skill-level="Beginner" data-skill-context="Used to identify insecure patterns; outcome: safer forms and APIs.">Burp Suite</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Linux distribution for penetration testing; extensive suite of security tools including Nmap, Scapy, Wireshark, and more.">Kali Linux</span>
-                    </div>
-                </div>
-                
-                <!-- Tools & Version Control -->
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Tools & Version Control</h3>
-                    <div class="skill-chips">
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Version control across all projects; structured commits and clear branching for team collaboration.">Git</span>
-                        <span class="skill-chip" data-skill-level="Strong" data-skill-context="Collaborative development platform; used for repository hosting, CI/CD, and open-source contributions.">GitHub</span>
-                        <span class="skill-chip" data-skill-level="Proficient" data-skill-context="Job Portal & Messaging: clean UI flows, responsive layouts, and usability improvements.">React/React Native</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
+    <section class="skill-index" id="skills" aria-labelledby="sk-title">
+  <div class="sk-heading"><h1 id="sk-title">Technical Skills</h1>
+  <p>Explore the tools I use and see how they work in my projects.</p></div>
+  <div class="sk-controls">
+  <div role="group" aria-label="Filter skills by area"><button data-filter="All" aria-pressed="true">All</button><button data-filter="AI" aria-pressed="false">AI</button><button data-filter="Web" aria-pressed="false">Web</button><button data-filter="Data" aria-pressed="false">Data</button><button data-filter="Apps" aria-pressed="false">Apps</button><button data-filter="Core" aria-pressed="false">Core</button><button data-filter="Security" aria-pressed="false">Security</button></div>
+  <input type="search" placeholder="Search skills or projects" aria-label="Search skills or projects">
+  </div>
+  <div class="sk-status"><span role="status">12 categories</span><button class="reset-sk" hidden>Clear filters</button></div>
+  <div class="sk-list">
+  <!-- Technology marks from Iconify Logos (gilbarbara/logos), CC0 -->
+    <article data-area="AI">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-gemini" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48ZmlsdGVyIGlkPSJTVkdxb0l4VlYyaCIgd2lkdGg9IjM5LjI3NCIgaGVpZ2h0PSI0My4yMTciIHg9Ii0xOS44MjQiIHk9IjEzLjE1MiIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8xMDg1OV80ODk1IiBzdGREZXZpYXRpb249IjIuNDYiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJTVkdPYWhBa2NqQyIgd2lkdGg9Ijg0Ljg2OCIgaGVpZ2h0PSI4NS42ODgiIHg9Ii0xNS4wMDEiIHk9Ii00MC4yNTciIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMTA4NTlfNDg5NSIgc3RkRGV2aWF0aW9uPSIxMS44OTEiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJTVkd5VDRmTGVQbCIgd2lkdGg9Ijc5LjQ1NCIgaGVpZ2h0PSI5MC45MTciIHg9Ii0yMC43NzYiIHk9IjExLjkyNyIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8xMDg1OV80ODk1IiBzdGREZXZpYXRpb249IjEwLjEwOSIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9IlNWR29uU0VUYlJGIiB3aWR0aD0iNzkuNzMxIiBoZWlnaHQ9IjgxLjUwNSIgeD0iLTE5Ljg0NSIgeT0iMTUuNDU5IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzEwODU5XzQ4OTUiIHN0ZERldmlhdGlvbj0iMTAuMTA5Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iU1ZHU043b2Z6NkIiIHdpZHRoPSI3NS4xMTciIGhlaWdodD0iNzMuNzU4IiB4PSIyOS44MzIiIHk9Ii0xMS41NTIiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMTA4NTlfNDg5NSIgc3RkRGV2aWF0aW9uPSI5LjYwNiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9IlNWR0h2YnBQdk9uIiB3aWR0aD0iNzguMTM1IiBoZWlnaHQ9Ijc4Ljc1OCIgeD0iLTM4LjU4MyIgeT0iLTE2LjI1MyIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8xMDg1OV80ODk1IiBzdGREZXZpYXRpb249IjguNzA2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iU1ZHN0ptZndlUmQiIHdpZHRoPSI3OC44NzciIGhlaWdodD0iNzcuNTM5IiB4PSI4LjEwNyIgeT0iLTUuOTY2IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzEwODU5XzQ4OTUiIHN0ZERldmlhdGlvbj0iNy43NzUiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJTVkdnR2tpeWJDTiIgd2lkdGg9IjU2LjI3MiIgaGVpZ2h0PSI1MS44MSIgeD0iMTMuNTg3IiB5PSItMTguNDg4IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzEwODU5XzQ4OTUiIHN0ZERldmlhdGlvbj0iNi45NTciLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJTVkd4RVk2bGNybSIgd2lkdGg9IjcwLjg1NiIgaGVpZ2h0PSI2OS4zMDYiIHg9Ii0xNS41MjYiIHk9Ii0zMS4yOTciIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMTA4NTlfNDg5NSIgc3RkRGV2aWF0aW9uPSI1Ljg3NiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9IlNWR01aTENwMHlEIiB3aWR0aD0iNTUuNTAyIiBoZWlnaHQ9IjUxLjU3MSIgeD0iLTE0LjE2OCIgeT0iMjAuOTY0IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzEwODU5XzQ4OTUiIHN0ZERldmlhdGlvbj0iNy4yNzMiLz48L2ZpbHRlcj48bGluZWFyR3JhZGllbnQgaWQ9IlNWRzFvQU1tT091IiB4MT0iMTguNDQ3IiB4Mj0iNTIuMTUzIiB5MT0iNDMuNDIiIHkyPSIxNS4wMDQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNDg5M2ZjIi8+PHN0b3Agb2Zmc2V0PSIuMjciIHN0b3AtY29sb3I9IiM0ODkzZmMiLz48c3RvcCBvZmZzZXQ9Ii43NzciIHN0b3AtY29sb3I9IiM5NjlkZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNiZDk5ZmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjI4LjI2NSAxMTQuNDQxYy0xOS43MjEtOC40OS0zNi45NzQtMjAuMTM0LTUxLjc3Ni0zNC45MjdjLTE0Ljc5Mi0xNC43ODktMjYuNDM2LTMyLjA1Ni0zNC45My01MS43NzlhMTU0IDE1NCAwIDAgMS03Ljg4NC0yMy4yOTVBNS44NiA1Ljg2IDAgMCAwIDEyNy45OTkgMGE1Ljg2IDUuODYgMCAwIDAtNS42NzQgNC40NGExNTQgMTU0IDAgMCAxLTcuODgyIDIzLjI5NWMtOC40OTQgMTkuNzIzLTIwLjE0MSAzNi45OS0zNC45MjkgNTEuNzc5Yy0xNC43OTQgMTQuNzkzLTMyLjA1OCAyNi40MzctNTEuNzc5IDM0LjkyN2ExNTQgMTU0IDAgMCAxLTIzLjI5NyA3Ljg4OUE1Ljg1NSA1Ljg1NSAwIDAgMCAwIDEyNy45OTlhNS44NiA1Ljg2IDAgMCAwIDQuNDM4IDUuNjc4YTE1NCAxNTQgMCAwIDEgMjMuMjk3IDcuODg2YzE5LjcyMSA4LjQ5IDM2Ljk3OCAyMC4xMzkgNTEuNzc5IDM0LjkzYzE0Ljc5NSAxNC43ODkgMjYuNDM1IDMyLjA1NSAzNC45MjkgNTEuNzc0YTE1NCAxNTQgMCAwIDEgNy44ODIgMjMuMjk3YTUuODU0IDUuODU0IDAgMCAwIDUuNjc0IDQuNDM2YTUuODUgNS44NSAwIDAgMCA1LjY3Ni00LjQzNmExNTQgMTU0IDAgMCAxIDcuODg0LTIzLjI5N3ExMi43NDItMjkuNTggMzQuOTMtNTEuNzc0YzE0Ljc5My0xNC43OTEgMzIuMDU1LTI2LjQ0IDUxLjc3Ni0zNC45M2ExNTQgMTU0IDAgMCAxIDIzLjI5Ny03Ljg4NmE1Ljg2IDUuODYgMCAwIDAgNC40MzgtNS42NzhhNS44NTUgNS44NTUgMCAwIDAtNC40MzgtNS42NjlhMTU0LjQgMTU0LjQgMCAwIDEtMjMuMjk3LTcuODg5Ii8+PGcgZmlsdGVyPSJ1cmwoI1NWR3FvSXhWVjJoKSIgbWFzaz0idXJsKCNTVkdXcHc2R2N2aikiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0uMTAxIC0uMDQ5KXNjYWxlKDMuOTQzNikiPjxlbGxpcHNlIGN4PSIxNC40MDciIGN5PSIxNi45NSIgZmlsbD0iI2ZmZTQzMiIgcng9IjE0LjQwNyIgcnk9IjE2Ljk1IiB0cmFuc2Zvcm09InJvdGF0ZSgxOS41NTIgLTQ0LjU3NiAtMTYuNDk2KSIvPjwvZz48ZyBmaWx0ZXI9InVybCgjU1ZHT2FoQWtjakMpIiBtYXNrPSJ1cmwoI1NWR1dwdzZHY3ZqKSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLS4xMDEgLS4wNDkpc2NhbGUoMy45NDM2KSI+PGVsbGlwc2UgY3g9IjI3LjQzMyIgY3k9IjIuNTg3IiBmaWxsPSIjZmM0MTNkIiByeD0iMTguNjUyIiByeT0iMTkuMDYyIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNTVkd5VDRmTGVQbCkiIG1hc2s9InVybCgjU1ZHV3B3NkdjdmopIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtLjEwMSAtLjA0OSlzY2FsZSgzLjk0MzYpIj48ZWxsaXBzZSBjeD0iMTguOTUxIiBjeT0iNTcuMzg2IiBmaWxsPSIjMDBiOTVjIiByeD0iMTkuNDkzIiByeT0iMjUuMjUzIiB0cmFuc2Zvcm09InJvdGF0ZSgtMi43OTkgMTguOTUxIDU3LjM4NikiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI1NWR3lUNGZMZVBsKSIgbWFzaz0idXJsKCNTVkdXcHc2R2N2aikiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0uMTAxIC0uMDQ5KXNjYWxlKDMuOTQzNikiPjxlbGxpcHNlIGN4PSIxOC45NTEiIGN5PSI1Ny4zODYiIGZpbGw9IiMwMGI5NWMiIHJ4PSIxOS40OTMiIHJ5PSIyNS4yNTMiIHRyYW5zZm9ybT0icm90YXRlKC0yLjc5OSAxOC45NTEgNTcuMzg2KSIvPjwvZz48ZyBmaWx0ZXI9InVybCgjU1ZHb25TRVRiUkYpIiBtYXNrPSJ1cmwoI1NWR1dwdzZHY3ZqKSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLS4xMDEgLS4wNDkpc2NhbGUoMy45NDM2KSI+PGVsbGlwc2UgY3g9IjIwLjAyIiBjeT0iNTYuMjExIiBmaWxsPSIjMDBiOTVjIiByeD0iMTkuMTA3IiByeT0iMjEuMDM1IiB0cmFuc2Zvcm09InJvdGF0ZSgtMzEuMzE4IDIwLjAyIDU2LjIxMSkiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI1NWR1NON29mejZCKSIgbWFzaz0idXJsKCNTVkdXcHc2R2N2aikiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0uMTAxIC0uMDQ5KXNjYWxlKDMuOTQzNikiPjxlbGxpcHNlIGN4PSI2Ny4zOTEiIGN5PSIyNS4zMjciIGZpbGw9IiMzMTg2ZmYiIHJ4PSIxOC4zNDYiIHJ5PSIxNy42NjciLz48L2c+PGcgZmlsdGVyPSJ1cmwoI1NWR0h2YnBQdk9uKSIgbWFzaz0idXJsKCNTVkdXcHc2R2N2aikiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0uMTAxIC0uMDQ5KXNjYWxlKDMuOTQzNikiPjxlbGxpcHNlIGN4PSIyMS4yMjIiIGN5PSIyMi4zODQiIGZpbGw9IiNmYmJjMDQiIHJ4PSIyMS4yMjIiIHJ5PSIyMi4zODQiIHRyYW5zZm9ybT0icm90YXRlKDM3LjI1MiA5Ljc1MiAtOC4wMDkpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNTVkc3Sm1md2VSZCkiIG1hc2s9InVybCgjU1ZHV3B3NkdjdmopIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtLjEwMSAtLjA0OSlzY2FsZSgzLjk0MzYpIj48ZWxsaXBzZSBjeD0iMjQuNDY5IiBjeT0iMjIuNjA0IiBmaWxsPSIjMzE4NmZmIiByeD0iMjQuNDY5IiByeT0iMjIuNjA0IiB0cmFuc2Zvcm09InJvdGF0ZSgzNC41MSAxOS41ODcgNjQuODUyKSIvPjwvZz48ZyBmaWx0ZXI9InVybCgjU1ZHZ0draXliQ04pIiBtYXNrPSJ1cmwoI1NWR1dwdzZHY3ZqKSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLS4xMDEgLS4wNDkpc2NhbGUoMy45NDM2KSI+PHBhdGggZmlsbD0iIzc0OWJmZiIgZD0iTTU0Ljk4NC0yLjMzNmMyLjgzMyAzLjg1Mi0uODA4IDExLjM0LTguMTMxIDE2LjcyN3MtMTUuNTU3IDYuNjMxLTE4LjM5IDIuNzhjLTIuODMzLTMuODUzLjgwNy0xMS4zNDIgOC4xMy0xNi43MjhzMTUuNTU4LTYuNjMxIDE4LjM5LTIuNzgiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI1NWR3hFWTZsY3JtKSIgbWFzaz0idXJsKCNTVkdXcHc2R2N2aikiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0uMTAxIC0uMDQ5KXNjYWxlKDMuOTQzNikiPjxlbGxpcHNlIGN4PSIxOS45MDIiIGN5PSIzLjM1NiIgZmlsbD0iI2ZjNDEzZCIgcng9IjI3Ljk3MSIgcnk9IjE3LjM4OCIgdHJhbnNmb3JtPSJyb3RhdGUoLTQyLjg0OCAxOS45MDIgMy4zNTYpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNTVkdNWkxDcDB5RCkiIG1hc2s9InVybCgjU1ZHV3B3NkdjdmopIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtLjEwMSAtLjA0OSlzY2FsZSgzLjk0MzYpIj48ZWxsaXBzZSBjeD0iMTMuNTgzIiBjeT0iNDYuNzUiIGZpbGw9IiNmZmVlNDgiIHJ4PSIxNC45ODkiIHJ5PSI4LjcxNyIgdHJhbnNmb3JtPSJyb3RhdGUoMzUuNTkyIDEzLjU4MyA0Ni43NSkiLz48L2c+PG1hc2sgaWQ9IlNWR1dwdzZHY3ZqIiB3aWR0aD0iNjUiIGhlaWdodD0iNjUiIHg9IjAiIHk9IjAiIG1hc2tVbml0cz0idXNlclNwYWNlT25Vc2UiIHN0eWxlPSJtYXNrLXR5cGU6YWxwaGEiPjxwYXRoIGQ9Ik0zMi40NDcgMGMuNjggMCAxLjI3My40NjUgMS40MzkgMS4xMjVhMzkgMzkgMCAwIDAgMS45OTkgNS45MDVxMy4yMyA3LjUgOC44NTQgMTMuMTI1cTUuNjI3IDUuNjI2IDEzLjEyNSA4Ljg1NWEzOSAzOSAwIDAgMCA1LjkwNiAxLjk5OWMuNjYuMTY2IDEuMTI0Ljc1OCAxLjEyNCAxLjQzOHMtLjQ2NCAxLjI3My0xLjEyNSAxLjQzOWEzOSAzOSAwIDAgMC01LjkwNSAxLjk5OXEtNy41IDMuMjMtMTMuMTI1IDguODU0cS01LjYyNSA1LjYyNy04Ljg1NCAxMy4xMjVhMzkgMzkgMCAwIDAtMiA1LjkwNmExLjQ4NSAxLjQ4NSAwIDAgMS0xLjQzOCAxLjEyNGMtLjY4IDAtMS4yNzItLjQ2NC0xLjQzOC0xLjEyNWEzOSAzOSAwIDAgMC0yLTUuOTA1cS0zLjIyNy03LjUtOC44NTQtMTMuMTI1cS01LjYyNS01LjYyNS0xMy4xMjUtOC44NTRhMzkgMzkgMCAwIDAtNS45MDUtMkExLjQ4NSAxLjQ4NSAwIDAgMSAwIDMyLjQ0OGMwLS42OC40NjUtMS4yNzIgMS4xMjUtMS40MzhhMzkgMzkgMCAwIDAgNS45MDUtMnE3LjUtMy4yMjggMTMuMTI1LTguODU0cTUuNjI2LTUuNjI0IDguODU1LTEzLjEyNWEzOSAzOSAwIDAgMCAxLjk5OS01LjkwNUExLjQ4NSAxLjQ4NSAwIDAgMSAzMi40NDcgMCIvPjxwYXRoIGZpbGw9InVybCgjU1ZHMW9BTW1PT3UpIiBkPSJNMzIuNDQ3IDBjLjY4IDAgMS4yNzMuNDY1IDEuNDM5IDEuMTI1YTM5IDM5IDAgMCAwIDEuOTk5IDUuOTA1cTMuMjMgNy41IDguODU0IDEzLjEyNXE1LjYyNyA1LjYyNiAxMy4xMjUgOC44NTVhMzkgMzkgMCAwIDAgNS45MDYgMS45OTljLjY2LjE2NiAxLjEyNC43NTggMS4xMjQgMS40MzhzLS40NjQgMS4yNzMtMS4xMjUgMS40MzlhMzkgMzkgMCAwIDAtNS45MDUgMS45OTlxLTcuNSAzLjIzLTEzLjEyNSA4Ljg1NHEtNS42MjUgNS42MjctOC44NTQgMTMuMTI1YTM5IDM5IDAgMCAwLTIgNS45MDZhMS40ODUgMS40ODUgMCAwIDEtMS40MzggMS4xMjRjLS42OCAwLTEuMjcyLS40NjQtMS40MzgtMS4xMjVhMzkgMzkgMCAwIDAtMi01LjkwNXEtMy4yMjctNy41LTguODU0LTEzLjEyNXEtNS42MjUtNS42MjUtMTMuMTI1LTguODU0YTM5IDM5IDAgMCAwLTUuOTA1LTJBMS40ODUgMS40ODUgMCAwIDEgMCAzMi40NDhjMC0uNjguNDY1LTEuMjcyIDEuMTI1LTEuNDM4YTM5IDM5IDAgMCAwIDUuOTA1LTJxNy41LTMuMjI4IDEzLjEyNS04Ljg1NHE1LjYyNi01LjYyNCA4Ljg1NS0xMy4xMjVhMzkgMzkgMCAwIDAgMS45OTktNS45MDVBMS40ODUgMS40ODUgMCAwIDEgMzIuNDQ3IDAiLz48L21hc2s+PC9zdmc+"><img class="sk-python" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU1Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9IlNWR2czOVdsZWVQIiB4MT0iMTIuOTU5JSIgeDI9Ijc5LjYzOSUiIHkxPSIxMi4wMzklIiB5Mj0iNzguMjAxJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4N2ViOCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM2Njk5NCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJTVkdsWG9Sa2M0VCIgeDE9IjE5LjEyOCUiIHgyPSI5MC43NDIlIiB5MT0iMjAuNTc5JSIgeTI9Ijg4LjQyOSUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmUwNTIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmMzMzEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI1NWR2czOVdsZWVQKSIgZD0iTTEyNi45MTYuMDcyYy02NC44MzIgMC02MC43ODQgMjguMTE1LTYwLjc4NCAyOC4xMTVsLjA3MiAyOS4xMjhoNjEuODY4djguNzQ1SDQxLjYzMVMuMTQ1IDYxLjM1NS4xNDUgMTI2Ljc3YzAgNjUuNDE3IDM2LjIxIDYzLjA5NyAzNi4yMSA2My4wOTdoMjEuNjF2LTMwLjM1NnMtMS4xNjUtMzYuMjEgMzUuNjMyLTM2LjIxaDYxLjM2MnMzNC40NzUuNTU3IDM0LjQ3NS0zMy4zMTlWMzMuOTdTMTk0LjY3LjA3MiAxMjYuOTE2LjA3Mk05Mi44MDIgMTkuNjZhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMtMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMtMTEuMTMiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR2xYb1JrYzRUKSIgZD0iTTEyOC43NTcgMjU0LjEyNmM2NC44MzIgMCA2MC43ODQtMjguMTE1IDYwLjc4NC0yOC4xMTVsLS4wNzItMjkuMTI3SDEyNy42di04Ljc0NWg4Ni40NDFzNDEuNDg2IDQuNzA1IDQxLjQ4Ni02MC43MTJjMC02NS40MTYtMzYuMjEtNjMuMDk2LTM2LjIxLTYzLjA5NmgtMjEuNjF2MzAuMzU1czEuMTY1IDM2LjIxLTM1LjYzMiAzNi4yMWgtNjEuMzYycy0zNC40NzUtLjU1Ny0zNC40NzUgMzMuMzJ2NTYuMDEzcy01LjIzNSAzMy44OTcgNjIuNTE4IDMzLjg5N20zNC4xMTQtMTkuNTg2YTExLjEyIDExLjEyIDAgMCAxLTExLjEzLTExLjEzYTExLjEyIDExLjEyIDAgMCAxIDExLjEzLTExLjEzMWExMS4xMiAxMS4xMiAwIDAgMSAxMS4xMyAxMS4xM2ExMS4xMiAxMS4xMiAwIDAgMS0xMS4xMyAxMS4xMyIvPjwvc3ZnPg=="></div>
+      <h2>AI &amp; language models</h2>
+      <ul><li>Gemini</li><li>Prompt design</li><li>Retrieval-augmented generation</li><li>Document parsing</li><li>Multi-agent workflows</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/UstadAI" target="_blank" rel="noopener noreferrer">Ustaad AI ↗</a>
+      <p>I used Gemini for learning conversations and built a workflow that turns classroom transcripts into study notes.</p></div>
+    </article>
+    <article data-area="Web">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-react" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjI4Ij48cGF0aCBmaWxsPSIjMDBkOGZmIiBkPSJNMjEwLjQ4MyA3My44MjRhMTcyIDE3MiAwIDAgMC04LjI0LTIuNTk3Yy40NjUtMS45Ljg5My0zLjc3NyAxLjI3My01LjYyMWM2LjIzOC0zMC4yODEgMi4xNi01NC42NzYtMTEuNzY5LTYyLjcwOGMtMTMuMzU1LTcuNy0zNS4xOTYuMzI5LTU3LjI1NCAxOS41MjZhMTcxIDE3MSAwIDAgMC02LjM3NSA1Ljg0OGExNTYgMTU2IDAgMCAwLTQuMjQxLTMuOTE3QzEwMC43NTkgMy44MjkgNzcuNTg3LTQuODIyIDYzLjY3MyAzLjIzM0M1MC4zMyAxMC45NTcgNDYuMzc5IDMzLjg5IDUxLjk5NSA2Mi41ODhhMTcxIDE3MSAwIDAgMCAxLjg5MiA4LjQ4Yy0zLjI4LjkzMi02LjQ0NSAxLjkyNC05LjQ3NCAyLjk4QzE3LjMwOSA4My40OTggMCA5OC4zMDcgMCAxMTMuNjY4YzAgMTUuODY1IDE4LjU4MiAzMS43NzggNDYuODEyIDQxLjQyN2ExNDYgMTQ2IDAgMCAwIDYuOTIxIDIuMTY1YTE2OCAxNjggMCAwIDAtMi4wMSA5LjEzOGMtNS4zNTQgMjguMi0xLjE3MyA1MC41OTEgMTIuMTM0IDU4LjI2NmMxMy43NDQgNy45MjYgMzYuODEyLS4yMiA1OS4yNzMtMTkuODU1YTE0NiAxNDYgMCAwIDAgNS4zNDItNC45MjNhMTY4IDE2OCAwIDAgMCA2LjkyIDYuMzE0YzIxLjc1OCAxOC43MjIgNDMuMjQ2IDI2LjI4MiA1Ni41NCAxOC41ODZjMTMuNzMxLTcuOTQ5IDE4LjE5NC0zMi4wMDMgMTIuNC02MS4yNjhhMTQ1IDE0NSAwIDAgMC0xLjUzNS02Ljg0MmMxLjYyLS40OCAzLjIxLS45NzQgNC43Ni0xLjQ4OGMyOS4zNDgtOS43MjMgNDguNDQzLTI1LjQ0MyA0OC40NDMtNDEuNTJjMC0xNS40MTctMTcuODY4LTMwLjMyNi00NS41MTctMzkuODQ0bS02LjM2NSA3MC45ODRxLTIuMTAyLjY5NC00LjMgMS4zNDVjLTMuMjQtMTAuMjU3LTcuNjEyLTIxLjE2My0xMi45NjMtMzIuNDMyYzUuMTA2LTExIDkuMzEtMjEuNzY3IDEyLjQ1OS0zMS45NTdjMi42MTkuNzU4IDUuMTYgMS41NTcgNy42MSAyLjRjMjMuNjkgOC4xNTYgMzguMTQgMjAuMjEzIDM4LjE0IDI5LjUwNGMwIDkuODk2LTE1LjYwNiAyMi43NDMtNDAuOTQ2IDMxLjE0bS0xMC41MTQgMjAuODM0YzIuNTYyIDEyLjk0IDIuOTI3IDI0LjY0IDEuMjMgMzMuNzg3Yy0xLjUyNCA4LjIxOS00LjU5IDEzLjY5OC04LjM4MiAxNS44OTNjLTguMDY3IDQuNjctMjUuMzItMS40LTQzLjkyNy0xNy40MTJhMTU3IDE1NyAwIDAgMS02LjQzNy01Ljg3YzcuMjE0LTcuODg5IDE0LjQyMy0xNy4wNiAyMS40NTktMjcuMjQ2YzEyLjM3Ni0xLjA5OCAyNC4wNjgtMi44OTQgMzQuNjcxLTUuMzQ1cS43ODUgMy4xNjIgMS4zODYgNi4xOTNNODcuMjc2IDIxNC41MTVjLTcuODgyIDIuNzgzLTE0LjE2IDIuODYzLTE3Ljk1NS42NzVjLTguMDc1LTQuNjU3LTExLjQzMi0yMi42MzYtNi44NTMtNDYuNzUyYTE1NyAxNTcgMCAwIDEgMS44NjktOC40OTljMTAuNDg2IDIuMzIgMjIuMDkzIDMuOTg4IDM0LjQ5OCA0Ljk5NGM3LjA4NCA5Ljk2NyAxNC41MDEgMTkuMTI4IDIxLjk3NiAyNy4xNWExMzUgMTM1IDAgMCAxLTQuODc3IDQuNDkyYy05LjkzMyA4LjY4Mi0xOS44ODYgMTQuODQyLTI4LjY1OCAxNy45NE01MC4zNSAxNDQuNzQ3Yy0xMi40ODMtNC4yNjctMjIuNzkyLTkuODEyLTI5Ljg1OC0xNS44NjNjLTYuMzUtNS40MzctOS41NTUtMTAuODM2LTkuNTU1LTE1LjIxNmMwLTkuMzIyIDEzLjg5Ny0yMS4yMTIgMzcuMDc2LTI5LjI5M2MyLjgxMy0uOTggNS43NTctMS45MDUgOC44MTItMi43NzNjMy4yMDQgMTAuNDIgNy40MDYgMjEuMzE1IDEyLjQ3NyAzMi4zMzJjLTUuMTM3IDExLjE4LTkuMzk5IDIyLjI0OS0xMi42MzQgMzIuNzkyYTEzNSAxMzUgMCAwIDEtNi4zMTgtMS45NzltMTIuMzc4LTg0LjI2Yy00LjgxMS0yNC41ODctMS42MTYtNDMuMTM0IDYuNDI1LTQ3Ljc4OWM4LjU2NC00Ljk1OCAyNy41MDIgMi4xMTEgNDcuNDYzIDE5LjgzNWExNDQgMTQ0IDAgMCAxIDMuODQxIDMuNTQ1Yy03LjQzOCA3Ljk4Ny0xNC43ODcgMTcuMDgtMjEuODA4IDI2Ljk4OGMtMTIuMDQgMS4xMTYtMjMuNTY1IDIuOTA4LTM0LjE2MSA1LjMwOWExNjAgMTYwIDAgMCAxLTEuNzYtNy44ODdtMTEwLjQyNyAyNy4yNjhhMzQ4IDM0OCAwIDAgMC03Ljc4NS0xMi44MDNjOC4xNjggMS4wMzMgMTUuOTk0IDIuNDA0IDIzLjM0MyA0LjA4Yy0yLjIwNiA3LjA3Mi00Ljk1NiAxNC40NjUtOC4xOTMgMjIuMDQ1YTM4MSAzODEgMCAwIDAtNy4zNjUtMTMuMzIybS00NS4wMzItNDMuODYxYzUuMDQ0IDUuNDY1IDEwLjA5NiAxMS41NjYgMTUuMDY1IDE4LjE4NmEzMjIgMzIyIDAgMCAwLTMwLjI1Ny0uMDA2YzQuOTc0LTYuNTU5IDEwLjA2OS0xMi42NTIgMTUuMTkyLTE4LjE4TTgyLjgwMiA4Ny44M2EzMjMgMzIzIDAgMCAwLTcuMjI3IDEzLjIzOGMtMy4xODQtNy41NTMtNS45MDktMTQuOTgtOC4xMzQtMjIuMTUyYzcuMzA0LTEuNjM0IDE1LjA5My0yLjk3IDIzLjIwOS0zLjk4NGEzMjIgMzIyIDAgMCAwLTcuODQ4IDEyLjg5N204LjA4MSA2NS4zNTJjLTguMzg1LS45MzYtMTYuMjkxLTIuMjAzLTIzLjU5My0zLjc5M2MyLjI2LTcuMyA1LjA0NS0xNC44ODUgOC4yOTgtMjIuNmEzMjEgMzIxIDAgMCAwIDcuMjU3IDEzLjI0NmMyLjU5NCA0LjQ4IDUuMjggOC44NjggOC4wMzggMTMuMTQ3bTM3LjU0MiAzMS4wM2MtNS4xODQtNS41OTItMTAuMzU0LTExLjc3OS0xNS40MDMtMTguNDMzYzQuOTAyLjE5MiA5Ljg5OS4yOSAxNC45NzguMjljNS4yMTggMCAxMC4zNzYtLjExNyAxNS40NTMtLjM0M2MtNC45ODUgNi43NzQtMTAuMDE4IDEyLjk3LTE1LjAyOCAxOC40ODZtNTIuMTk4LTU3LjgxN2MzLjQyMiA3LjggNi4zMDYgMTUuMzQ1IDguNTk2IDIyLjUyYy03LjQyMiAxLjY5NC0xNS40MzYgMy4wNTgtMjMuODggNC4wNzFhMzgyIDM4MiAwIDAgMCA3Ljg1OS0xMy4wMjZhMzQ3IDM0NyAwIDAgMCA3LjQyNS0xMy41NjVtLTE2Ljg5OCA4LjEwMWEzNTkgMzU5IDAgMCAxLTEyLjI4MSAxOS44MTVhMzI5IDMyOSAwIDAgMS0yMy40NDQuODIzYy03Ljk2NyAwLTE1LjcxNi0uMjQ4LTIzLjE3OC0uNzMyYTMxMCAzMTAgMCAwIDEtMTIuNTEzLTE5Ljg0NmguMDAxYTMwNyAzMDcgMCAwIDEtMTAuOTIzLTIwLjYyN2EzMTAgMzEwIDAgMCAxIDEwLjg5LTIwLjYzN2wtLjAwMS4wMDFhMzA3IDMwNyAwIDAgMSAxMi40MTMtMTkuNzYxYzcuNjEzLS41NzYgMTUuNDItLjg3NiAyMy4zMS0uODc2SDEyOGM3LjkyNiAwIDE1Ljc0My4zMDMgMjMuMzU0Ljg4M2EzMjkgMzI5IDAgMCAxIDEyLjMzNSAxOS42OTVhMzU5IDM1OSAwIDAgMSAxMS4wMzYgMjAuNTRhMzMwIDMzMCAwIDAgMS0xMSAyMC43MjJtMjIuNTYtMTIyLjEyNGM4LjU3MiA0Ljk0NCAxMS45MDYgMjQuODgxIDYuNTIgNTEuMDI2cS0uNTE4IDIuNTA0LTEuMTUgNS4wOWMtMTAuNjIyLTIuNDUyLTIyLjE1NS00LjI3NS0zNC4yMy01LjQwOGMtNy4wMzQtMTAuMDE3LTE0LjMyMy0xOS4xMjQtMjEuNjQtMjcuMDA4YTE2MSAxNjEgMCAwIDEgNS44ODgtNS40YzE4LjktMTYuNDQ3IDM2LjU2NC0yMi45NDEgNDQuNjEyLTE4LjNNMTI4IDkwLjgwOGMxMi42MjUgMCAyMi44NiAxMC4yMzUgMjIuODYgMjIuODZzLTEwLjIzNSAyMi44Ni0yMi44NiAyMi44NnMtMjIuODYtMTAuMjM1LTIyLjg2LTIyLjg2czEwLjIzNS0yMi44NiAyMi44Ni0yMi44NiIvPjwvc3ZnPg=="><img class="sk-ts" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBmaWxsPSIjMzE3OGM2IiBkPSJNMjAgMGgyMTZjMTEuMDQ2IDAgMjAgOC45NTQgMjAgMjB2MjE2YzAgMTEuMDQ2LTguOTU0IDIwLTIwIDIwSDIwYy0xMS4wNDYgMC0yMC04Ljk1NC0yMC0yMFYyMEMwIDguOTU0IDguOTU0IDAgMjAgMCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNTAuNTE4IDIwMC40NzV2MjcuNjJxNi43MzggMy40NTMgMTUuOTM4IDUuMTc5VDE4NS44NDkgMjM1cTkuOTM0IDAgMTguODc0LTEuODk5dDE1LjY3OC02LjI1N3E2LjczOC00LjM1OSAxMC42NjktMTEuMzk0cTMuOTMtNy4wMzMgMy45My0xNy4zOTFxMC03LjUxLTIuMjQ2LTEzLjE2M2EzMC44IDMwLjggMCAwIDAtNi40NzktMTAuMDU1cS00LjIzMi00LjQwMi0xMC4xNDktNy44OTh0LTEzLjM0Ny02LjYwMnEtNS40NDItMi4yNDUtOS43NjEtNC4zNTl0LTcuMzQyLTQuMzE2cS0zLjAyNC0yLjItNC42NjUtNC42NjF0LTEuNjQxLTUuNTY3cTAtMi44NDggMS40NjgtNS4xMzVxMS40NjktMi4yODggNC4xNDctMy45Mjd0Ni41NjUtMi41NDdxMy44ODctLjkwNiA4LjYzOC0uOTA2cTMuNDU2IDAgNy4yOTkuNTE4cTMuODQ0LjUxNyA3LjczMiAxLjU5N2E1NCA1NCAwIDAgMSA3LjU1OCAyLjcxOWE0MS43IDQxLjcgMCAwIDEgNi43ODEgMy43OTd2LTI1LjgwN3EtNi4zMDYtMi40MTctMTMuNzc4LTMuNTgyVDE5OC42MzMgMTA3cS05Ljg0NyAwLTE4LjY1OCAyLjExNXEtOC44MTEgMi4xMTQtMTUuNTA2IDYuNjAycS02LjY5NCA0LjQ5LTEwLjU4MiAxMS40MzdRMTUwIDEzNC4xMDIgMTUwIDE0My43NjlxMCAxMi4zNDIgNy4xMjcgMjEuMDZ0MjEuNjM4IDE0Ljc1OWEyOTIgMjkyIDAgMCAxIDEwLjYyNSA0LjU3NXE0LjkyNCAyLjI0NCA4LjUwOSA0LjY2dDUuNjU4IDUuMjY1dDIuMDczIDYuNDc0YTkuOSA5LjkgMCAwIDEtMS4yOTYgNC45NjNxLTEuMjk1IDIuMjg3LTMuOTMgMy45N3QtNi41NjUgMi42MzJ0LTkuMi45NXEtOC45ODMgMC0xNy43OTQtMy4xNTF0LTE2LjMyNy05LjQ1MW0tNDYuMDM2LTY4LjczM0gxNDBWMTA5SDQxdjIyLjc0MmgzNS4zNDVWMjMzaDI4LjEzN3oiLz48L3N2Zz4="><img class="sk-next" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9IlNWR3JEb3U2ZHdnIiB4MT0iNTUuNjMzJSIgeDI9IjgzLjIyOCUiIHkxPSI1Ni4zODUlIiB5Mj0iOTYuMDglIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHOW9uVE9idEIiIHgxPSI1MCUiIHgyPSI0OS45NTMlIiB5MT0iMCUiIHkyPSI3My40MzglIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxjaXJjbGUgaWQ9IlNWR041ZVFxZU1LIiBjeD0iMTI4IiBjeT0iMTI4IiByPSIxMjgiLz48L2RlZnM+PG1hc2sgaWQ9IlNWR01YMndHZHZtIiBmaWxsPSIjZmZmIj48dXNlIGhyZWY9IiNTVkdONWVRcWVNSyIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI1NWR01YMndHZHZtKSI+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMTI4IiByPSIxMjgiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR3JEb3U2ZHdnKSIgZD0iTTIxMi42MzQgMjI0LjAyOEw5OC4zMzUgNzYuOEg3Ni44djEwMi4zNTdoMTcuMjI4Vjk4LjY4TDE5OS4xMSAyMzQuNDQ2YTEyOCAxMjggMCAwIDAgMTMuNTI0LTEwLjQxOCIvPjxwYXRoIGZpbGw9InVybCgjU1ZHOW9uVE9idEIpIiBkPSJNMTYzLjU1NiA3Ni44aDE3LjA2N3YxMDIuNGgtMTcuMDY3eiIvPjwvZz48L3N2Zz4="></div>
+      <h2>Frontend development</h2>
+      <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS</li><li>Tailwind CSS</li><li>Vite</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/SahulatAI" target="_blank" rel="noopener noreferrer">SahulatAI ↗</a>
+      <p>I built a multilingual interface for civic services with React, TypeScript and Vite.</p></div>
+    </article>
+    <article data-area="Web">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-node" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjg5Ij48cGF0aCBmaWxsPSIjNTM5ZTQzIiBkPSJNMTI4IDI4OC40NjRjLTMuOTc1IDAtNy42ODUtMS4wNi0xMS4xMy0yLjkxNWwtMzUuMjQ3LTIwLjkzNmMtNS4zLTIuOTE1LTIuNjUtMy45NzUtMS4wNi00LjUwNWM3LjE1NS0yLjM4NSA4LjQ4LTIuOTE1IDE1LjktNy4xNTZjLjc5Ni0uNTMgMS44NTYtLjI2NSAyLjY1LjI2NWwyNy4wMzIgMTYuMTY2YzEuMDYuNTMgMi4zODUuNTMgMy4xOCAwbDEwNS43NC02MS4yMTdjMS4wNi0uNTMgMS41OS0xLjU5IDEuNTktMi45MTVWODMuMDhjMC0xLjMyNS0uNTMtMi4zODUtMS41OS0yLjkxNWwtMTA1Ljc0LTYwLjk1M2MtMS4wNi0uNTMtMi4zODUtLjUzLTMuMTggMEwyMC40MDUgODAuMTY2Yy0xLjA2LjUzLTEuNTkgMS44NTUtMS41OSAyLjkxNXYxMjIuMTdjMCAxLjA2LjUzIDIuMzg1IDEuNTkgMi45MTVsMjguODg3IDE2LjY5NWMxNS42MzYgNy45NSAyNS40NC0xLjMyNSAyNS40NC0xMC42VjkzLjY4YzAtMS41OSAxLjMyNi0zLjE4IDMuMTgxLTMuMThoMTMuNTE2YzEuNTkgMCAzLjE4IDEuMzI1IDMuMTggMy4xOHYxMjAuNThjMCAyMC45MzYtMTEuMzk2IDMzLjEyNi0zMS4yNzIgMzMuMTI2Yy02LjA5NSAwLTEwLjg2NSAwLTI0LjM4LTYuNjI1bC0yNy44MjctMTUuOUM0LjI0IDIyMC44ODUgMCAyMTMuNDY1IDAgMjA1LjUxNVY4My4zNDZDMCA3NS4zOTYgNC4yNCA2Ny45NzYgMTEuMTMgNjRMMTE2Ljg3IDIuNzgzYzYuNjI1LTMuNzEgMTUuNjM1LTMuNzEgMjIuMjYgMEwyNDQuODcgNjRDMjUxLjc2IDY3Ljk3NSAyNTYgNzUuMzk1IDI1NiA4My4zNDZ2MTIyLjE3YzAgNy45NS00LjI0IDE1LjM3LTExLjEzIDE5LjM0NUwxMzkuMTMgMjg2LjA4Yy0zLjQ0NSAxLjU5LTcuNDIgMi4zODUtMTEuMTMgMi4zODVtMzIuNTk2LTg0LjAwOWMtNDYuMzc3IDAtNTUuOTE3LTIxLjItNTUuOTE3LTM5LjIyMWMwLTEuNTkgMS4zMjUtMy4xOCAzLjE4LTMuMThoMTMuNzhjMS41OSAwIDIuOTE2IDEuMDYgMi45MTYgMi42NWMyLjEyIDE0LjA0NSA4LjIxNSAyMC45MzYgMzYuMzA2IDIwLjkzNmMyMi4yNjEgMCAzMS44MDItNS4wMzUgMzEuODAyLTE2Ljk2YzAtNi44OTEtMi42NS0xMS45MjYtMzcuMzY3LTE1LjM3MmMtMjguODg2LTIuOTE1LTQ2LjkwNy05LjI3NS00Ni45MDctMzIuMzNjMC0yMS40NjcgMTguMDItMzQuMTg3IDQ4LjIzMi0zNC4xODdjMzMuOTIxIDAgNTAuNjE3IDExLjY2IDUyLjczNyAzNy4xMDFxMCAxLjE5My0uNzk1IDIuMzg1Yy0uNTMuNTMtMS4zMjUgMS4wNi0yLjEyIDEuMDZoLTEzLjc4Yy0xLjMyNiAwLTIuNjUtMS4wNi0yLjkxNi0yLjM4NWMtMy4xOC0xNC41NzUtMTEuMzk1LTE5LjM0NS0zMy4xMjYtMTkuMzQ1Yy0yNC4zOCAwLTI3LjI5NiA4LjQ4LTI3LjI5NiAxNC44NGMwIDcuNjg2IDMuNDQ1IDEwLjA3IDM2LjMwNiAxNC4zMWMzMi41OTcgNC4yNCA0Ny45NjcgMTAuMzM2IDQ3Ljk2NyAzMy4xMjdjLS4yNjUgMjMuMzIxLTE5LjM0NSAzNi41NzEtNTMuMDAyIDM2LjU3MSIvPjwvc3ZnPg=="><img class="sk-fast" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBmaWxsPSIjMDA5Njg4IiBkPSJNMTI4IDBDNTcuMzMgMCAwIDU3LjMzIDAgMTI4czU3LjMzIDEyOCAxMjggMTI4czEyOC01Ny4zMyAxMjgtMTI4UzE5OC42NyAwIDEyOCAwbS02LjY3IDIzMC42MDV2LTgwLjI4OEg3Ni42OTlsNjQuMTI4LTEyNC45MjJ2ODAuMjg4aDQyLjk2NnoiLz48L3N2Zz4="></div>
+      <h2>Backend &amp; real-time systems</h2>
+      <ul><li>Node.js</li><li>Express.js</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Socket.IO</li><li>Automation</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project" target="_blank" rel="noopener noreferrer">RentItOut ↗</a>
+      <p>Express handles listings and reservations. Socket.IO carries messages between renters and owners.</p></div>
+    </article>
+    <article data-area="Data">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-mongo" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgNTQ5Ij48cGF0aCBmaWxsPSIjMDFlYzY0IiBkPSJNMTc1LjYyMiA2MS4xMDhDMTUyLjYxMiAzMy44MDcgMTMyLjc5NyA2LjA3OCAxMjguNzQ5LjMyYTEuMDMgMS4wMyAwIDAgMC0xLjQ5MiAwYy00LjA0OCA1Ljc1OS0yMy44NjMgMzMuNDg3LTQ2Ljg3NCA2MC43ODhjLTE5Ny41MDcgMjUxLjg5NiAzMS4xMDggNDIxLjg5IDMxLjEwOCA0MjEuODlsMS45MTcgMS4yOGMxLjcwNCAyNi4yMzQgNS45NjYgNjMuOTg4IDUuOTY2IDYzLjk4OGgxNy4wNDVzNC4yNi0zNy41NCA1Ljk2NS02My45ODdsMS45MTgtMS40OTRjLjIxMy4yMTQgMjI4LjgyOC0xNjkuNzggMzEuMzItNDIxLjY3N20tNDcuNzI2IDQxOC4wNXMtMTAuMjI3LTguNzQ0LTEyLjk5Ny0xMy4yMjJ2LS40MjhsMTIuMzU4LTI3NC4yOTJjMC0uODUzIDEuMjc5LS44NTMgMS4yNzkgMGwxMi4zNTcgMjc0LjI5MnYuNDI4Yy0yLjc3IDQuNDc4LTEyLjk5NyAxMy4yMjMtMTIuOTk3IDEzLjIyMyIvPjwvc3ZnPg=="><img class="sk-firebase" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMzIyIj48cGF0aCBmaWxsPSIjZmY5MTAwIiBkPSJNODAuMTggMzEyLjI5NWMxMy40NTUgNS40MTQgMjguMDUgOC42MjggNDMuMzc2IDkuMTYzYTEyNy41IDEyNy41IDAgMCAwIDU4LjA5OC0xMS43MWMtMjEuMTQ1LTguMzA3LTQwLjI5NC0yMC40NTUtNTYuNjM4LTM1LjU2Yy0xMC41OTQgMTYuOTYzLTI2LjI2MyAzMC4zNi00NC44MzUgMzguMTA3Ii8+PHBhdGggZmlsbD0iI2ZmYzQwMCIgZD0iTTEyNS4wMTMgMjc0LjE5M2MtMzcuMzA3LTM0LjUwNC01OS45MzktODQuNDQ0LTU4LjAyNi0xMzkuMjE4Yy4wNjItMS43OC4xNTYtMy41NTcuMjY2LTUuMzM0YTk2LjYzIDk2LjYzIDAgMCAwLTUwLjQ1Ni41MjhDNi44MzggMTQ3LjYxNC44MjggMTY3LjYzLjA3OSAxODkuMDY5Qy0xLjg1MyAyNDQuNDAzIDMxLjYzMiAyOTIuNzUgODAuMTc4IDMxMi4zYzE4LjU3Mi03Ljc0NyAzNC4yNC0yMS4xMyA0NC44MzUtMzguMTA3Ii8+PHBhdGggZmlsbD0iI2ZmOTEwMCIgZD0iTTEyNS4wMTUgMjc0LjE5MWM4LjY3NC0xMy44OCAxMy45MzMtMzAuMTU0IDE0LjU0NS00Ny42ODdjMS42MS00Ni4xMi0yOS4zOTQtODUuNzk0LTcyLjMwNi05Ni44NjVjLS4xMSAxLjc3Ny0uMjAzIDMuNTU1LS4yNjUgNS4zMzRjLTEuOTEzIDU0Ljc3NSAyMC43MTkgMTA0LjcxNCA1OC4wMjYgMTM5LjIxOCIvPjxwYXRoIGZpbGw9IiNkZDJjMDAiIGQ9Ik0xMzQuNzYxIDBjLTI0LjQ0IDE5LjU4LTQzLjczOCA0NS4zOTYtNTUuNDE0IDc1LjEzNmExODAuNSAxODAuNSAwIDAgMC0xMi4xMTMgNTQuNTE1YzQyLjkxMiAxMS4wNyA3My45MTcgNTAuNzQ1IDcyLjMwNiA5Ni44NjVjLS42MTIgMTcuNTMyLTUuODg3IDMzLjc5LTE0LjU0NSA0Ny42ODdhMTgwLjcgMTgwLjcgMCAwIDAgNTYuNjM3IDM1LjU2YzQyLjQ0MS0xOS42MTggNzIuNTUzLTYxLjgzMyA3NC4yOTctMTExLjc2NGMxLjEyOS0zMi4zNTEtMTEuMy02MS4xODQtMjguODY0LTg1LjUyMUMyMDguNTE3IDg2LjczOCAxMzQuNzYgMCAxMzQuNzYgMCIvPjwvc3ZnPg=="></div>
+      <h2>Data &amp; storage</h2>
+      <ul><li>MongoDB</li><li>Mongoose</li><li>MySQL</li><li>SQL</li><li>Firestore</li><li>Cloudinary</li><li>Database systems</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project" target="_blank" rel="noopener noreferrer">RentItOut ↗</a>
+      <p>I used MongoDB transactions for reservations and Cloudinary to process listing photos.</p></div>
+    </article>
+    <article data-area="Apps">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-flutter" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjg0Ij48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9IlNWR1h4UTFrZDFpIiBjeD0iMi44MTQlIiBjeT0iNi44MTglIiByPSIxNTEuNDc1JSIgZng9IjIuODE0JSIgZnk9IjYuODE4JSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAuODA3NyAwIC4wMTMpIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4xIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHTDBFeVFickQiIHgxPSIxOS42NTclIiB4Mj0iNjkuODc0JSIgeTE9IjgxLjQ5MyUiIHkyPSI0Ny42NDMlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWEyMzdlIiBzdG9wLW9wYWNpdHk9Ii40Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMWEyMzdlIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSIjNTRjNWY4IiBkPSJNMjI4Ljg2NCAxMzAuNzg5aC04Ny4xODdsLTc2LjI3OCA3Ni4yOTZsNDMuNTg1IDQzLjU4NHpNNDMuNjAzIDE4NS4yODRMMCAxNDEuNjgxTDE0MS42ODEgMGg4Ny4xODd6Ii8+PHBhdGggZmlsbD0iIzAxNTc5YiIgZD0ibTEwOC45ODggMjUwLjY3bDMyLjY5MyAzMi42OTNoODcuMTg3bC03Ni4yOTUtNzYuMjc3eiIvPjxwYXRoIGZpbGw9InVybCgjU1ZHTDBFeVFickQpIiBkPSJtMTA4Ljk4OCAyNTAuNjdsNjQuNjU4LTIyLjM4M2wtMjEuMDczLTIxLjIwMXoiLz48cGF0aCBmaWxsPSIjMjliNmY2IiBkPSJtMTA4Ljk4MiAxNjMuNDc4bC00My41ODYgNDMuNTg1bDQzLjU4NiA0My41ODZsNDMuNTg1LTQzLjU4NnoiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR1h4UTFrZDFpKSIgZD0ibTIyOC44NjggMTMwLjc5bC03Ni4yNzcgNzYuMjc3bDc2LjI3NyA3Ni4yOTZoLTg3LjE4N2wtMzIuNjkzLTMyLjY5M2wtNDMuNjAyLTQzLjYwM2w3Ni4yOTUtNzYuMjc4ek0xNDEuNjgxIDBMMCAxNDEuNjgxbDQzLjYwMyA0My42MDNMMjI4Ljg2OCAweiIvPjwvc3ZnPg=="><img class="sk-java" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMzQ2Ij48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNODIuNTU0IDI2Ny40NzNzLTEzLjE5OCA3LjY3NSA5LjM5MyAxMC4yNzJjMjcuMzY5IDMuMTIyIDQxLjM1NiAyLjY3NSA3MS41MTctMy4wMzRjMCAwIDcuOTMgNC45NzIgMTkuMDAzIDkuMjc5Yy02Ny42MTEgMjguOTc3LTE1My4wMTktMS42NzktOTkuOTEzLTE2LjUxN20tOC4yNjItMzcuODE0cy0xNC44MDMgMTAuOTU4IDcuODA1IDEzLjI5NmMyOS4yMzYgMy4wMTYgNTIuMzI0IDMuMjYzIDkyLjI3Ni00LjQzYzAgMCA1LjUyNiA1LjYwMiAxNC4yMTUgOC42NjZjLTgxLjc0NyAyMy45MDQtMTcyLjc5OCAxLjg4NS0xMTQuMjk2LTE3LjUzMiIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNDMuOTQyIDE2NS41MTVjMTYuNjYgMTkuMTgtNC4zNzcgMzYuNDQtNC4zNzcgMzYuNDRzNDIuMzAxLTIxLjgzNyAyMi44NzQtNDkuMTgzYy0xOC4xNDQtMjUuNS0zMi4wNTktMzguMTcyIDQzLjI2OC04MS44NThjMCAwLTExOC4yMzggMjkuNTMtNjEuNzY1IDk0LjYiLz48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNMjMzLjM2NCAyOTUuNDQyczkuNzY3IDguMDQ3LTEwLjc1NyAxNC4yNzNjLTM5LjAyNiAxMS44MjMtMTYyLjQzMiAxNS4zOTMtMTk2LjcxNC40NzFjLTEyLjMyMy01LjM2IDEwLjc4Ny0xMi44IDE4LjA1Ni0xNC4zNjJjNy41ODEtMS42NDQgMTEuOTE0LTEuMzM3IDExLjkxNC0xLjMzN2MtMTMuNzA1LTkuNjU1LTg4LjU4MyAxOC45NTctMzguMDM0IDI3LjE1YzEzNy44NTMgMjIuMzU2IDI1MS4yOTItMTAuMDY2IDIxNS41MzUtMjYuMTk1TTg4LjkgMTkwLjQ4cy02Mi43NzEgMTQuOTEtMjIuMjI4IDIwLjMyM2MxNy4xMTggMi4yOTIgNTEuMjQzIDEuNzc0IDgzLjAzLS44OWMyNS45NzgtMi4xOSA1Mi4wNjMtNi44NSA1Mi4wNjMtNi44NXMtOS4xNiAzLjkyMy0xNS43ODcgOC40NDhjLTYzLjc0NCAxNi43NjUtMTg2Ljg4NiA4Ljk2Ni0xNTEuNDM1LTguMTgzYzI5Ljk4MS0xNC40OTIgNTQuMzU4LTEyLjg0OCA1NC4zNTgtMTIuODQ4bTExMi42MDUgNjIuOTQyYzY0LjgtMzMuNjcyIDM0LjgzOS02Ni4wMyAxMy45MjctNjEuNjdjLTUuMTI2IDEuMDY2LTcuNDExIDEuOTktNy40MTEgMS45OXMxLjkwMy0yLjk4IDUuNTM3LTQuMjdjNDEuMzctMTQuNTQ1IDczLjE4NyA0Mi44OTctMTMuMzU1IDY1LjY0N2MwIC4wMDEgMS4wMDMtLjg5NSAxLjMwMi0xLjY5NyIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNjIuNDM5LjM3MXMzNS44ODcgMzUuOS0zNC4wMzcgOTEuMTAxYy01Ni4wNzEgNDQuMjgyLTEyLjc4NiA2OS41My0uMDIzIDk4LjM3N2MtMzIuNzMtMjkuNTMtNTYuNzUtNTUuNTI2LTQwLjYzNS03OS43MkMxMTEuMzk1IDc0LjYxMiAxNzYuOTE4IDU3LjM5MyAxNjIuNDM5LjM3Ii8+PHBhdGggZmlsbD0iIzUzODJhMSIgZD0iTTk1LjI2OCAzNDQuNjY1YzYyLjE5OSAzLjk4MiAxNTcuNzEyLTIuMjA5IDE1OS45NzQtMzEuNjRjMCAwLTQuMzQ4IDExLjE1OC01MS40MDQgMjAuMDE4Yy01My4wODggOS45OS0xMTguNTY0IDguODI0LTE1Ny4zOTkgMi40MjFjLjAwMSAwIDcuOTUgNi41OCA0OC44MyA5LjIwMSIvPjwvc3ZnPg=="></div>
+      <h2>Mobile development</h2>
+      <ul><li>Flutter</li><li>Dart</li><li>Android development</li><li>Kotlin</li><li>Java</li><li>React Native</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/Antigravity-Action-Agent" target="_blank" rel="noopener noreferrer">Antigravity Action Agent ↗</a>
+      <p>The Flutter client displays suggested actions and compares the simulated outcomes.</p></div>
+    </article>
+    <article data-area="Core">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-cpp" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjg4Ij48cGF0aCBmaWxsPSIjNjQ5YWQyIiBkPSJNMjU1Ljk4NyA4NC41OWMtLjAwMi00LjgzNy0xLjAzNy05LjExMi0zLjEzLTEyLjc4MWMtMi4wNTQtMy42MDgtNS4xMzMtNi42MzItOS4yNjEtOS4wMjNjLTM0LjA4LTE5LjY1MS02OC4xOTUtMzkuMjQyLTEwMi4yNjQtNTguOTEzYy05LjE4NS01LjMwMy0xOC4wOS01LjExLTI3LjIwOC4yN2MtMTMuNTY1IDgtODEuNDggNDYuOTEtMTAxLjcxOSA1OC42MzJDNC4wNzEgNjcuNi4wMTUgNzQuOTg0LjAxMyA4NC41OEMwIDEyNC4xMDEuMDEzIDE2My42MiAwIDIwMy4xNDFjMCA0LjczLjk5MyA4LjkyMyAyLjk5MyAxMi41MzdjMi4wNTYgMy43MTcgNS4xNzcgNi44MjQgOS40MDEgOS4yNjljMjAuMjQgMTEuNzIyIDg4LjE2NCA1MC42MyAxMDEuNzI2IDU4LjYzMWM5LjEyMSA1LjM4MiAxOC4wMjcgNS41NzUgMjcuMjE1LjI3YzM0LjA3LTE5LjY3MiA2OC4xODYtMzkuMjYyIDEwMi4yNzItNTguOTEzYzQuMjI0LTIuNDQ0IDcuMzQ1LTUuNTUzIDkuNDAxLTkuMjY3YzEuOTk3LTMuNjE0IDIuOTkyLTcuODA2IDIuOTkyLTEyLjUzOWMwIDAgMC03OS4wMTgtLjAxMy0xMTguNTM5Ii8+PHBhdGggZmlsbD0iIzAwNDQ4MiIgZD0ibTEyOC4zOTIgMTQzLjQ3NmwtMTI1LjQgNzIuMjAyYzIuMDU3IDMuNzE3IDUuMTc4IDYuODI0IDkuNDAyIDkuMjY5YzIwLjI0IDExLjcyMiA4OC4xNjQgNTAuNjMgMTAxLjcyNiA1OC42MzFjOS4xMjEgNS4zODIgMTguMDI3IDUuNTc1IDI3LjIxNS4yN2MzNC4wNy0xOS42NzIgNjguMTg2LTM5LjI2MiAxMDIuMjcyLTU4LjkxM2M0LjIyNC0yLjQ0NCA3LjM0NS01LjU1MyA5LjQwMS05LjI2N3oiLz48cGF0aCBmaWxsPSIjMWE0Njc0IiBkPSJNOTEuMjUgMTY0Ljg2M2M3LjI5NyAxMi43MzggMjEuMDE0IDIxLjMzIDM2Ljc1IDIxLjMzYzE1LjgzMyAwIDI5LjYyOC04LjcgMzYuODg4LTIxLjU3NmwtMzYuNDk2LTIxLjE0MXoiLz48cGF0aCBmaWxsPSIjMDE1ODljIiBkPSJNMjU1Ljk4NyA4NC41OWMtLjAwMi00LjgzNy0xLjAzNy05LjExMi0zLjEzLTEyLjc4MWwtMTI0LjQ2NSA3MS42NjdsMTI0LjYxNiA3Mi4xOTJjMS45OTctMy42MTQgMi45OS03LjgwNiAyLjk5Mi0xMi41MzljMCAwIDAtNzkuMDE4LS4wMTMtMTE4LjUzOSIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yNDkuMTM1IDE0OC42MzZoLTkuNzM4djkuNzRoLTkuNzR2LTkuNzRoLTkuNzM3VjEzOC45aDkuNzM3di05LjczOGg5Ljc0djkuNzM4aDkuNzM4ek0xMjggNTguODQ3YzMxLjEzNSAwIDU4LjM1OCAxNi43NCA3My4xNyA0MS43MDlsLjQ0NC43NTlsLTM3LjAwMSAyMS4zMDdjLTcuMzMzLTEyLjYwOS0yMC45NzgtMjEuMDk0LTM2LjYxMy0yMS4wOTRjLTIzLjM4IDAtNDIuMzMzIDE4Ljk1My00Mi4zMzMgNDIuMzMyYTQyLjEzIDQyLjEzIDAgMCAwIDUuNTgzIDIxLjAwM2M3LjI5NyAxMi43MzggMjEuMDE0IDIxLjMzIDM2Ljc1IDIxLjMzYzE1LjY1OSAwIDI5LjMyNS04LjUxIDM2LjY0Ny0yMS4xNTNsLjI0MS0uNDIzbDM2Ljk0NyAyMS40MDZjLTE0LjY1IDI1LjU5Ny00Mi4yMjggNDIuODUxLTczLjgzNSA0Mi44NTFjLTMxLjU0OSAwLTU5LjA4NC0xNy4xODUtNzMuNzU0LTQyLjcwN2MtNy4xNjItMTIuNDU5LTExLjI2LTI2LjkwNC0xMS4yNi00Mi4zMDdjMC00Ni45NSAzOC4wNjEtODUuMDEzIDg1LjAxNC04NS4wMTNtNzUuODY1IDcwLjMxNHY5LjczOGg5LjczN3Y5LjczN2gtOS43Mzd2OS43NGgtOS43Mzh2LTkuNzRoLTkuNzM4VjEzOC45aDkuNzM4di05LjczOHoiLz48L3N2Zz4="><img class="sk-java" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMzQ2Ij48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNODIuNTU0IDI2Ny40NzNzLTEzLjE5OCA3LjY3NSA5LjM5MyAxMC4yNzJjMjcuMzY5IDMuMTIyIDQxLjM1NiAyLjY3NSA3MS41MTctMy4wMzRjMCAwIDcuOTMgNC45NzIgMTkuMDAzIDkuMjc5Yy02Ny42MTEgMjguOTc3LTE1My4wMTktMS42NzktOTkuOTEzLTE2LjUxN20tOC4yNjItMzcuODE0cy0xNC44MDMgMTAuOTU4IDcuODA1IDEzLjI5NmMyOS4yMzYgMy4wMTYgNTIuMzI0IDMuMjYzIDkyLjI3Ni00LjQzYzAgMCA1LjUyNiA1LjYwMiAxNC4yMTUgOC42NjZjLTgxLjc0NyAyMy45MDQtMTcyLjc5OCAxLjg4NS0xMTQuMjk2LTE3LjUzMiIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNDMuOTQyIDE2NS41MTVjMTYuNjYgMTkuMTgtNC4zNzcgMzYuNDQtNC4zNzcgMzYuNDRzNDIuMzAxLTIxLjgzNyAyMi44NzQtNDkuMTgzYy0xOC4xNDQtMjUuNS0zMi4wNTktMzguMTcyIDQzLjI2OC04MS44NThjMCAwLTExOC4yMzggMjkuNTMtNjEuNzY1IDk0LjYiLz48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNMjMzLjM2NCAyOTUuNDQyczkuNzY3IDguMDQ3LTEwLjc1NyAxNC4yNzNjLTM5LjAyNiAxMS44MjMtMTYyLjQzMiAxNS4zOTMtMTk2LjcxNC40NzFjLTEyLjMyMy01LjM2IDEwLjc4Ny0xMi44IDE4LjA1Ni0xNC4zNjJjNy41ODEtMS42NDQgMTEuOTE0LTEuMzM3IDExLjkxNC0xLjMzN2MtMTMuNzA1LTkuNjU1LTg4LjU4MyAxOC45NTctMzguMDM0IDI3LjE1YzEzNy44NTMgMjIuMzU2IDI1MS4yOTItMTAuMDY2IDIxNS41MzUtMjYuMTk1TTg4LjkgMTkwLjQ4cy02Mi43NzEgMTQuOTEtMjIuMjI4IDIwLjMyM2MxNy4xMTggMi4yOTIgNTEuMjQzIDEuNzc0IDgzLjAzLS44OWMyNS45NzgtMi4xOSA1Mi4wNjMtNi44NSA1Mi4wNjMtNi44NXMtOS4xNiAzLjkyMy0xNS43ODcgOC40NDhjLTYzLjc0NCAxNi43NjUtMTg2Ljg4NiA4Ljk2Ni0xNTEuNDM1LTguMTgzYzI5Ljk4MS0xNC40OTIgNTQuMzU4LTEyLjg0OCA1NC4zNTgtMTIuODQ4bTExMi42MDUgNjIuOTQyYzY0LjgtMzMuNjcyIDM0LjgzOS02Ni4wMyAxMy45MjctNjEuNjdjLTUuMTI2IDEuMDY2LTcuNDExIDEuOTktNy40MTEgMS45OXMxLjkwMy0yLjk4IDUuNTM3LTQuMjdjNDEuMzctMTQuNTQ1IDczLjE4NyA0Mi44OTctMTMuMzU1IDY1LjY0N2MwIC4wMDEgMS4wMDMtLjg5NSAxLjMwMi0xLjY5NyIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNjIuNDM5LjM3MXMzNS44ODcgMzUuOS0zNC4wMzcgOTEuMTAxYy01Ni4wNzEgNDQuMjgyLTEyLjc4NiA2OS41My0uMDIzIDk4LjM3N2MtMzIuNzMtMjkuNTMtNTYuNzUtNTUuNTI2LTQwLjYzNS03OS43MkMxMTEuMzk1IDc0LjYxMiAxNzYuOTE4IDU3LjM5MyAxNjIuNDM5LjM3Ii8+PHBhdGggZmlsbD0iIzUzODJhMSIgZD0iTTk1LjI2OCAzNDQuNjY1YzYyLjE5OSAzLjk4MiAxNTcuNzEyLTIuMjA5IDE1OS45NzQtMzEuNjRjMCAwLTQuMzQ4IDExLjE1OC01MS40MDQgMjAuMDE4Yy01My4wODggOS45OS0xMTguNTY0IDguODI0LTE1Ny4zOTkgMi40MjFjLjAwMSAwIDcuOTUgNi41OCA0OC44MyA5LjIwMSIvPjwvc3ZnPg=="><img class="sk-python" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU1Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9IlNWR2czOVdsZWVQIiB4MT0iMTIuOTU5JSIgeDI9Ijc5LjYzOSUiIHkxPSIxMi4wMzklIiB5Mj0iNzguMjAxJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4N2ViOCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM2Njk5NCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJTVkdsWG9Sa2M0VCIgeDE9IjE5LjEyOCUiIHgyPSI5MC43NDIlIiB5MT0iMjAuNTc5JSIgeTI9Ijg4LjQyOSUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmUwNTIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmMzMzEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI1NWR2czOVdsZWVQKSIgZD0iTTEyNi45MTYuMDcyYy02NC44MzIgMC02MC43ODQgMjguMTE1LTYwLjc4NCAyOC4xMTVsLjA3MiAyOS4xMjhoNjEuODY4djguNzQ1SDQxLjYzMVMuMTQ1IDYxLjM1NS4xNDUgMTI2Ljc3YzAgNjUuNDE3IDM2LjIxIDYzLjA5NyAzNi4yMSA2My4wOTdoMjEuNjF2LTMwLjM1NnMtMS4xNjUtMzYuMjEgMzUuNjMyLTM2LjIxaDYxLjM2MnMzNC40NzUuNTU3IDM0LjQ3NS0zMy4zMTlWMzMuOTdTMTk0LjY3LjA3MiAxMjYuOTE2LjA3Mk05Mi44MDIgMTkuNjZhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMtMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMtMTEuMTMiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR2xYb1JrYzRUKSIgZD0iTTEyOC43NTcgMjU0LjEyNmM2NC44MzIgMCA2MC43ODQtMjguMTE1IDYwLjc4NC0yOC4xMTVsLS4wNzItMjkuMTI3SDEyNy42di04Ljc0NWg4Ni40NDFzNDEuNDg2IDQuNzA1IDQxLjQ4Ni02MC43MTJjMC02NS40MTYtMzYuMjEtNjMuMDk2LTM2LjIxLTYzLjA5NmgtMjEuNjF2MzAuMzU1czEuMTY1IDM2LjIxLTM1LjYzMiAzNi4yMWgtNjEuMzYycy0zNC40NzUtLjU1Ny0zNC40NzUgMzMuMzJ2NTYuMDEzcy01LjIzNSAzMy44OTcgNjIuNTE4IDMzLjg5N20zNC4xMTQtMTkuNTg2YTExLjEyIDExLjEyIDAgMCAxLTExLjEzLTExLjEzYTExLjEyIDExLjEyIDAgMCAxIDExLjEzLTExLjEzMWExMS4xMiAxMS4xMiAwIDAgMSAxMS4xMyAxMS4xM2ExMS4xMiAxMS4xMiAwIDAgMS0xMS4xMyAxMS4xMyIvPjwvc3ZnPg=="></div>
+      <h2>Programming languages</h2>
+      <ul><li>C</li><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Dart</li><li>Kotlin</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/Student-Report-Card-C-Project" target="_blank" rel="noopener noreferrer">Student Report Card ↗</a>
+      <p>My C++ console program reads marks, calculates grades and prints a formatted report.</p></div>
+    </article>
+    <article data-area="Core">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-java" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMzQ2Ij48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNODIuNTU0IDI2Ny40NzNzLTEzLjE5OCA3LjY3NSA5LjM5MyAxMC4yNzJjMjcuMzY5IDMuMTIyIDQxLjM1NiAyLjY3NSA3MS41MTctMy4wMzRjMCAwIDcuOTMgNC45NzIgMTkuMDAzIDkuMjc5Yy02Ny42MTEgMjguOTc3LTE1My4wMTktMS42NzktOTkuOTEzLTE2LjUxN20tOC4yNjItMzcuODE0cy0xNC44MDMgMTAuOTU4IDcuODA1IDEzLjI5NmMyOS4yMzYgMy4wMTYgNTIuMzI0IDMuMjYzIDkyLjI3Ni00LjQzYzAgMCA1LjUyNiA1LjYwMiAxNC4yMTUgOC42NjZjLTgxLjc0NyAyMy45MDQtMTcyLjc5OCAxLjg4NS0xMTQuMjk2LTE3LjUzMiIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNDMuOTQyIDE2NS41MTVjMTYuNjYgMTkuMTgtNC4zNzcgMzYuNDQtNC4zNzcgMzYuNDRzNDIuMzAxLTIxLjgzNyAyMi44NzQtNDkuMTgzYy0xOC4xNDQtMjUuNS0zMi4wNTktMzguMTcyIDQzLjI2OC04MS44NThjMCAwLTExOC4yMzggMjkuNTMtNjEuNzY1IDk0LjYiLz48cGF0aCBmaWxsPSIjNTM4MmExIiBkPSJNMjMzLjM2NCAyOTUuNDQyczkuNzY3IDguMDQ3LTEwLjc1NyAxNC4yNzNjLTM5LjAyNiAxMS44MjMtMTYyLjQzMiAxNS4zOTMtMTk2LjcxNC40NzFjLTEyLjMyMy01LjM2IDEwLjc4Ny0xMi44IDE4LjA1Ni0xNC4zNjJjNy41ODEtMS42NDQgMTEuOTE0LTEuMzM3IDExLjkxNC0xLjMzN2MtMTMuNzA1LTkuNjU1LTg4LjU4MyAxOC45NTctMzguMDM0IDI3LjE1YzEzNy44NTMgMjIuMzU2IDI1MS4yOTItMTAuMDY2IDIxNS41MzUtMjYuMTk1TTg4LjkgMTkwLjQ4cy02Mi43NzEgMTQuOTEtMjIuMjI4IDIwLjMyM2MxNy4xMTggMi4yOTIgNTEuMjQzIDEuNzc0IDgzLjAzLS44OWMyNS45NzgtMi4xOSA1Mi4wNjMtNi44NSA1Mi4wNjMtNi44NXMtOS4xNiAzLjkyMy0xNS43ODcgOC40NDhjLTYzLjc0NCAxNi43NjUtMTg2Ljg4NiA4Ljk2Ni0xNTEuNDM1LTguMTgzYzI5Ljk4MS0xNC40OTIgNTQuMzU4LTEyLjg0OCA1NC4zNTgtMTIuODQ4bTExMi42MDUgNjIuOTQyYzY0LjgtMzMuNjcyIDM0LjgzOS02Ni4wMyAxMy45MjctNjEuNjdjLTUuMTI2IDEuMDY2LTcuNDExIDEuOTktNy40MTEgMS45OXMxLjkwMy0yLjk4IDUuNTM3LTQuMjdjNDEuMzctMTQuNTQ1IDczLjE4NyA0Mi44OTctMTMuMzU1IDY1LjY0N2MwIC4wMDEgMS4wMDMtLjg5NSAxLjMwMi0xLjY5NyIvPjxwYXRoIGZpbGw9IiNlNzZmMDAiIGQ9Ik0xNjIuNDM5LjM3MXMzNS44ODcgMzUuOS0zNC4wMzcgOTEuMTAxYy01Ni4wNzEgNDQuMjgyLTEyLjc4NiA2OS41My0uMDIzIDk4LjM3N2MtMzIuNzMtMjkuNTMtNTYuNzUtNTUuNTI2LTQwLjYzNS03OS43MkMxMTEuMzk1IDc0LjYxMiAxNzYuOTE4IDU3LjM5MyAxNjIuNDM5LjM3Ii8+PHBhdGggZmlsbD0iIzUzODJhMSIgZD0iTTk1LjI2OCAzNDQuNjY1YzYyLjE5OSAzLjk4MiAxNTcuNzEyLTIuMjA5IDE1OS45NzQtMzEuNjRjMCAwLTQuMzQ4IDExLjE1OC01MS40MDQgMjAuMDE4Yy01My4wODggOS45OS0xMTguNTY0IDguODI0LTE1Ny4zOTkgMi40MjFjLjAwMSAwIDcuOTUgNi41OCA0OC44MyA5LjIwMSIvPjwvc3ZnPg=="></div>
+      <h2>Data structures &amp; algorithms</h2>
+      <ul><li>Data structures</li><li>Algorithms</li><li>Object-oriented programming</li><li>Java Swing</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/E-Commerce-App-OOP-JAVA-DSA-" target="_blank" rel="noopener noreferrer">Java E-Commerce App ↗</a>
+      <p>I used Java objects and collections to model products and manage shopping cart items.</p></div>
+    </article>
+    <article data-area="Core">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-ts" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBmaWxsPSIjMzE3OGM2IiBkPSJNMjAgMGgyMTZjMTEuMDQ2IDAgMjAgOC45NTQgMjAgMjB2MjE2YzAgMTEuMDQ2LTguOTU0IDIwLTIwIDIwSDIwYy0xMS4wNDYgMC0yMC04Ljk1NC0yMC0yMFYyMEMwIDguOTU0IDguOTU0IDAgMjAgMCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNTAuNTE4IDIwMC40NzV2MjcuNjJxNi43MzggMy40NTMgMTUuOTM4IDUuMTc5VDE4NS44NDkgMjM1cTkuOTM0IDAgMTguODc0LTEuODk5dDE1LjY3OC02LjI1N3E2LjczOC00LjM1OSAxMC42NjktMTEuMzk0cTMuOTMtNy4wMzMgMy45My0xNy4zOTFxMC03LjUxLTIuMjQ2LTEzLjE2M2EzMC44IDMwLjggMCAwIDAtNi40NzktMTAuMDU1cS00LjIzMi00LjQwMi0xMC4xNDktNy44OTh0LTEzLjM0Ny02LjYwMnEtNS40NDItMi4yNDUtOS43NjEtNC4zNTl0LTcuMzQyLTQuMzE2cS0zLjAyNC0yLjItNC42NjUtNC42NjF0LTEuNjQxLTUuNTY3cTAtMi44NDggMS40NjgtNS4xMzVxMS40NjktMi4yODggNC4xNDctMy45Mjd0Ni41NjUtMi41NDdxMy44ODctLjkwNiA4LjYzOC0uOTA2cTMuNDU2IDAgNy4yOTkuNTE4cTMuODQ0LjUxNyA3LjczMiAxLjU5N2E1NCA1NCAwIDAgMSA3LjU1OCAyLjcxOWE0MS43IDQxLjcgMCAwIDEgNi43ODEgMy43OTd2LTI1LjgwN3EtNi4zMDYtMi40MTctMTMuNzc4LTMuNTgyVDE5OC42MzMgMTA3cS05Ljg0NyAwLTE4LjY1OCAyLjExNXEtOC44MTEgMi4xMTQtMTUuNTA2IDYuNjAycS02LjY5NCA0LjQ5LTEwLjU4MiAxMS40MzdRMTUwIDEzNC4xMDIgMTUwIDE0My43NjlxMCAxMi4zNDIgNy4xMjcgMjEuMDZ0MjEuNjM4IDE0Ljc1OWEyOTIgMjkyIDAgMCAxIDEwLjYyNSA0LjU3NXE0LjkyNCAyLjI0NCA4LjUwOSA0LjY2dDUuNjU4IDUuMjY1dDIuMDczIDYuNDc0YTkuOSA5LjkgMCAwIDEtMS4yOTYgNC45NjNxLTEuMjk1IDIuMjg3LTMuOTMgMy45N3QtNi41NjUgMi42MzJ0LTkuMi45NXEtOC45ODMgMC0xNy43OTQtMy4xNTF0LTE2LjMyNy05LjQ1MW0tNDYuMDM2LTY4LjczM0gxNDBWMTA5SDQxdjIyLjc0MmgzNS4zNDVWMjMzaDI4LjEzN3oiLz48L3N2Zz4="></div>
+      <h2>Computer science</h2>
+      <ul><li>Compiler design</li><li>Parsing</li><li>Query optimization</li><li>Operating systems</li><li>Digital logic design</li><li>Computer networks</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/Smart-SQL-Query-Compiler" target="_blank" rel="noopener noreferrer">Smart SQL Query Compiler ↗</a>
+      <p>I built a seven-stage compiler that shows how SQL moves from tokens to an optimized query plan.</p></div>
+    </article>
+    <article data-area="Web">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-git" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBmaWxsPSIjZGU0YzM2IiBkPSJNMjUxLjE3MiAxMTYuNTk0TDEzOS40IDQuODI4Yy02LjQzMy02LjQzNy0xNi44NzMtNi40MzctMjMuMzE0IDBsLTIzLjIxIDIzLjIxbDI5LjQ0MyAyOS40NDNjNi44NDItMi4zMTIgMTQuNjg4LS43NjEgMjAuMTQyIDQuNjkzYzUuNDggNS40ODkgNy4wMiAxMy40MDIgNC42NTIgMjAuMjY2bDI4LjM3NSAyOC4zNzZjNi44NjUtMi4zNjUgMTQuNzg2LS44MzUgMjAuMjY5IDQuNjU3YzcuNjYzIDcuNjYgNy42NjMgMjAuMDc1IDAgMjcuNzRjLTcuNjY1IDcuNjY2LTIwLjA4IDcuNjY2LTI3Ljc0OSAwYy01Ljc2NC01Ljc3LTcuMTg4LTE0LjIzNS00LjI3LTIxLjMzNmwtMjYuNDYyLTI2LjQ2MmwtLjAwMyA2OS42MzdhMTkuOCAxOS44IDAgMCAxIDUuMTg4IDMuNzFjNy42NjMgNy42NiA3LjY2MyAyMC4wNzYgMCAyNy43NDdjLTcuNjY1IDcuNjYyLTIwLjA4NiA3LjY2Mi0yNy43NCAwYy03LjY2My03LjY3MS03LjY2My0yMC4wODYgMC0yNy43NDZhMTkuNyAxOS43IDAgMCAxIDYuNDIxLTQuMjgxVjk0LjE5NmExOS40IDE5LjQgMCAwIDEtNi40MjEtNC4yODFjLTUuODA2LTUuNzk4LTcuMjAyLTE0LjMxNy00LjIyNy0yMS40NDZMODEuNDcgMzkuNDQyTDQuODMgMTE2LjA3N2MtNi40NCA2LjQ0My02LjQ0IDE2Ljg4NCAwIDIzLjMyMmwxMTEuNzc0IDExMS43NjhjNi40MzUgNi40MzggMTYuODczIDYuNDM4IDIzLjMxNiAwbDExMS4yNTEtMTExLjI0OWM2LjQzOC02LjQ0IDYuNDM4LTE2Ljg4NyAwLTIzLjMyNCIvPjwvc3ZnPg=="><img class="sk-github" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjUwIj48cGF0aCBmaWxsPSIjMTYxNjE0IiBkPSJNMTI4LjAwMSAwQzU3LjMxNyAwIDAgNTcuMzA3IDAgMTI4LjAwMWMwIDU2LjU1NCAzNi42NzYgMTA0LjUzNSA4Ny41MzUgMTIxLjQ2YzYuMzk3IDEuMTg1IDguNzQ2LTIuNzc3IDguNzQ2LTYuMTU4YzAtMy4wNTItLjEyLTEzLjEzNS0uMTc0LTIzLjgzYy0zNS42MSA3Ljc0Mi00My4xMjQtMTUuMTAzLTQzLjEyNC0xNS4xMDNjLTUuODIzLTE0Ljc5NS0xNC4yMTMtMTguNzMtMTQuMjEzLTE4LjczYy0xMS42MTMtNy45NDQuODc2LTcuNzguODc2LTcuNzhjMTIuODUzLjkwMiAxOS42MjEgMTMuMTkgMTkuNjIxIDEzLjE5YzExLjQxNyAxOS41NjggMjkuOTQ1IDEzLjkxMSAzNy4yNDkgMTAuNjRjMS4xNDktOC4yNzIgNC40NjYtMTMuOTIgOC4xMjctMTcuMTE2Yy0yOC40MzEtMy4yMzYtNTguMzE4LTE0LjIxMi01OC4zMTgtNjMuMjU4YzAtMTMuOTc1IDUtMjUuMzk0IDEzLjE4OC0zNC4zNThjLTEuMzI5LTMuMjI0LTUuNzEtMTYuMjQyIDEuMjQtMzMuODc0YzAgMCAxMC43NDktMy40NCAzNS4yMSAxMy4xMjFjMTAuMjEtMi44MzYgMjEuMTYtNC4yNTggMzIuMDM4LTQuMzA3YzEwLjg3OC4wNDkgMjEuODM3IDEuNDcgMzIuMDY2IDQuMzA3YzI0LjQzMS0xNi41NiAzNS4xNjUtMTMuMTIgMzUuMTY1LTEzLjEyYzYuOTY3IDE3LjYzIDIuNTg0IDMwLjY1IDEuMjU1IDMzLjg3M2M4LjIwNyA4Ljk2NCAxMy4xNzMgMjAuMzgzIDEzLjE3MyAzNC4zNThjMCA0OS4xNjMtMjkuOTQ0IDU5Ljk4OC01OC40NDcgNjMuMTU3YzQuNTkxIDMuOTcyIDguNjgyIDExLjc2MiA4LjY4MiAyMy43MDRjMCAxNy4xMjYtLjE0OCAzMC45MS0uMTQ4IDM1LjEyNmMwIDMuNDA3IDIuMzA0IDcuMzk4IDguNzkyIDYuMTRDMjE5LjM3IDIzMi41IDI1NiAxODQuNTM3IDI1NiAxMjguMDAyQzI1NiA1Ny4zMDcgMTk4LjY5MSAwIDEyOC4wMDEgMG0tODAuMDYgMTgyLjM0Yy0uMjgyLjYzNi0xLjI4My44MjctMi4xOTQuMzljLS45MjktLjQxNy0xLjQ1LTEuMjg0LTEuMTUtMS45MjJjLjI3Ni0uNjU1IDEuMjc5LS44MzggMi4yMDUtLjM5OWMuOTMuNDE4IDEuNDYgMS4yOTMgMS4xMzkgMS45MzFtNi4yOTYgNS42MThjLS42MS41NjYtMS44MDQuMzAzLTIuNjE0LS41OTFjLS44MzctLjg5Mi0uOTk0LTIuMDg2LS4zNzUtMi42NmMuNjMtLjU2NiAxLjc4Ny0uMzAxIDIuNjI2LjU5MWMuODM4LjkwMyAxIDIuMDg4LjM2MyAyLjY2bTQuMzIgNy4xODhjLS43ODUuNTQ1LTIuMDY3LjAzNC0yLjg2LTEuMTA0Yy0uNzg0LTEuMTM4LS43ODQtMi41MDMuMDE3LTMuMDVjLjc5NS0uNTQ3IDIuMDU4LS4wNTUgMi44NjEgMS4wNzVjLjc4MiAxLjE1Ny43ODIgMi41MjItLjAxOSAzLjA4bTcuMzA0IDguMzI1Yy0uNzAxLjc3NC0yLjE5Ni41NjYtMy4yOS0uNDljLTEuMTE5LTEuMDMyLTEuNDMtMi40OTYtLjcyNi0zLjI3Yy43MS0uNzc2IDIuMjEzLS41NTggMy4zMTUuNDljMS4xMSAxLjAzIDEuNDUgMi41MDUuNzAxIDMuMjdtOS40NDIgMi44MWMtLjMxIDEuMDAzLTEuNzUgMS40NTktMy4xOTkgMS4wMzNjLTEuNDQ4LS40MzktMi4zOTUtMS42MTMtMi4xMDMtMi42MjZjLjMwMS0xLjAxIDEuNzQ3LTEuNDg0IDMuMjA3LTEuMDI4YzEuNDQ2LjQzNiAyLjM5NiAxLjYwMiAyLjA5NSAyLjYyMm0xMC43NDQgMS4xOTNjLjAzNiAxLjA1NS0xLjE5MyAxLjkzLTIuNzE1IDEuOTVjLTEuNTMuMDM0LTIuNzY5LS44Mi0yLjc4Ni0xLjg2YzAtMS4wNjUgMS4yMDItMS45MzIgMi43MzMtMS45NThjMS41MjItLjAzIDIuNzY4LjgxOCAyLjc2OCAxLjg2OG0xMC41NTUtLjQwNWMuMTgyIDEuMDMtLjg3NSAyLjA4OC0yLjM4NyAyLjM3Yy0xLjQ4NS4yNzEtMi44NjEtLjM2NS0zLjA1LTEuMzg2Yy0uMTg0LTEuMDU2Ljg5My0yLjExNCAyLjM3Ni0yLjM4N2MxLjUxNC0uMjYzIDIuODY4LjM1NiAzLjA2MSAxLjQwMyIvPjwvc3ZnPg=="><img class="sk-vitest" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjM0Ij48cGF0aCBmaWxsPSIjZmNjNzJiIiBkPSJtMTkyLjExNSA3MC44MDhsLTYxLjIgODguNDg4YTUuMjcgNS4yNyAwIDAgMS0yLjY3MyAyLjAwMmE1LjMgNS4zIDAgMCAxLTMuMzQzLS4wMDVhNS4yNSA1LjI1IDAgMCAxLTIuNjYtMi4wMWE1LjIgNS4yIDAgMCAxLS45MDMtMy4yMDNsMi40NS00OC44NTRsLTM5LjU0My04LjM4NmE1LjI2IDUuMjYgMCAwIDEtMi4yOTItMS4xMThhNS4yMiA1LjIyIDAgMCAxLTEuODMtNC41ODFhNS4yIDUuMiAwIDAgMSAuODk1LTIuMzgzTDE0Mi4yMTggMi4yN2E1LjI4IDUuMjggMCAwIDEgNi4wMTYtMS45OTZhNS4yNCA1LjI0IDAgMCAxIDIuNjYgMi4wMWMuNjQzLjk0Mi45NiAyLjA2Ni45MDMgMy4yMDNsLTIuNDUgNDguODU1bDM5LjU0MiA4LjM4NmE1LjI2IDUuMjYgMCAwIDEgMi4yOTMgMS4xMTdhNS4yMSA1LjIxIDAgMCAxIDEuODI5IDQuNTgyYTUuMiA1LjIgMCAwIDEtLjg5NiAyLjM4MiIvPjxwYXRoIGZpbGw9IiM3MjliMWIiIGQ9Ik0xMjguMDI1IDIzMy41MzdhMTIuMzYgMTIuMzYgMCAwIDEtOC43NjMtMy42M2wtNTcuODI4LTU3LjgyM2ExMi4zOSAxMi4zOSAwIDAgMSAuMDIzLTE3LjVhMTIuMzk0IDEyLjM5NCAwIDAgMSAxNy41LS4wMjRsNDkuMDY4IDQ5LjA2MUwyMzQuOTE3IDk2LjczM2ExMi4zOSAxMi4zOSAwIDAgMSAxNy41MjMgMTcuNTI0bC0xMTUuNjU1IDExNS42NWExMi4zNCAxMi4zNCAwIDAgMS04Ljc2IDMuNjMiLz48cGF0aCBmaWxsPSIjNzI5YjFiIiBmaWxsLW9wYWNpdHk9Ii41IiBkPSJNMTI3Ljk3NSAyMzMuNTM3YTEyLjM2IDEyLjM2IDAgMCAwIDguNzYzLTMuNjNsNTcuODI4LTU3LjgyM2ExMi40IDEyLjQgMCAwIDAgMy42MDUtOC43NTRhMTIuMzk1IDEyLjM5NSAwIDAgMC0xMi4zNzUtMTIuMzc2YTEyLjQgMTIuNCAwIDAgMC04Ljc1NSAzLjYwNmwtNDkuMDY2IDQ5LjA2MUwyMS4wODIgOTYuNzMzYTEyLjM5MiAxMi4zOTIgMCAwIDAtMTcuNTI0IDE3LjUyNGwxMTUuNjU2IDExNS42NWExMi4zNSAxMi4zNSAwIDAgMCA4Ljc2IDMuNjMiLz48L3N2Zz4="></div>
+      <h2>Tools &amp; testing</h2>
+      <ul><li>Git</li><li>GitHub</li><li>GitHub Pages</li><li>Vercel</li><li>Vitest</li><li>Playwright</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/RentItOut-Web-Engineering-Project" target="_blank" rel="noopener noreferrer">RentItOut ↗</a>
+      <p>The project uses Vitest and Playwright to check application logic and browser workflows.</p></div>
+    </article>
+    <article data-area="AI">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-python" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU1Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9IlNWR2czOVdsZWVQIiB4MT0iMTIuOTU5JSIgeDI9Ijc5LjYzOSUiIHkxPSIxMi4wMzklIiB5Mj0iNzguMjAxJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4N2ViOCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM2Njk5NCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJTVkdsWG9Sa2M0VCIgeDE9IjE5LjEyOCUiIHgyPSI5MC43NDIlIiB5MT0iMjAuNTc5JSIgeTI9Ijg4LjQyOSUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmUwNTIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmMzMzEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI1NWR2czOVdsZWVQKSIgZD0iTTEyNi45MTYuMDcyYy02NC44MzIgMC02MC43ODQgMjguMTE1LTYwLjc4NCAyOC4xMTVsLjA3MiAyOS4xMjhoNjEuODY4djguNzQ1SDQxLjYzMVMuMTQ1IDYxLjM1NS4xNDUgMTI2Ljc3YzAgNjUuNDE3IDM2LjIxIDYzLjA5NyAzNi4yMSA2My4wOTdoMjEuNjF2LTMwLjM1NnMtMS4xNjUtMzYuMjEgMzUuNjMyLTM2LjIxaDYxLjM2MnMzNC40NzUuNTU3IDM0LjQ3NS0zMy4zMTlWMzMuOTdTMTk0LjY3LjA3MiAxMjYuOTE2LjA3Mk05Mi44MDIgMTkuNjZhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMtMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMtMTEuMTMiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR2xYb1JrYzRUKSIgZD0iTTEyOC43NTcgMjU0LjEyNmM2NC44MzIgMCA2MC43ODQtMjguMTE1IDYwLjc4NC0yOC4xMTVsLS4wNzItMjkuMTI3SDEyNy42di04Ljc0NWg4Ni40NDFzNDEuNDg2IDQuNzA1IDQxLjQ4Ni02MC43MTJjMC02NS40MTYtMzYuMjEtNjMuMDk2LTM2LjIxLTYzLjA5NmgtMjEuNjF2MzAuMzU1czEuMTY1IDM2LjIxLTM1LjYzMiAzNi4yMWgtNjEuMzYycy0zNC40NzUtLjU1Ny0zNC40NzUgMzMuMzJ2NTYuMDEzcy01LjIzNSAzMy44OTcgNjIuNTE4IDMzLjg5N20zNC4xMTQtMTkuNTg2YTExLjEyIDExLjEyIDAgMCAxLTExLjEzLTExLjEzYTExLjEyIDExLjEyIDAgMCAxIDExLjEzLTExLjEzMWExMS4xMiAxMS4xMiAwIDAgMSAxMS4xMyAxMS4xM2ExMS4xMiAxMS4xMiAwIDAgMS0xMS4xMyAxMS4xMyIvPjwvc3ZnPg=="></div>
+      <h2>Document processing</h2>
+      <ul><li>Python</li><li>Flask</li><li>PyPDF2</li><li>python-docx</li><li>Text retrieval</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform" target="_blank" rel="noopener noreferrer">Pakistan Laws Legal Assistant ↗</a>
+      <p>The Flask backend extracts text from PDF and Word files and retrieves relevant legal passages.</p></div>
+    </article>
+    <article data-area="Security">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-node" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjg5Ij48cGF0aCBmaWxsPSIjNTM5ZTQzIiBkPSJNMTI4IDI4OC40NjRjLTMuOTc1IDAtNy42ODUtMS4wNi0xMS4xMy0yLjkxNWwtMzUuMjQ3LTIwLjkzNmMtNS4zLTIuOTE1LTIuNjUtMy45NzUtMS4wNi00LjUwNWM3LjE1NS0yLjM4NSA4LjQ4LTIuOTE1IDE1LjktNy4xNTZjLjc5Ni0uNTMgMS44NTYtLjI2NSAyLjY1LjI2NWwyNy4wMzIgMTYuMTY2YzEuMDYuNTMgMi4zODUuNTMgMy4xOCAwbDEwNS43NC02MS4yMTdjMS4wNi0uNTMgMS41OS0xLjU5IDEuNTktMi45MTVWODMuMDhjMC0xLjMyNS0uNTMtMi4zODUtMS41OS0yLjkxNWwtMTA1Ljc0LTYwLjk1M2MtMS4wNi0uNTMtMi4zODUtLjUzLTMuMTggMEwyMC40MDUgODAuMTY2Yy0xLjA2LjUzLTEuNTkgMS44NTUtMS41OSAyLjkxNXYxMjIuMTdjMCAxLjA2LjUzIDIuMzg1IDEuNTkgMi45MTVsMjguODg3IDE2LjY5NWMxNS42MzYgNy45NSAyNS40NC0xLjMyNSAyNS40NC0xMC42VjkzLjY4YzAtMS41OSAxLjMyNi0zLjE4IDMuMTgxLTMuMThoMTMuNTE2YzEuNTkgMCAzLjE4IDEuMzI1IDMuMTggMy4xOHYxMjAuNThjMCAyMC45MzYtMTEuMzk2IDMzLjEyNi0zMS4yNzIgMzMuMTI2Yy02LjA5NSAwLTEwLjg2NSAwLTI0LjM4LTYuNjI1bC0yNy44MjctMTUuOUM0LjI0IDIyMC44ODUgMCAyMTMuNDY1IDAgMjA1LjUxNVY4My4zNDZDMCA3NS4zOTYgNC4yNCA2Ny45NzYgMTEuMTMgNjRMMTE2Ljg3IDIuNzgzYzYuNjI1LTMuNzEgMTUuNjM1LTMuNzEgMjIuMjYgMEwyNDQuODcgNjRDMjUxLjc2IDY3Ljk3NSAyNTYgNzUuMzk1IDI1NiA4My4zNDZ2MTIyLjE3YzAgNy45NS00LjI0IDE1LjM3LTExLjEzIDE5LjM0NUwxMzkuMTMgMjg2LjA4Yy0zLjQ0NSAxLjU5LTcuNDIgMi4zODUtMTEuMTMgMi4zODVtMzIuNTk2LTg0LjAwOWMtNDYuMzc3IDAtNTUuOTE3LTIxLjItNTUuOTE3LTM5LjIyMWMwLTEuNTkgMS4zMjUtMy4xOCAzLjE4LTMuMThoMTMuNzhjMS41OSAwIDIuOTE2IDEuMDYgMi45MTYgMi42NWMyLjEyIDE0LjA0NSA4LjIxNSAyMC45MzYgMzYuMzA2IDIwLjkzNmMyMi4yNjEgMCAzMS44MDItNS4wMzUgMzEuODAyLTE2Ljk2YzAtNi44OTEtMi42NS0xMS45MjYtMzcuMzY3LTE1LjM3MmMtMjguODg2LTIuOTE1LTQ2LjkwNy05LjI3NS00Ni45MDctMzIuMzNjMC0yMS40NjcgMTguMDItMzQuMTg3IDQ4LjIzMi0zNC4xODdjMzMuOTIxIDAgNTAuNjE3IDExLjY2IDUyLjczNyAzNy4xMDFxMCAxLjE5My0uNzk1IDIuMzg1Yy0uNTMuNTMtMS4zMjUgMS4wNi0yLjEyIDEuMDZoLTEzLjc4Yy0xLjMyNiAwLTIuNjUtMS4wNi0yLjkxNi0yLjM4NWMtMy4xOC0xNC41NzUtMTEuMzk1LTE5LjM0NS0zMy4xMjYtMTkuMzQ1Yy0yNC4zOCAwLTI3LjI5NiA4LjQ4LTI3LjI5NiAxNC44NGMwIDcuNjg2IDMuNDQ1IDEwLjA3IDM2LjMwNiAxNC4zMWMzMi41OTcgNC4yNCA0Ny45NjcgMTAuMzM2IDQ3Ljk2NyAzMy4xMjdjLS4yNjUgMjMuMzIxLTE5LjM0NSAzNi41NzEtNTMuMDAyIDM2LjU3MSIvPjwvc3ZnPg=="><img class="sk-mongo" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgNTQ5Ij48cGF0aCBmaWxsPSIjMDFlYzY0IiBkPSJNMTc1LjYyMiA2MS4xMDhDMTUyLjYxMiAzMy44MDcgMTMyLjc5NyA2LjA3OCAxMjguNzQ5LjMyYTEuMDMgMS4wMyAwIDAgMC0xLjQ5MiAwYy00LjA0OCA1Ljc1OS0yMy44NjMgMzMuNDg3LTQ2Ljg3NCA2MC43ODhjLTE5Ny41MDcgMjUxLjg5NiAzMS4xMDggNDIxLjg5IDMxLjEwOCA0MjEuODlsMS45MTcgMS4yOGMxLjcwNCAyNi4yMzQgNS45NjYgNjMuOTg4IDUuOTY2IDYzLjk4OGgxNy4wNDVzNC4yNi0zNy41NCA1Ljk2NS02My45ODdsMS45MTgtMS40OTRjLjIxMy4yMTQgMjI4LjgyOC0xNjkuNzggMzEuMzItNDIxLjY3N20tNDcuNzI2IDQxOC4wNXMtMTAuMjI3LTguNzQ0LTEyLjk5Ny0xMy4yMjJ2LS40MjhsMTIuMzU4LTI3NC4yOTJjMC0uODUzIDEuMjc5LS44NTMgMS4yNzkgMGwxMi4zNTcgMjc0LjI5MnYuNDI4Yy0yLjc3IDQuNDc4LTEyLjk5NyAxMy4yMjMtMTIuOTk3IDEzLjIyMyIvPjwvc3ZnPg=="></div>
+      <h2>Networking &amp; security</h2>
+      <ul><li>Network security</li><li>Ethical hacking</li><li>Encryption</li><li>OWASP Top 10</li><li>JWT</li><li>Authentication</li></ul>
+      <div class="sk-example"><a href="https://github.com/FaheemAkbar12/UstadAI" target="_blank" rel="noopener noreferrer">Ustaad AI ↗</a>
+      <p>JWT sessions identify signed-in users when they access the learning platform.</p></div>
+    </article>
+    <article data-area="Security">
+      <div class="sk-icons" aria-hidden="true"><img class="sk-python" width="32" height="32" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU1Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9IlNWR2czOVdsZWVQIiB4MT0iMTIuOTU5JSIgeDI9Ijc5LjYzOSUiIHkxPSIxMi4wMzklIiB5Mj0iNzguMjAxJSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4N2ViOCIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzM2Njk5NCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJTVkdsWG9Sa2M0VCIgeDE9IjE5LjEyOCUiIHgyPSI5MC43NDIlIiB5MT0iMjAuNTc5JSIgeTI9Ijg4LjQyOSUiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmUwNTIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmMzMzEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI1NWR2czOVdsZWVQKSIgZD0iTTEyNi45MTYuMDcyYy02NC44MzIgMC02MC43ODQgMjguMTE1LTYwLjc4NCAyOC4xMTVsLjA3MiAyOS4xMjhoNjEuODY4djguNzQ1SDQxLjYzMVMuMTQ1IDYxLjM1NS4xNDUgMTI2Ljc3YzAgNjUuNDE3IDM2LjIxIDYzLjA5NyAzNi4yMSA2My4wOTdoMjEuNjF2LTMwLjM1NnMtMS4xNjUtMzYuMjEgMzUuNjMyLTM2LjIxaDYxLjM2MnMzNC40NzUuNTU3IDM0LjQ3NS0zMy4zMTlWMzMuOTdTMTk0LjY3LjA3MiAxMjYuOTE2LjA3Mk05Mi44MDIgMTkuNjZhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMgMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEtMTEuMTMtMTEuMTNhMTEuMTIgMTEuMTIgMCAwIDEgMTEuMTMtMTEuMTMiLz48cGF0aCBmaWxsPSJ1cmwoI1NWR2xYb1JrYzRUKSIgZD0iTTEyOC43NTcgMjU0LjEyNmM2NC44MzIgMCA2MC43ODQtMjguMTE1IDYwLjc4NC0yOC4xMTVsLS4wNzItMjkuMTI3SDEyNy42di04Ljc0NWg4Ni40NDFzNDEuNDg2IDQuNzA1IDQxLjQ4Ni02MC43MTJjMC02NS40MTYtMzYuMjEtNjMuMDk2LTM2LjIxLTYzLjA5NmgtMjEuNjF2MzAuMzU1czEuMTY1IDM2LjIxLTM1LjYzMiAzNi4yMWgtNjEuMzYycy0zNC40NzUtLjU1Ny0zNC40NzUgMzMuMzJ2NTYuMDEzcy01LjIzNSAzMy44OTcgNjIuNTE4IDMzLjg5N20zNC4xMTQtMTkuNTg2YTExLjEyIDExLjEyIDAgMCAxLTExLjEzLTExLjEzYTExLjEyIDExLjEyIDAgMCAxIDExLjEzLTExLjEzMWExMS4xMiAxMS4xMiAwIDAgMSAxMS4xMyAxMS4xM2ExMS4xMiAxMS4xMiAwIDAgMS0xMS4xMyAxMS4xMyIvPjwvc3ZnPg=="></div>
+      <h2>Security tools &amp; practice</h2>
+      <ul><li>Kali Linux</li><li>Nmap</li><li>Scapy</li><li>Burp Suite</li><li>Vulnerability assessment</li><li>Penetration testing</li></ul>
+      <div class="sk-example"><strong>Study areas</strong>
+      <p>My security practice covers network analysis, web application testing and vulnerability assessment.</p></div>
+    </article>
+  </div>
+</section>
     <!-- Interactive Floating Balls Section -->
     <section class="floating-balls-section">
         <div class="floating-balls-header">
@@ -235,52 +259,6 @@
         </div>
     </section>
 
-    <!-- Skill Detail Modal -->
-    <div id="skill-modal" class="skill-modal" role="dialog" aria-labelledby="skill-modal-title" aria-hidden="true">
-        <div class="skill-modal-backdrop" id="skill-modal-backdrop"></div>
-        <div class="skill-modal-content">
-            <button id="skill-modal-close" class="skill-modal-close" aria-label="Close skill details">
-                <i class="fas fa-times"></i>
-            </button>
-            <h3 id="skill-modal-title" class="skill-modal-title"></h3>
-            <div class="skill-modal-body">
-                <p class="skill-modal-level"><strong>Proficiency:</strong> <span id="skill-modal-level-value"></span></p>
-                <p class="skill-modal-context" id="skill-modal-context-value"></p>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================
-         REMOVED: Attack Surface Overview Section
-         This section has been relocated to projects.html
-         to showcase security visualization as a mini-project
-         =================================================== -->
-    <!-- 
-    <section class="attack-surface-section">
-        <div class="container">
-            <div class="section-header">
-                <i class="fa-solid fa-radar"></i>
-                <h2 class="glitch-text" data-text="Attack Surface Overview">Attack Surface Overview</h2>
-                <p class="section-description">Security analysis of application layers and potential vulnerability exposure areas</p>
-            </div>
-            
-            <div class="chart-container">
-                <canvas id="attackSurfaceChart"></canvas>
-            </div>
-            
-            <div class="chart-legend">
-                <div class="legend-item">
-                    <div class="legend-color" style="background-color: rgba(0, 255, 255, 0.2); border: 2px solid #0ff;"></div>
-                    <span>Current attack surface mapping across different application layers</span>
-                </div>
-                <p class="chart-note">
-                    <i class="fas fa-info-circle"></i>
-                    Higher values indicate larger attack surfaces requiring enhanced security measures. This visualization helps identify critical areas for security hardening and penetration testing focus.
-                </p>
-            </div>
-        </div>
-    </section>
-    -->
     </main>
 
     <footer class="footer" role="contentinfo">
@@ -361,79 +339,18 @@
     <script src="assets/scripts/min/header-animations.js" defer></script>
     <script src="assets/scripts/min/accessibility.js" defer></script>
     <script src="assets/scripts/min/seo-enhancements.js" defer></script>
-    <script src="assets/scripts/min/skill-tooltips.js" defer></script>
+
     <script src="assets/scripts/min/performance.js" defer></script>
     <script src="assets/scripts/min/navigation-fix.js" defer></script>
     <script src="js/mobile-nav.js" defer></script>
     <script src="js/glitch-text.js" defer></script>
     <script src="js/fab-message.js" defer></script>
     <script src="js/coming-soon-modal.js" defer></script>
-    <script src="js/skill-demos.js" defer></script>
+
     <script src="js/self-explaining-system.js" defer></script>
     <script src="js/system-state-mode.js" defer></script>
     
-    <!-- Skill Detail Modal Interaction -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const skillChips = document.querySelectorAll('.skill-chip');
-            const modal = document.getElementById('skill-modal');
-            const modalTitle = document.getElementById('skill-modal-title');
-            const modalLevel = document.getElementById('skill-modal-level-value');
-            const modalContext = document.getElementById('skill-modal-context-value');
-            const modalClose = document.getElementById('skill-modal-close');
-            const modalBackdrop = document.getElementById('skill-modal-backdrop');
-            
-            if (!modal) return;
-            
-            // Open modal on skill chip click
-            skillChips.forEach(chip => {
-                chip.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                    const skillName = this.textContent.trim();
-                    const skillLevel = this.dataset.skillLevel || 'Not specified';
-                    const skillContext = this.dataset.skillContext || 'Learn by exploring the projects.';
-                    
-                    modalTitle.textContent = skillName;
-                    modalLevel.textContent = skillLevel;
-                    modalContext.textContent = skillContext;
-                    
-                    modal.setAttribute('aria-hidden', 'false');
-                    modal.classList.add('skill-modal-open');
-                });
-                
-                // Keyboard accessibility: Enter and Space to open
-                chip.addEventListener('keypress', function(e) {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        this.click();
-                    }
-                });
-            });
-            
-            // Close modal functions
-            function closeModal() {
-                modal.setAttribute('aria-hidden', 'true');
-                modal.classList.remove('skill-modal-open');
-            }
-            
-            modalClose.addEventListener('click', closeModal);
-            modalBackdrop.addEventListener('click', closeModal);
-            
-            // Close on Escape key
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && modal.classList.contains('skill-modal-open')) {
-                    closeModal();
-                }
-            });
-        });
-        
-        // Update footer year automatically
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-    </script>
-
-    <!-- Skill Explorer Mini-Game: Interactive animations on skill chip clicks -->
-    <script src="js/skill-animations.js"></script>
-    
+    <script src="js/skill-catalog.js" defer></script>
     <!-- Interactive Floating Balls: Physics-based draggable skill visualization -->
     <script src="js/floating-balls.js" defer></script>
 <script defer src="js/portfolio.js"></script>
