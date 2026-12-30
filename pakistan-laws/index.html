@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pakistan Laws Legal Assistant | Document search</title><style>
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: #e6e9ed; /* Slightly richer light background */
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    transition: background-color 0.5s; /* Smooth theme transition */
+}
+
+/* --- Creative Header: Glassmorphism Effect --- */
+header {
+    background-color: rgba(0, 74, 153, 0.9); /* Semi-transparent blue */
+    backdrop-filter: blur(8px); /* Glassmorphism blur */
+    -webkit-backdrop-filter: blur(8px);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+    margin-bottom: 30px;
+    position: relative; /* For the toggle button positioning */
+}
+
+
+body{font-family:system-ui,sans-serif}main{max-width:840px;margin:auto;padding:0 16px 48px}h1{font: bold clamp(1.8rem,5vw,2.7rem) Georgia;margin:12px 0}header small{letter-spacing:.16em;color:#ffdf98}section,details{background:white;border-radius:14px;padding:clamp(16px,4vw,30px);margin:15px 0}form{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}input,button{padding:13px;font:inherit;border-radius:8px;border:1px solid #889ab2}input{min-width:0;flex:1 1 230px}button{cursor:pointer;color:white;background:#004a99;border:0}button:disabled{opacity:.65}summary,a,label{color:#004a99;font-weight:650}summary{cursor:pointer}details{overflow-wrap:anywhere}pre{white-space:pre-wrap;font:inherit;max-height:55vh;overflow:auto}p,small{line-height:1.55}#state{display:block;margin-top:12px}
+</style></head><body><header><small>PAKISTAN • LEGAL RESEARCH</small><h1>Pakistan Laws Legal Assistant</h1>Document search demo</header>
+<main><section><label for="q">Search the legal archive</label><form><input type="search" id="q" required maxlength="120" placeholder="Try Privatisation Commission"><button>Search</button></form>
+<small>Use English keywords. The first search downloads the archive (up to 56 MB). Searches run in your browser.</small>
+<p>Results are extracted source text, not AI answers or legal advice. Documents may be incomplete or outdated. Verify the current law before relying on them.</p>
+<a href="https://github.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform">View on GitHub</a> · <a href="/projects.html">All projects</a></section>
+<strong role="status" id="state"></strong><div id="results"></div></main>
+<script>
+function search(docs,q){
+ const terms=[...new Set(q.toLowerCase().match(/[\p{L}\d]+/gu)||[])].slice(0,10);
+ if(!terms.length)return [];
+ const matches=[];
+ for(const d of docs){
+ const t=d.text.toLowerCase(), positions=terms.map(w=>t.indexOf(w));
+ if(positions.includes(-1))continue;
+ const phrase=t.indexOf(q.toLowerCase()), start=phrase<0?Math.max(...positions):phrase;
+ matches.push({d,start,score:(phrase>=0?20:0)+positions.filter(i=>i<180).length});
+ }
+ return matches.sort((a,b)=>b.score-a.score)
+}
+const form=document.querySelector('form'),state=document.querySelector('#state'),results=document.querySelector('#results'),btn=form.querySelector('button');
+let docs;
+form.onsubmit=async e=>{
+ e.preventDefault(); const q=document.querySelector('#q').value.trim();if(!q||btn.disabled)return;
+ btn.disabled=true;results.replaceChildren();
+ try{
+ if(!docs){state.textContent='Loading 969 documents…';const r=await fetch('https://raw.githubusercontent.com/FaheemAkbar12/AI-Powered-Legal-Intelligence-Platform/d5737a54349ce4d6c070db5d50adbabb73db402b/Data-Science-main/backend/pdf_data.json');if(!r.ok)throw Error();docs=await r.json()}
+ const hits=search(docs,q);
+ state.textContent=hits.length?'Showing '+Math.min(12,hits.length)+' of '+hits.length+' matches for “'+q+'”':'No matches. Try fewer keywords.';
+ for(const {d,start} of hits.slice(0,12)){
+ const box=document.createElement('details'),title=document.createElement('summary'),excerpt=document.createElement('p'),full=document.createElement('pre');
+ title.textContent=d.text.trim().replace(/\s+/g,' ').replace(/^Page \d+ of \d+ /i,'').slice(0,110);
+ excerpt.textContent=d.text.slice(Math.max(0,start-110),start+230)+'…';
+ full.textContent=d.file_name+'\n\n'+d.text;
+ box.append(title,excerpt,full);results.append(box)
+ }
+ }catch{state.textContent='The archive could not load. Check your connection and search again.'}finally{btn.disabled=false}
+};
+</script></body></html>
