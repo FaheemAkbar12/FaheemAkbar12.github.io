@@ -91,28 +91,96 @@
   b{display:block;color:white;font-size:14px}
   @media(max-width:880px){.body{display:block}.sky{height:420px}aside{margin:12px}.planet span{font-size:12px}header{padding:12px}}
   @media(max-width:540px){header{justify-content:center}.sky{height:360px}.planet span{font-size:11px}aside{padding:16px}.intro{font-size:14px}nav{width:100%;flex-wrap:nowrap}select{flex:1;min-width:0}}
+  
+  .modes,.quick,form{display:flex;gap:6px}
+  .modes button[aria-pressed=true]{background:#54efff;color:#041423;border-color:#54efff}
+  .term,ol{margin:20px;min-width:0}
+  .term{background:#040912;border:1px solid #365577;border-radius:14px;overflow:hidden;font:15px/1.6 Consolas,monospace}
+  .bar{padding:14px;color:#dfebff;background:#17223a}
+  .bar:first-letter{color:#ff7575}.bar span{color:#ffd670}.bar em{color:#54e999}
+  .log{height:260px;overflow:auto;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}
+  .log div{margin-bottom:10px}
+  form{align-items:center;padding:10px 14px;color:#65ffcd;border-top:1px solid #263651}
+  input{min-width:0;flex:1;background:transparent;border:0;color:white;font:inherit;padding:6px}
+  .quick{padding:8px 14px 16px;flex-wrap:wrap}
+  .quick button{color:#8becff;padding:6px 10px}
+  ol{padding:20px;background:radial-gradient(#264165 1px,transparent 1px) 0 0/18px 18px;border-radius:14px}
+  li{padding:16px 16px 16px 54px;background:#0d2037;border:1px solid #337d92;border-radius:12px;font-size:15px}
+  li b{color:#7af6ff;font-size:17px;margin-bottom:4px}
+  li:before{left:15px;top:17px;width:25px}
+  li:not(:last-child){margin-bottom:32px}
+  li:not(:last-child):after{content:'↓';color:#54efff;font-size:24px;line-height:30px;left:48%;top:100%;bottom:auto;border:0}
+  @media(max-width:850px){header{justify-content:center}nav,.modes{width:100%;flex-wrap:nowrap}select{flex:1;min-width:0}.modes button{flex:auto;padding:8px 4px;font-size:clamp(11px,3vw,14px)}.term,ol{margin:12px}ol{padding:4px}.term{font-size:13px}.log{height:220px}form{padding:8px}.bar{font-size:12px}}
   </style>
   <h2>Project Galaxy</h2><p class="intro">Select a planet to explore a project and see how it works.</p>
-  <div class="frame"><header><span></span><nav aria-label="Explore projects">
+  <div class="frame"><header><nav aria-label="Explore projects">
   <button aria-label="Previous project">←</button><select aria-label="Choose project"></select><button aria-label="Next project">→</button>
-  </nav></header><div class="body">
+  </nav><div class="modes" role="group" aria-label="Project view"><button>Project Galaxy</button><button>Architecture</button><button>Terminal</button></div></header><div class="body">
   <div class="sky"><canvas aria-hidden="true"></canvas><div class="hint">↔ Drag to rotate</div></div>
-  <aside><div aria-live="polite"><small></small><h3></h3><p></p><strong>★ National Finalist · Alibaba Hackathon</strong></div>
   <ol id="flow" hidden></ol>
+  <section class="term" hidden aria-label="Project terminal">
+  <div class="bar">● <span>●</span> <em>●</em>　 faheem@portfolio:~</div>
+  <div class="log" role="log" aria-label="Command output" tabindex="0"></div>
+  <form><label for="cmd">faheem:~$</label><input id="cmd" aria-label="Terminal command" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="Type help"><button>Run</button></form>
+  <div class="quick"></div></section><aside><div aria-live="polite"><small></small><h3></h3><p></p><strong>★ National Finalist · Alibaba Hackathon</strong></div>
+  
   <div class="links"><a target="_blank" rel="noopener noreferrer">View on GitHub ↗</a><a class="demo" target="_blank" rel="noopener noreferrer">Live Demo ↗</a></div>
   <button class="toggle" aria-controls="flow" aria-expanded="false">View Architecture</button></aside></div></div>`;
   const $ = selector => root.querySelector(selector);
   const sky=$('.sky'), canvas=$('canvas'), ctx=canvas.getContext('2d'), picker=$('select');
   projects.forEach(([name],i)=>picker.add(new Option(name,i)));
   let current=0, angle=0, group=-1, planets=[], w,h,background,drag;
-  function architecture(open){
-    $('ol').hidden=!open;
-    $('aside p').hidden=open;
-    $('strong').hidden=open || current!==0;
-    $('.toggle').setAttribute('aria-expanded',String(open));
-    $('.toggle').textContent=open?'Back to Overview':'View Architecture';
+  let mode=0;
+  const modes=[...root.querySelectorAll('.modes button')],log=$('.log');
+  function view(n){
+    mode=n;
+    modes.forEach((button,index)=>button.setAttribute('aria-pressed',String(n===index)));
+    sky.hidden=n!==0;
+    $('ol').hidden=n!==1;
+    $('.term').hidden=n!==2;
+    $('.toggle').setAttribute('aria-expanded',String(n===1));
+    $('.toggle').textContent=n===1?'Back to Galaxy':'View Architecture';
+    $('strong').hidden=current!==0;
+    $('h2').textContent=['Project Galaxy','Architecture','Developer Terminal'][n];
+    $('.intro').textContent=['Select a planet to explore a project and see how it works.','Follow the steps behind the selected project.','Type a command or choose a shortcut to explore my work.'][n];
+    if(n===2){
+      log.replaceChildren();
+      print('Selected · '+projects[current][0]+'\n'+projects[current][2]+'\n\nType help for commands or use open 2 to switch projects.');
+    }
+    if(n===0)resize();
   }
-  $('.toggle').onclick=()=>architecture($('ol').hidden);
+  modes.forEach((btn,i)=>btn.onclick=()=>view(i));
+  $('.toggle').onclick=()=>{view(mode===1?0:1);if(matchMedia('(max-width:880px)').matches)host.scrollIntoView({block:'start'})};
+  function print(text,prompt=false){
+    const line=document.createElement('div');
+    line.textContent=text;
+    if(prompt)line.style.color='#66ffce';
+    log.append(line);
+    while(log.childElementCount>60)log.firstChild.remove();
+    log.scrollTop=log.scrollHeight;
+  }
+  function run(raw){
+    const cmd=raw.trim().toLowerCase();
+    if(!cmd)return;
+    print('faheem:~$ '+cmd,true);
+    const [name,,desc,...flow]=projects[current];
+    const answers=new Map([
+      ['help','projects · open 1–11 · about · architecture · links · whoami · skills · clear'],
+      ['projects',projects.map(([title],i)=>String(i+1).padStart(2,'0')+'  '+title).join('\n')],
+      ['about',name+'\n'+desc],
+      ['architecture',flow.map(([label,text],i)=>(i+1)+'. '+label+' — '+text).join('\n')],
+      ['links',[...root.querySelectorAll('.links a[href]')].map(a=>a.href).join('\n')],
+      ['whoami','Faheem Akbar · Computer Science Student\nSukkur IBA University'],
+      ['skills','JavaScript · TypeScript · React · Node.js · Python · Java · C++']
+    ]);
+    if(cmd==='clear')log.replaceChildren();
+    else if(/^open (0?[1-9]|1[01])$/.test(cmd))choose(Number(cmd.slice(5))-1);
+    else print(answers.get(cmd)||'Unknown command. Type help to see available commands.');
+  }
+  $('form').onsubmit=e=>{e.preventDefault();run($('#cmd').value);$('#cmd').value='';$('#cmd').focus()};
+  for(const word of ['help','projects','about','architecture','clear']){
+    const button=document.createElement('button');button.textContent=word;button.onclick=()=>run(word);$('.quick').append(button);
+  }
   function choose(i){
     current=(i+projects.length)%projects.length;
     picker.value=String(current);
@@ -128,11 +196,11 @@
     const demo=source.querySelector('.demo-link');
     $('.demo').hidden=!demo;
     if(demo) $('.demo').href=demo.href; else $('.demo').removeAttribute('href');
-    architecture(false);
+    view(mode);
     const next=current<5?0:1;
     if(group!==next){
       group=next;angle=0;
-      $('header span').textContent=group?'02 / SOFTWARE & TOOLS':'01 / FEATURED PROJECTS';
+
       planets.forEach(p=>p.el.remove());
       planets=projects.slice(group?5:0,group?11:5).map(([name,hue],j)=>{
         const id=j+(group?5:0),el=document.createElement('button'),label=document.createElement('span');
