@@ -167,7 +167,7 @@
   form.append(choices,input,button,answer)
   guide.append(form)
   const facts=[
-    'AI projects include SahulatAI for multilingual civic help, Ustaad AI for learning in Urdu, Sindhi and English and a legal research assistant. See Projects for source code.',
+    'Faheem’s final-year project is Livestock Illness Detection. Other AI projects include SahulatAI for multilingual civic help, Ustaad AI for learning in Urdu, Sindhi and English and a legal research assistant. See Projects for source code.',
     'Faheem works on full-stack web applications, Flutter, Python, security and data science. See Skills for more.',
     'Contact Faheem at faheemakbar.cs@gmail.com. His resume is available from the navigation bar.'
   ]
@@ -178,10 +178,13 @@
     'Faheem Akbar studies computer science at Sukkur IBA University and is based in Karachi, Pakistan. He builds full-stack applications and AI tools for education and public services.',
     'Smart SQL Query Compiler visualizes how SQL becomes an optimized query plan. RentItOut supports rentals, ride sharing and bookings.'
   )
+  facts.push('Faheem is working on Livestock Illness Detection, a final-year team project using computer vision to study posture and movement in videos of goats, buffalo and cows for signs of lameness.','In 2024, Faheem worked remotely as a web developer at MyTaxFiler.pk. He built responsive interfaces, integrated backend APIs and used Git.')
   if(location.hash==='#ask-chulbuli') requestAnimationFrame(()=>panel.scrollIntoView())
   form.onsubmit=async e=>{
     e.preventDefault()
     const q=input.value.trim()
+    if(/livestock|final.year|fyp|lameness/i.test(q)){answer.textContent=facts[8];return}
+    if(/mytaxfiler|my tax filer|work experience|employment/i.test(q)){answer.textContent=facts[9];return}
     const index=[/chulbuli|parrot|mascot/i,/hackathon|alibaba|finalist|pitch|award|achievement/i,/usta+a?d|urdu|sindhi/i,/contact|email|resume|hire/i,/skill|stack|technolog/i,/sql|rentitout/i,/project|built|sahulat|legal/i,/who is faheem|university|education|karachi/i].findIndex(pattern=>pattern.test(q))
     if(index>=0){
       answer.textContent='Chulbuli · '+facts[[3,4,5,2,1,7,0,6][index]]+(index===6?' '+facts[7]:'')
