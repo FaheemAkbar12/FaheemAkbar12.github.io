@@ -21,3 +21,28 @@
   box-shadow: 0 0 0 2px #18e6f2;
   margin-right: 14px;
 }
+
+body.nav-expanded{overflow:hidden}
+#main-content:focus{outline:none}
+.skip-to-main:not(:focus),.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap}
+.skip-to-main:focus{position:fixed;top:6px;left:8px;z-index:99999;background:#091426;color:#6dfaff;padding:12px}
+#nav-toggle{box-sizing:border-box!important;width:44px!important;height:44px!important;padding:11px 7px!important;flex-direction:column!important;justify-content:space-between!important;align-items:center!important}
+#nav-toggle .bar{display:block!important;width:30px!important;height:3px!important;flex:none}
+#projects .section-title{scroll-margin-top:100px}
+@media(max-width:800px){
+  main #projects.projects{padding-top:108px!important}
+  #projects .section-header{margin-bottom:20px!important}
+  #projects .projects-grid{row-gap:16px!important}
+  #projects .project-card .project-content{padding:14px!important}
+  #projects .project-card .project-description{margin-bottom:8px!important}
+}
+
+.fa-home .fa-copy::before,.fa-home .fa-map::before{content:none}
+#live-projects,#developer-terminal,#project-galaxy{scroll-margin-top:105px}
+#projects .projects-info a{display:inline-block}
+@media(max-width:800px){
+  #projects .projects-info a{padding:8px 3px}
+  #projects #ustaad-ai{margin-bottom:12px}
+}
+
+@media(min-width:801px) and (max-width:960px){main #projects.projects{padding-top:108px!important}}

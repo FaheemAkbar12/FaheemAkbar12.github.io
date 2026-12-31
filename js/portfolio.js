@@ -187,7 +187,7 @@
     'Faheem Akbar studies computer science at Sukkur IBA University and is based in Karachi, Pakistan. He builds full-stack applications and AI tools for education and public services.',
     'Smart SQL Query Compiler visualizes how SQL becomes an optimized query plan. RentItOut supports rentals, ride sharing and bookings.'
   )
-  facts.push('Faheem is working on Livestock Illness Detection, a final-year team project using computer vision to study posture and movement in videos of goats, buffalo and cows for signs of lameness.','In 2024, Faheem worked remotely as a web developer at MyTaxFiler.pk. He built responsive interfaces, integrated backend APIs and used Git.')
+  facts.push('Faheem is working on Livestock Illness Detection, a final-year team project using computer vision to study posture and movement in videos of goats, buffalo and cows for signs of lameness.')
   if(location.hash==='#ask-chulbuli') requestAnimationFrame(()=>panel.scrollIntoView())
   form.onsubmit=async e=>{
     e.preventDefault()
@@ -195,7 +195,7 @@
     if(/sign language|letter recognition|grayscale|greyscale/i.test(q)){answer.textContent='Sign Language Letter Recognition: Faheem compared dense and convolutional networks in Google Colab, testing whether training on 28 × 28 grayscale images transfers to real color photos.';return}
     if(/text classification|preprocessing|sms spam/i.test(q)){answer.textContent='Text Classification Preprocessing Pipeline: Faheem used Python to engineer, encode and scale features from SMS spam and email datasets.';return}
     if(/livestock|final.year|fyp|lameness/i.test(q)){answer.textContent=facts[8];return}
-    if(/mytaxfiler|my tax filer|experience|employment|leadership/i.test(q)){answer.textContent=facts[9]+' He also mentors students in the CS Society and managed social media for AICP from 2022 to 2023.';return}
+    if(/experience|employment|leadership/i.test(q)){answer.textContent='Faheem mentors students through the CS Society, organized programming events and managed social media for AICP from 2022 to 2023. See Journey for more.';return}
     if(/machine learning|^ml$/i.test(q)){answer.textContent='Faheem compared dense and convolutional networks for sign language recognition in Google Colab. He also built a Python pipeline to prepare SMS spam and email datasets for classification. '+facts[8];return}
     if(/graduat|education|degree/i.test(q)){answer.textContent='Faheem is pursuing a B.Sc. in Computer Science at Sukkur IBA University, with graduation expected in June 2027.';return}
     const index=[/chulbuli|parrot|mascot/i,/hackathon|alibaba|finalist|pitch|award|achievement/i,/usta+a?d|urdu|sindhi/i,/contact|email|resume|hire/i,/skill|stack|technolog/i,/sql|rentitout/i,/project|built|sahulat|legal/i,/who is faheem|university|education|karachi/i].findIndex(pattern=>pattern.test(q))

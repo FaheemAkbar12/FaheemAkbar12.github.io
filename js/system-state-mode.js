@@ -112,27 +112,8 @@
             }
         });
 
-        // Check if we're on the contact page
-        const isContactPage = systemState.currentPage === 'contact';
-        
-        if (isContactPage) {
-            // Place in contact form, just before the submit button
-            const submitBtn = document.querySelector('#submitBtn, .contact-form button[type="submit"]');
-            const form = document.querySelector('.contact-form, #contactForm');
-            
-            if (submitBtn && form) {
-                form.insertBefore(indicator, submitBtn);
-                elements.statusIndicator = indicator;
-                // Add form-specific class for styling
-                indicator.classList.add('in-form');
-            } else {
-                // Fallback to footer if form not found
-                insertIntoFooter(indicator);
-            }
-        } else {
-            // Insert into footer for all other pages
-            insertIntoFooter(indicator);
-        }
+        // Use the same status location on every page, outside the form controls.
+        insertIntoFooter(indicator);
     }
 
     /**
