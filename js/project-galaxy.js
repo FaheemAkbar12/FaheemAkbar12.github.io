@@ -27,6 +27,14 @@
       ['Animal video','The proposed workflow starts with footage of animals moving. Our team is also collecting illness images with veterinary support.'],
       ['Posture and gait','We are exploring how computer vision can identify changes in posture and movement across frames.'],
       ['Lameness flag','The goal is to highlight potential signs of lameness for review. The system is still in development.']],
+    ['Sign Language',40,'Sign Language Letter Recognition compares two network designs and tests how well training transfers to real photographs.',
+      ['Training images','The experiments use 28 × 28 grayscale images of signed letters.'],
+      ['Model comparison','I compared dense and convolutional neural networks in Google Colab.'],
+      ['Color photos','The test asks whether a model trained on grayscale examples can recognize letters in real color photos.']],
+    ['Text Pipeline',155,'Text Classification Preprocessing Pipeline prepares SMS spam and email data for classification in Python.',
+      ['Message datasets','The pipeline takes text from SMS spam and email datasets.'],
+      ['Feature engineering','Derive useful features from the messages and encode them numerically.'],
+      ['Scaling','Scale the numerical features to prepare comparable inputs for classification.']],
     ['Portfolio',185,'The site you are exploring, built around accessible navigation and interactive projects.',
       ['GitHub Pages','The repository serves static HTML, styles and JavaScript.'],
       ['Browser','HTML provides project cards and CSS adapts the layout to screen size.'],
@@ -54,7 +62,7 @@
   ];
   const cards = [...document.querySelectorAll('.projects-grid .project-card')];
   const sources = [document.querySelector('#ustaad-ai'), ...cards];
-  const order = [0,1,2,3,7,5,4,6,8,9,10,11];
+  const order = [0,1,2,3,9,5,6,7,4,8,10,11,12,13];
   root.innerHTML = `
   <style>
   *{box-sizing:border-box}
@@ -138,6 +146,8 @@
   for(const [key,d] of Object.entries({video:'M2 5h14v14H2z M16 10l6-4v12l-6-4',motion:'M1 12h5l3-8 5 16 3-8h6',flag:'M5 22V3h14l-3 5 3 5H5'})){
     brands[key]=[key,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="#64eeff" stroke-width="1.7" stroke-linejoin="round" d="'+d+'"/></svg>'];
   }
+  // Google Colab mark from Simple Icons (CC0)
+  brands.colab=['Google Colab','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#ffb52e" d="M16.941 4.976a7.03 7.03 0 0 0-4.93 2.064a7.033 7.033 0 0 0-.124 9.807l2.395-2.395a3.646 3.646 0 0 1 5.15-5.148l2.397-2.399a7.03 7.03 0 0 0-4.888-1.93m-9.871.01a7.03 7.03 0 0 0-4.888 1.931l2.391 2.391a3.643 3.643 0 0 1 5.023.127l1.734-2.973l-.1-.08a7.03 7.03 0 0 0-4.16-1.396m15.01 2.172l-2.39 2.39a3.646 3.646 0 0 1-5.15 5.15l-2.406 2.407a7.036 7.036 0 0 0 9.945-9.947m-20.148.01a7.033 7.033 0 0 0-.002 9.681l2.397-2.397a3.643 3.643 0 0 1-.004-4.892zm7.664 7.423a3.635 3.635 0 0 1-5.017.113L2.182 17.1a7.03 7.03 0 0 0 9.007.546l.137-.112z"/></svg>'];
   const tech=[
     ['next','next','mongo','gemini','daily'],
     ['react','fast gemini','firebase'],
@@ -145,6 +155,8 @@
     ['js','node','mongo','cloud','socket'],
     ['js','flask python','gemini'],
     ['video','motion','flag'],
+    ['colab','colab','colab'],
+    ['python','python','python'],
     ['github','html','js'],
     ['flutter','python','flutter'],
     ['java','java','java'],
@@ -244,13 +256,13 @@
     $('.demo').hidden=!demo;
     if(demo) $('.demo').href=demo.href; else $('.demo').removeAttribute('href');
     view(mode);
-    const next=current<6?0:1;
+    const next=Math.floor(current/5);
     if(group!==next){
       group=next;angle=0;
 
       planets.forEach(p=>p.el.remove());
-      planets=projects.slice(group?6:0,group?projects.length:6).map(([name,hue],j)=>{
-        const id=j+(group?6:0),el=document.createElement('button'),label=document.createElement('span');
+      planets=projects.slice(group*5,group*5+5).map(([name,hue],j)=>{
+        const id=j+group*5,el=document.createElement('button'),label=document.createElement('span');
         label.textContent=name;el.className='planet';el.append(label);sky.append(el);
         el.onclick=e=>{if(!e.detail || !moved)choose(id)};
         return {id,el,hue,texture:orb(hue,id)};

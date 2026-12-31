@@ -183,6 +183,8 @@
   form.onsubmit=async e=>{
     e.preventDefault()
     const q=input.value.trim()
+    if(/sign language|letter recognition|grayscale|greyscale/i.test(q)){answer.textContent='Sign Language Letter Recognition: Faheem compared dense and convolutional networks in Google Colab, testing whether training on 28 × 28 grayscale images transfers to real color photos.';return}
+    if(/text classification|preprocessing|sms spam/i.test(q)){answer.textContent='Text Classification Preprocessing Pipeline: Faheem used Python to engineer, encode and scale features from SMS spam and email datasets.';return}
     if(/livestock|final.year|fyp|lameness/i.test(q)){answer.textContent=facts[8];return}
     if(/mytaxfiler|my tax filer|work experience|employment/i.test(q)){answer.textContent=facts[9];return}
     const index=[/chulbuli|parrot|mascot/i,/hackathon|alibaba|finalist|pitch|award|achievement/i,/usta+a?d|urdu|sindhi/i,/contact|email|resume|hire/i,/skill|stack|technolog/i,/sql|rentitout/i,/project|built|sahulat|legal/i,/who is faheem|university|education|karachi/i].findIndex(pattern=>pattern.test(q))
