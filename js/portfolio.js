@@ -30,7 +30,7 @@
     const grid=section('Project notes')
     const base='https://github.com/FaheemAkbar12/'
     card(grid,'SahulatAI','Public services in Pakistan can be hard to navigate across languages. This voice-first assistant supports Sindhi, Urdu and English.',base+'SahulatAI')
-    card(grid,'Ustaad AI','Alibaba hackathon national finalist · 100 projects selected from 16,000 ideas. Chulbuli guides children through letters and math. The platform supports learning in Urdu, Sindhi and English, live classes and AI lecture notes.',base+'UstadAI')
+    card(grid,'Ustaad AI','National runners-up at the Alibaba Hackathon. Our team was one of 100 finalists selected from 16,000 ideas. Chulbuli guides children through letters and math. The platform supports learning in Urdu, Sindhi and English, live classes and AI lecture notes.',base+'UstadAI')
     card(grid,'Smart SQL Query Compiler','Follow a query through seven compiler stages to see how analysis and optimization change it.',base+'Smart-SQL-Query-Compiler')
     const terminal=node('section')
     terminal.id='developer-terminal'
@@ -98,10 +98,13 @@
       entry.append(prompt,cmd,'\n')
       switch(cmd){
         case 'clear':log.replaceChildren();return
-        case 'help':entry.append('about · skills · projects · contact · whoami · github · clear\nUse ↑ and ↓ for previous commands.');break
+        case 'help':entry.append('about · skills · projects · experience · education · cv · contact · whoami · github · clear\nUse ↑ and ↓ for previous commands.');break
         case 'whoami':entry.append('Faheem Akbar · Computer Science Student\nSukkur IBA University');break
         case 'about':entry.append('I’m Faheem Akbar, a computer science student at Sukkur IBA University. I build full-stack applications and multilingual AI tools.');break
-        case 'skills':entry.append('Frontend   React, Next.js, JavaScript, TypeScript\nBackend    Node.js, Express, Python, FastAPI\nData       MongoDB, SQL\nLanguages  Java, C++');break
+        case 'skills':entry.append('Web   React, Next.js, JavaScript, TypeScript, Tailwind CSS\nAPIs  Node.js, Express, Flask, FastAPI, REST, JWT\nAI    Computer vision, text preprocessing, RAG, multi-agent systems\nData  MongoDB, MySQL, SQL, Google Colab\nCode  Python, Java, C, C++\n',link('All skills ↗','skills.html'));break
+        case 'experience':entry.append('2024   Web Developer, MyTaxFiler.pk (remote)\n2023–present   CS Society student executive, Sukkur IBA University\n2022–2023   Social Media Manager, Artificial Intelligence Community of Pakistan\n',link('Work history ↗','journey.html#mytaxfiler'));break
+        case 'education':entry.append('B.Sc. Computer Science, Sukkur IBA University\nExpected graduation June 2027\n',link('Education and certificates ↗','index.html#education-achievements'));break
+        case 'resume':case 'cv':entry.append(link('Open my CV (PDF) ↗','assets/documents/Resume(CV).pdf'));break
         case 'contact':entry.append(link('Contact Faheem ↗','contact.html'),'  ·  ',link('LinkedIn ↗','https://www.linkedin.com/in/iamfaheemakbar/'));break
         case 'github':entry.append(link('github.com/FaheemAkbar12 ↗',base));break
         case 'projects':
@@ -109,7 +112,13 @@
             const row=node('div');row.className='line'
             row.append(node('span','0'+(i+1)),link(title,base+slug),node('span',desc));entry.append(row)
           })
-          if(!initial)entry.append(link('Explore all projects ↑','#project-galaxy'))
+          if(!initial){
+            for(const id of ['livestock','sign-language','text-classification']){
+              const title=document.querySelector('#'+id+' .project-title')
+              if(title)entry.append(link(title.textContent,'#'+id),'\n')
+            }
+            entry.append(link('Explore all 14 projects ↑','#project-galaxy'))
+          }
           break
         default:entry.append('Unknown command. Type help for available commands.')
       }
@@ -156,7 +165,7 @@
   answer.setAttribute('aria-live','polite')
   const choices=node('div')
   choices.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:12px 0'
-  for(const label of ['Who is Chulbuli?','What is Ustaad AI?','Hackathon journey','Other projects','Skills','Contact']){
+  for(const label of ['Who is Chulbuli?','What is Ustaad AI?','Hackathon journey','Final-year project','Machine learning','Experience','Other projects','Skills','Contact']){
     const chip=node('button',label)
     chip.type='button'
     chip.style.cssText='background:#16364a;color:#9ff8e6;border:1px solid #39706f;border-radius:24px;font-size:14px;padding:7px 13px;margin:0'
@@ -168,12 +177,12 @@
   guide.append(form)
   const facts=[
     'Faheem’s final-year project is Livestock Illness Detection. Other AI projects include SahulatAI for multilingual civic help, Ustaad AI for learning in Urdu, Sindhi and English and a legal research assistant. See Projects for source code.',
-    'Faheem works on full-stack web applications, Flutter, Python, security and data science. See Skills for more.',
+    'Faheem builds web applications with JavaScript and Python. His AI work covers computer vision, feature engineering, retrieval-augmented generation and multi-agent systems.',
     'Contact Faheem at faheemakbar.cs@gmail.com. His resume is available from the navigation bar.'
   ]
   facts.push(
     'I’m Chulbuli, the parrot from Ustaad AI. I guide children through English letters, math, Urdu letters and word matching with spoken instructions in Urdu and English. Here I answer questions about Faheem’s work.',
-    'Faheem proposed Ustaad AI, built the prototype and pitched it at NASTP in Karachi. It was one of 100 projects selected from 16,000 ideas. His team finished as runners-up at the Alibaba hackathon national final at the Pakistan-China Friendship Center in Islamabad.',
+    'Faheem proposed Ustaad AI, led development of the prototype and pitched it at NASTP in Karachi. It was one of 100 projects selected from 16,000 ideas. His team finished as runners-up at the Alibaba hackathon national final at the Pakistan-China Friendship Center in Islamabad.',
     'Ustaad AI supports learning in Urdu, Sindhi and English. Children practice with Chulbuli and explore interactive stories. Students can join live classes, ask questions and review AI-generated lecture notes.',
     'Faheem Akbar studies computer science at Sukkur IBA University and is based in Karachi, Pakistan. He builds full-stack applications and AI tools for education and public services.',
     'Smart SQL Query Compiler visualizes how SQL becomes an optimized query plan. RentItOut supports rentals, ride sharing and bookings.'
@@ -186,7 +195,9 @@
     if(/sign language|letter recognition|grayscale|greyscale/i.test(q)){answer.textContent='Sign Language Letter Recognition: Faheem compared dense and convolutional networks in Google Colab, testing whether training on 28 × 28 grayscale images transfers to real color photos.';return}
     if(/text classification|preprocessing|sms spam/i.test(q)){answer.textContent='Text Classification Preprocessing Pipeline: Faheem used Python to engineer, encode and scale features from SMS spam and email datasets.';return}
     if(/livestock|final.year|fyp|lameness/i.test(q)){answer.textContent=facts[8];return}
-    if(/mytaxfiler|my tax filer|work experience|employment/i.test(q)){answer.textContent=facts[9];return}
+    if(/mytaxfiler|my tax filer|experience|employment|leadership/i.test(q)){answer.textContent=facts[9]+' He also mentors students in the CS Society and managed social media for AICP from 2022 to 2023.';return}
+    if(/machine learning|^ml$/i.test(q)){answer.textContent='Faheem compared dense and convolutional networks for sign language recognition in Google Colab. He also built a Python pipeline to prepare SMS spam and email datasets for classification. '+facts[8];return}
+    if(/graduat|education|degree/i.test(q)){answer.textContent='Faheem is pursuing a B.Sc. in Computer Science at Sukkur IBA University, with graduation expected in June 2027.';return}
     const index=[/chulbuli|parrot|mascot/i,/hackathon|alibaba|finalist|pitch|award|achievement/i,/usta+a?d|urdu|sindhi/i,/contact|email|resume|hire/i,/skill|stack|technolog/i,/sql|rentitout/i,/project|built|sahulat|legal/i,/who is faheem|university|education|karachi/i].findIndex(pattern=>pattern.test(q))
     if(index>=0){
       answer.textContent='Chulbuli · '+facts[[3,4,5,2,1,7,0,6][index]]+(index===6?' '+facts[7]:'')

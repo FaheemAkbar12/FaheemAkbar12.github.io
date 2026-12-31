@@ -22,6 +22,9 @@
 
     // Configuration: Add your skills here
     const skills = [
+        { name: "Vision", category: "Computer vision", size: 76 },
+        { name: "ML", category: "Machine learning", size: 65 },
+        { name: "Colab", category: "Google Colab", size: 75 },
         { name: "JavaScript", category: "Frontend", size: 90 },
         { name: "React", category: "Frontend", size: 80 },
         { name: "Node.js", category: "Backend", size: 85 },
